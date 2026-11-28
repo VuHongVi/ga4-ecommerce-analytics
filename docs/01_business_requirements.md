@@ -53,7 +53,8 @@ whole holiday season (Black Friday, Cyber Monday, Christmas) and the January slo
   revenue is altered. Results describe this sample; they are not Google's real business numbers.
 - **Three months only:** customer lifetime value and seasonality beyond one holiday season cannot be
   estimated reliably; the forecast horizon is kept short.
-- **Privacy:** only pseudonymous ids are used; no row-level data is committed to the repository.
+- **Privacy:** only Google's pseudonymous ids are used (already public in the sample); the committed mart snapshot
+  contains no other identifier.
 
 ## 6. Deliverables
 

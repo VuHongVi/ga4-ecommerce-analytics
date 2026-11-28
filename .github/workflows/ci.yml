@@ -16,3 +16,19 @@ jobs:
         run: |
           python -m ga4shop.report
           git diff --exit-code README.md
+
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && pip install -e .
+      - name: Re-run all five analysis levels from the committed mart snapshot (no BigQuery)
+        run: |
+          cp results/metrics.json /tmp/committed_metrics.json
+          python -m ga4shop
+      - name: Numbers match the committed results
+        run: python scripts/compare_metrics.py /tmp/committed_metrics.json results/metrics.json

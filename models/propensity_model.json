@@ -1,0 +1,67 @@
+{
+  "model": "Gradient boosting",
+  "features": [
+    "sessions_28",
+    "sessions_7",
+    "active_days_28",
+    "engaged_sessions_28",
+    "page_views_28",
+    "engagement_min_28",
+    "item_views_28",
+    "item_views_7",
+    "add_to_carts_28",
+    "add_to_carts_7",
+    "checkout_sessions_28",
+    "searches_28",
+    "promo_clicks_28",
+    "orders_before",
+    "revenue_before",
+    "days_since_last_visit",
+    "days_since_first_visit",
+    "days_since_last_order",
+    "device_category",
+    "last_channel"
+  ],
+  "categorical": [
+    "device_category",
+    "last_channel"
+  ],
+  "horizon_days": 14,
+  "lookback_days": 28,
+  "trained_on_snapshots": [
+    "2020-11-15",
+    "2020-11-22",
+    "2020-11-29",
+    "2020-12-06",
+    "2020-12-13",
+    "2020-12-20",
+    "2020-12-27",
+    "2021-01-03",
+    "2021-01-10",
+    "2021-01-17"
+  ],
+  "scored_as_of": "2021-01-31",
+  "decile_min_score": {
+    "1": 0.0034179347304017387,
+    "2": 0.0012925093168589103,
+    "3": 0.0007106459380699688,
+    "4": 0.0004264830012484548,
+    "5": 0.0002912977425630996,
+    "6": 0.0002075165321335289,
+    "7": 0.00016260511466346337,
+    "8": 0.00014536043067483206,
+    "9": 0.00013309102814780129,
+    "10": 0.00010699013129174054
+  },
+  "test_metrics": {
+    "roc_auc": 0.9134144625425786,
+    "pr_auc": 0.024420199561764434,
+    "base_rate": 0.0013985960247597604,
+    "top10_precision": 0.010373842548123104,
+    "top10_lift": 7.4173259214754585,
+    "top10_recall": 0.7417582417582418,
+    "top20_recall": 0.8928571428571429,
+    "brier": 0.0013916716563093787
+  },
+  "base_rate_test": 0.0013985960247597604
+}

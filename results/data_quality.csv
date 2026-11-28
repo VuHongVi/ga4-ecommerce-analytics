@@ -1,0 +1,16 @@
+test,severity,failures,detail,status
+sessions with no source/medium (Unassigned),warn,94553,360129,WARN
+order_id is unique in int_orders,error,0,5357,PASS
+every order belongs to a modelled session,warn,0,0,PASS
+ordered funnel: checkout implies add_to_cart implies view_item,error,0,,PASS
+purchase events dropped as duplicates,warn,335,,WARN
+orders without a real transaction_id,warn,906,31817,WARN
+session dates inside the export window,error,0,,PASS
+order revenue matches independent dedup of raw purchases (cents),error,0,339457,PASS
+user-daily mart orders add up to session orders,error,0,,PASS
+session_key is unique in int_sessions,error,0,360129,PASS
+"item revenue vs order revenue (obfuscation check, ratio x1000)",warn,0,1000,PASS
+stg_events keeps every raw event,error,0,4295584,PASS
+order count matches independent dedup of raw purchases,error,0,5357,PASS
+daily mart sessions add up to int_sessions,error,0,,PASS
+session revenue equals order revenue (cents),error,0,,PASS

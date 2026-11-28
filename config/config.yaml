@@ -1,0 +1,18 @@
+# Pipeline configuration. Only `project_id` needs changing to run this in another GCP project.
+bigquery:
+  project_id: applied-range-426214-s5            # billing/quota project (BigQuery Sandbox, no billing)
+  dataset: ga4_shop                              # where staging / intermediate / mart tables are written
+  location: US                                   # same location as the public dataset
+  source_table: bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*
+
+cost_guard:
+  max_bytes_per_query: 6_000_000_000             # dry-run estimate above this blocks the query
+  monthly_budget_bytes: 200_000_000_000          # 20% of the 1 TB free tier
+  usd_per_tb_reference: 6.25                     # on-demand list price, for the cost log only
+
+marts:                                           # tables downloaded to data/marts/*.parquet (git-ignored)
+  - int_sessions
+  - int_orders
+  - stg_order_items
+  - mart_user_daily
+  - mart_daily_kpis

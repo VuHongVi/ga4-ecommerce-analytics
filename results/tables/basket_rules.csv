@@ -1,0 +1,79 @@
+antecedent,consequent,orders_together,support,confidence,lift,antecedent_category,consequent_category,variant_pair,cross_category
+Google Pen Bright Blue,Google Pen Grass Green,23,0.004295051354,0.4693877551,86.67487685,Stationery,Stationery,True,False
+Google Pen Grass Green,Google Pen Bright Blue,23,0.004295051354,0.7931034483,86.67487685,Stationery,Stationery,True,False
+Google Pen Lilac,Google Pen Neon Coral,16,0.002987861811,0.4444444444,74.375,Stationery,Stationery,True,False
+Google Pen Neon Coral,Google Pen Lilac,16,0.002987861811,0.5,74.375,Stationery,Stationery,True,False
+Google Kirkland Campus Mug,Google Seattle Campus Mug,16,0.002987861811,0.8421052632,71.57894737,Campus Collection,Campus Collection,True,False
+Google Seattle Campus Mug,Google Kirkland Campus Mug,16,0.002987861811,0.253968254,71.57894737,Campus Collection,Campus Collection,True,False
+Google Pen Bright Blue,Google Pen Neon Coral,19,0.003548085901,0.387755102,64.88839286,Stationery,Stationery,True,False
+Google Pen Neon Coral,Google Pen Bright Blue,19,0.003548085901,0.59375,64.88839286,Stationery,Stationery,True,False
+Google Pen Citron,Google Pen Grass Green,16,0.002987861811,0.3137254902,57.93103448,Clearance,Stationery,True,True
+Google Pen Grass Green,Google Pen Citron,16,0.002987861811,0.5517241379,57.93103448,Stationery,Clearance,True,True
+Google Clear Framed Blue Shades,Google Clear Framed Yellow Shades,24,0.004481792717,0.48,57.12,Accessories,Accessories,True,False
+Google Clear Framed Yellow Shades,Google Clear Framed Blue Shades,24,0.004481792717,0.5333333333,57.12,Accessories,Accessories,True,False
+Google Clear Framed Gray Shades,Google Clear Framed Yellow Shades,18,0.003361344538,0.45,53.55,Accessories,Accessories,True,False
+Google Clear Framed Yellow Shades,Google Clear Framed Gray Shades,18,0.003361344538,0.4,53.55,Accessories,Accessories,True,False
+Google Light Pen Green,Google Light Pen Red,40,0.007469654528,0.6557377049,50.89094797,Writing Instruments,Writing Instruments,True,False
+Google Light Pen Red,Google Light Pen Green,40,0.007469654528,0.5797101449,50.89094797,Writing Instruments,Writing Instruments,True,False
+Google Pen Bright Blue,Google Pen Lilac,16,0.002987861811,0.3265306122,48.57142857,Stationery,Stationery,True,False
+Google Pen Lilac,Google Pen Bright Blue,16,0.002987861811,0.4444444444,48.57142857,Stationery,Stationery,True,False
+Google Pen Bright Blue,Google Pen Citron,18,0.003361344538,0.3673469388,38.57142857,Stationery,Clearance,True,True
+Google Pen Citron,Google Pen Bright Blue,18,0.003361344538,0.3529411765,38.57142857,Clearance,Stationery,True,True
+Google Light Pen Blue,Google Light Pen Green,35,0.006535947712,0.421686747,37.01856607,Writing Instruments,Writing Instruments,True,False
+Google Light Pen Green,Google Light Pen Blue,35,0.006535947712,0.5737704918,37.01856607,Writing Instruments,Writing Instruments,True,False
+Google Light Pen Blue,Google Light Pen Red,39,0.007282913165,0.4698795181,36.46673651,Writing Instruments,Writing Instruments,True,False
+Google Light Pen Red,Google Light Pen Blue,39,0.007282913165,0.5652173913,36.46673651,Writing Instruments,Writing Instruments,True,False
+Google PNW Campus Mug,Google Seattle Campus Mug,22,0.004108309991,0.3859649123,32.80701754,Campus Collection,Campus Collection,True,False
+Google Seattle Campus Mug,Google PNW Campus Mug,22,0.004108309991,0.3492063492,32.80701754,Campus Collection,Campus Collection,True,False
+Google Cambridge Campus Mug,Google NYC Campus Mug,22,0.004108309991,0.5,29.75,Campus Collection,Campus Collection,True,False
+Google NYC Campus Mug,Google Cambridge Campus Mug,22,0.004108309991,0.2444444444,29.75,Campus Collection,Campus Collection,True,False
+Android Large Removable Sticker Sheet,Android SM S/F18 Sticker Sheet,30,0.005602240896,0.5882352941,29.43925234,Accessories,Accessories,True,False
+Android SM S/F18 Sticker Sheet,Android Large Removable Sticker Sheet,30,0.005602240896,0.2803738318,29.43925234,Accessories,Accessories,True,False
+Google Cambridge Campus Mug,Google Seattle Campus Mug,15,0.002801120448,0.3409090909,28.97727273,Campus Collection,Campus Collection,True,False
+Google Seattle Campus Mug,Google Cambridge Campus Mug,15,0.002801120448,0.2380952381,28.97727273,Campus Collection,Campus Collection,True,False
+Google Pen Grey,Google Pen White,15,0.002801120448,0.4838709677,25.40322581,Office,Office,True,False
+Google Pen White,Google Pen Grey,15,0.002801120448,0.1470588235,25.40322581,Office,Office,True,False
+Google Pen Bright Blue,Google Pen White,19,0.003548085901,0.387755102,20.35714286,Stationery,Office,True,True
+Google Pen White,Google Pen Bright Blue,19,0.003548085901,0.1862745098,20.35714286,Office,Stationery,True,True
+Google LA Campus Mug,Google NYC Campus Mug,15,0.002801120448,0.2678571429,15.9375,(not set),Campus Collection,True,True
+Google NYC Campus Mug,Google LA Campus Mug,15,0.002801120448,0.1666666667,15.9375,Campus Collection,(not set),True,True
+Google NYC Campus Mug,Google Seattle Campus Mug,15,0.002801120448,0.1666666667,14.16666667,Campus Collection,Campus Collection,True,False
+Google Seattle Campus Mug,Google NYC Campus Mug,15,0.002801120448,0.2380952381,14.16666667,Campus Collection,Campus Collection,True,False
+Google Crew Socks,Google Mural Socks,18,0.003361344538,0.1258741259,13.75624376,Apparel,New,True,True
+Google Mural Socks,Google Crew Socks,18,0.003361344538,0.3673469388,13.75624376,New,Apparel,True,True
+Google Austin Campus Mug,Google NYC Campus Mug,17,0.003174603175,0.2236842105,13.30921053,Campus Collection,Campus Collection,True,False
+Google NYC Campus Mug,Google Austin Campus Mug,17,0.003174603175,0.1888888889,13.30921053,Campus Collection,Campus Collection,True,False
+Google Crew Combed Cotton Sock,Google Crew Socks,30,0.005602240896,0.3260869565,12.21115841,Apparel,Apparel,True,False
+Google Crew Socks,Google Crew Combed Cotton Sock,30,0.005602240896,0.2097902098,12.21115841,Apparel,Apparel,True,False
+YouTube Icon Tee Charcoal,YouTube Twill Sandwich Cap Black,15,0.002801120448,0.1785714286,10.74438202,Apparel,Apparel,False,False
+YouTube Twill Sandwich Cap Black,YouTube Icon Tee Charcoal,15,0.002801120448,0.1685393258,10.74438202,Apparel,Apparel,False,False
+Google Crew Socks,Google Crew Striped Athletic Sock,16,0.002987861811,0.1118881119,10.51159367,Apparel,Apparel,True,False
+Google Crew Striped Athletic Sock,Google Crew Socks,16,0.002987861811,0.2807017544,10.51159367,Apparel,Apparel,True,False
+Google Heathered Pom Beanie,Google Speckled Beanie Grey,20,0.003734827264,0.1081081081,8.771498771,New,New,False,False
+Google Speckled Beanie Grey,Google Heathered Pom Beanie,20,0.003734827264,0.303030303,8.771498771,New,New,False,False
+Google Light Pen Blue,Google Metallic Notebook Set,16,0.002987861811,0.1927710843,8.128261076,Writing Instruments,Office,False,True
+Google Metallic Notebook Set,Google Light Pen Blue,16,0.002987861811,0.125984252,8.128261076,Office,Writing Instruments,False,True
+Google Clear Pen 4-Pack,Google Metallic Notebook Set,27,0.005042016807,0.1875,7.906003937,Office,Office,False,False
+Google Metallic Notebook Set,Google Clear Pen 4-Pack,27,0.005042016807,0.2125984252,7.906003937,Office,Office,False,False
+Google Heathered Pom Beanie,Google Speckled Beanie Navy,25,0.00466853408,0.1351351351,7.865746181,New,New,False,False
+Google Speckled Beanie Navy,Google Heathered Pom Beanie,25,0.00466853408,0.2717391304,7.865746181,New,New,False,False
+Google Laptop and Cell Phone Stickers,Google Pen White,18,0.003361344538,0.1276595745,6.70212766,Google,Office,False,True
+Google Pen White,Google Laptop and Cell Phone Stickers,18,0.003361344538,0.1764705882,6.70212766,Office,Google,False,True
+Google F/C Longsleeve Ash,Google F/C Longsleeve Charcoal,18,0.003361344538,0.144,6.269268293,Apparel,Apparel,True,False
+Google F/C Longsleeve Charcoal,Google F/C Longsleeve Ash,18,0.003361344538,0.1463414634,6.269268293,Apparel,Apparel,True,False
+Google Crewneck Sweatshirt Grey,Google Crewneck Sweatshirt Navy,17,0.003174603175,0.2207792208,6.032003711,Uncategorized Items,Apparel,True,True
+Google Crewneck Sweatshirt Navy,Google Crewneck Sweatshirt Grey,17,0.003174603175,0.08673469388,6.032003711,Apparel,Uncategorized Items,True,True
+Google Camp Mug Ivory,Google Flat Front Bag Grey,18,0.003361344538,0.08955223881,5.777737817,Drinkware,Bags,False,True
+Google Flat Front Bag Grey,Google Camp Mug Ivory,18,0.003361344538,0.2168674699,5.777737817,Bags,Drinkware,False,True
+Android SM S/F18 Sticker Sheet,Google Laptop and Cell Phone Stickers,16,0.002987861811,0.1495327103,5.679061444,Accessories,Google,False,True
+Google Laptop and Cell Phone Stickers,Android SM S/F18 Sticker Sheet,16,0.002987861811,0.1134751773,5.679061444,Google,Accessories,False,True
+Google Camp Mug Gray,Google Camp Mug Ivory,19,0.003548085901,0.1862745098,4.962686567,Shop by Brand,Drinkware,True,True
+Google Camp Mug Ivory,Google Camp Mug Gray,19,0.003548085901,0.09452736318,4.962686567,Drinkware,Shop by Brand,True,True
+Google Laptop and Cell Phone Stickers,Google Metallic Notebook Set,16,0.002987861811,0.1134751773,4.784721059,Google,Office,False,True
+Google Metallic Notebook Set,Google Laptop and Cell Phone Stickers,16,0.002987861811,0.125984252,4.784721059,Office,Google,False,True
+Google Clear Pen 4-Pack,Google Laptop and Cell Phone Stickers,16,0.002987861811,0.1111111111,4.219858156,Office,Google,False,True
+Google Laptop and Cell Phone Stickers,Google Clear Pen 4-Pack,16,0.002987861811,0.1134751773,4.219858156,Google,Office,False,True
+Google Navy Speckled Tee,Google Red Speckled Tee,15,0.002801120448,0.1111111111,4.160839161,Apparel,Apparel,True,False
+Google Red Speckled Tee,Google Navy Speckled Tee,15,0.002801120448,0.1048951049,4.160839161,Apparel,Apparel,True,False
+Google Badge Heavyweight Pullover Black,Google Crewneck Sweatshirt Navy,16,0.002987861811,0.1045751634,2.857142857,Apparel,Apparel,False,False
+Google Crewneck Sweatshirt Navy,Google Badge Heavyweight Pullover Black,16,0.002987861811,0.08163265306,2.857142857,Apparel,Apparel,False,False

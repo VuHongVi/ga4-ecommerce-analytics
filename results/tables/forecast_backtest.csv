@@ -1,0 +1,141 @@
+origin,date,model,actual,forecast,metric
+2020-12-27,2020-12-28,Seasonal naive,35,54,orders
+2020-12-27,2020-12-29,Seasonal naive,23,57,orders
+2020-12-27,2020-12-30,Seasonal naive,35,67,orders
+2020-12-27,2020-12-31,Seasonal naive,24,22,orders
+2020-12-27,2021-01-01,Seasonal naive,13,17,orders
+2020-12-27,2021-01-02,Seasonal naive,14,16,orders
+2020-12-27,2021-01-03,Seasonal naive,14,20,orders
+2020-12-27,2020-12-28,"Holt-Winters (damped, weekly)",35,38.37469287,orders
+2020-12-27,2020-12-29,"Holt-Winters (damped, weekly)",23,44.33161434,orders
+2020-12-27,2020-12-30,"Holt-Winters (damped, weekly)",35,41.10232174,orders
+2020-12-27,2020-12-31,"Holt-Winters (damped, weekly)",24,29.69781561,orders
+2020-12-27,2021-01-01,"Holt-Winters (damped, weekly)",13,36.36768049,orders
+2020-12-27,2021-01-02,"Holt-Winters (damped, weekly)",14,22.88876077,orders
+2020-12-27,2021-01-03,"Holt-Winters (damped, weekly)",14,16.49427482,orders
+2021-01-03,2021-01-04,Seasonal naive,15,35,orders
+2021-01-03,2021-01-05,Seasonal naive,29,23,orders
+2021-01-03,2021-01-06,Seasonal naive,30,35,orders
+2021-01-03,2021-01-07,Seasonal naive,27,24,orders
+2021-01-03,2021-01-08,Seasonal naive,33,13,orders
+2021-01-03,2021-01-09,Seasonal naive,18,14,orders
+2021-01-03,2021-01-10,Seasonal naive,15,14,orders
+2021-01-03,2021-01-04,"Holt-Winters (damped, weekly)",15,24.32688139,orders
+2021-01-03,2021-01-05,"Holt-Winters (damped, weekly)",29,25.17376669,orders
+2021-01-03,2021-01-06,"Holt-Winters (damped, weekly)",30,31.41907039,orders
+2021-01-03,2021-01-07,"Holt-Winters (damped, weekly)",27,19.69857282,orders
+2021-01-03,2021-01-08,"Holt-Winters (damped, weekly)",33,17.42784879,orders
+2021-01-03,2021-01-09,"Holt-Winters (damped, weekly)",18,16.01665884,orders
+2021-01-03,2021-01-10,"Holt-Winters (damped, weekly)",15,11.12019021,orders
+2021-01-10,2021-01-11,Seasonal naive,25,15,orders
+2021-01-10,2021-01-12,Seasonal naive,48,29,orders
+2021-01-10,2021-01-13,Seasonal naive,36,30,orders
+2021-01-10,2021-01-14,Seasonal naive,53,27,orders
+2021-01-10,2021-01-15,Seasonal naive,46,33,orders
+2021-01-10,2021-01-16,Seasonal naive,26,18,orders
+2021-01-10,2021-01-17,Seasonal naive,14,15,orders
+2021-01-10,2021-01-11,"Holt-Winters (damped, weekly)",25,32.77978095,orders
+2021-01-10,2021-01-12,"Holt-Winters (damped, weekly)",48,38.78075564,orders
+2021-01-10,2021-01-13,"Holt-Winters (damped, weekly)",36,39.12388731,orders
+2021-01-10,2021-01-14,"Holt-Winters (damped, weekly)",53,29.34257011,orders
+2021-01-10,2021-01-15,"Holt-Winters (damped, weekly)",46,33.73915345,orders
+2021-01-10,2021-01-16,"Holt-Winters (damped, weekly)",26,22.39192665,orders
+2021-01-10,2021-01-17,"Holt-Winters (damped, weekly)",14,17.03795598,orders
+2021-01-17,2021-01-18,Seasonal naive,18,25,orders
+2021-01-17,2021-01-19,Seasonal naive,49,48,orders
+2021-01-17,2021-01-20,Seasonal naive,96,36,orders
+2021-01-17,2021-01-21,Seasonal naive,53,53,orders
+2021-01-17,2021-01-22,Seasonal naive,99,46,orders
+2021-01-17,2021-01-23,Seasonal naive,41,26,orders
+2021-01-17,2021-01-24,Seasonal naive,39,14,orders
+2021-01-17,2021-01-18,"Holt-Winters (damped, weekly)",18,39.93208739,orders
+2021-01-17,2021-01-19,"Holt-Winters (damped, weekly)",49,47.76407103,orders
+2021-01-17,2021-01-20,"Holt-Winters (damped, weekly)",96,45.67798838,orders
+2021-01-17,2021-01-21,"Holt-Winters (damped, weekly)",53,35.66897756,orders
+2021-01-17,2021-01-22,"Holt-Winters (damped, weekly)",99,39.21321616,orders
+2021-01-17,2021-01-23,"Holt-Winters (damped, weekly)",41,25.28731717,orders
+2021-01-17,2021-01-24,"Holt-Winters (damped, weekly)",39,18.43958719,orders
+2021-01-24,2021-01-25,Seasonal naive,60,18,orders
+2021-01-24,2021-01-26,Seasonal naive,51,49,orders
+2021-01-24,2021-01-27,Seasonal naive,55,96,orders
+2021-01-24,2021-01-28,Seasonal naive,68,53,orders
+2021-01-24,2021-01-29,Seasonal naive,56,99,orders
+2021-01-24,2021-01-30,Seasonal naive,29,41,orders
+2021-01-24,2021-01-31,Seasonal naive,19,39,orders
+2021-01-24,2021-01-25,"Holt-Winters (damped, weekly)",60,73.06259378,orders
+2021-01-24,2021-01-26,"Holt-Winters (damped, weekly)",51,95.34591097,orders
+2021-01-24,2021-01-27,"Holt-Winters (damped, weekly)",55,98.54494902,orders
+2021-01-24,2021-01-28,"Holt-Winters (damped, weekly)",68,76.04071906,orders
+2021-01-24,2021-01-29,"Holt-Winters (damped, weekly)",56,88.19517809,orders
+2021-01-24,2021-01-30,"Holt-Winters (damped, weekly)",29,55.6383108,orders
+2021-01-24,2021-01-31,"Holt-Winters (damped, weekly)",19,41.91357959,orders
+2020-12-27,2020-12-28,Seasonal naive,3356,4006,sessions
+2020-12-27,2020-12-29,Seasonal naive,3435,3838,sessions
+2020-12-27,2020-12-30,Seasonal naive,3213,3443,sessions
+2020-12-27,2020-12-31,Seasonal naive,2619,2798,sessions
+2020-12-27,2021-01-01,Seasonal naive,2308,2645,sessions
+2020-12-27,2021-01-02,Seasonal naive,2728,2676,sessions
+2020-12-27,2021-01-03,Seasonal naive,2785,2677,sessions
+2020-12-27,2020-12-28,"Holt-Winters (damped, weekly)",3356,3882.793703,sessions
+2020-12-27,2020-12-29,"Holt-Winters (damped, weekly)",3435,4542.733751,sessions
+2020-12-27,2020-12-30,"Holt-Winters (damped, weekly)",3213,4252.45487,sessions
+2020-12-27,2020-12-31,"Holt-Winters (damped, weekly)",2619,4023.605478,sessions
+2020-12-27,2021-01-01,"Holt-Winters (damped, weekly)",2308,3719.17196,sessions
+2020-12-27,2021-01-02,"Holt-Winters (damped, weekly)",2728,2885.578503,sessions
+2020-12-27,2021-01-03,"Holt-Winters (damped, weekly)",2785,2686.642067,sessions
+2021-01-03,2021-01-04,Seasonal naive,3367,3356,sessions
+2021-01-03,2021-01-05,Seasonal naive,4485,3435,sessions
+2021-01-03,2021-01-06,Seasonal naive,5995,3213,sessions
+2021-01-03,2021-01-07,Seasonal naive,4660,2619,sessions
+2021-01-03,2021-01-08,Seasonal naive,4262,2308,sessions
+2021-01-03,2021-01-09,Seasonal naive,3258,2728,sessions
+2021-01-03,2021-01-10,Seasonal naive,3002,2785,sessions
+2021-01-03,2021-01-04,"Holt-Winters (damped, weekly)",3367,3971.785406,sessions
+2021-01-03,2021-01-05,"Holt-Winters (damped, weekly)",4485,4575.306656,sessions
+2021-01-03,2021-01-06,"Holt-Winters (damped, weekly)",5995,4279.852194,sessions
+2021-01-03,2021-01-07,"Holt-Winters (damped, weekly)",4660,3980.555272,sessions
+2021-01-03,2021-01-08,"Holt-Winters (damped, weekly)",4262,3657.757327,sessions
+2021-01-03,2021-01-09,"Holt-Winters (damped, weekly)",3258,2972.118312,sessions
+2021-01-03,2021-01-10,"Holt-Winters (damped, weekly)",3002,2794.138629,sessions
+2021-01-10,2021-01-11,Seasonal naive,3953,3367,sessions
+2021-01-10,2021-01-12,Seasonal naive,4721,4485,sessions
+2021-01-10,2021-01-13,Seasonal naive,4570,5995,sessions
+2021-01-10,2021-01-14,Seasonal naive,4363,4660,sessions
+2021-01-10,2021-01-15,Seasonal naive,3935,4262,sessions
+2021-01-10,2021-01-16,Seasonal naive,3177,3258,sessions
+2021-01-10,2021-01-17,Seasonal naive,2988,3002,sessions
+2021-01-10,2021-01-11,"Holt-Winters (damped, weekly)",3953,4208.542497,sessions
+2021-01-10,2021-01-12,"Holt-Winters (damped, weekly)",4721,4915.914526,sessions
+2021-01-10,2021-01-13,"Holt-Winters (damped, weekly)",4570,4762.567062,sessions
+2021-01-10,2021-01-14,"Holt-Winters (damped, weekly)",4363,4347.952837,sessions
+2021-01-10,2021-01-15,"Holt-Winters (damped, weekly)",3935,3990.866996,sessions
+2021-01-10,2021-01-16,"Holt-Winters (damped, weekly)",3177,3220.910561,sessions
+2021-01-10,2021-01-17,"Holt-Winters (damped, weekly)",2988,3019.90772,sessions
+2021-01-17,2021-01-18,Seasonal naive,3610,3953,sessions
+2021-01-17,2021-01-19,Seasonal naive,4187,4721,sessions
+2021-01-17,2021-01-20,Seasonal naive,4805,4570,sessions
+2021-01-17,2021-01-21,Seasonal naive,4687,4363,sessions
+2021-01-17,2021-01-22,Seasonal naive,4089,3935,sessions
+2021-01-17,2021-01-23,Seasonal naive,3132,3177,sessions
+2021-01-17,2021-01-24,Seasonal naive,2968,2988,sessions
+2021-01-17,2021-01-18,"Holt-Winters (damped, weekly)",3610,4164.678388,sessions
+2021-01-17,2021-01-19,"Holt-Winters (damped, weekly)",4187,4874.000304,sessions
+2021-01-17,2021-01-20,"Holt-Winters (damped, weekly)",4805,4721.15292,sessions
+2021-01-17,2021-01-21,"Holt-Winters (damped, weekly)",4687,4327.309985,sessions
+2021-01-17,2021-01-22,"Holt-Winters (damped, weekly)",4089,3965.246724,sessions
+2021-01-17,2021-01-23,"Holt-Winters (damped, weekly)",3132,3200.087824,sessions
+2021-01-17,2021-01-24,"Holt-Winters (damped, weekly)",2968,3001.013139,sessions
+2021-01-24,2021-01-25,Seasonal naive,3906,3610,sessions
+2021-01-24,2021-01-26,Seasonal naive,4089,4187,sessions
+2021-01-24,2021-01-27,Seasonal naive,4599,4805,sessions
+2021-01-24,2021-01-28,Seasonal naive,4216,4687,sessions
+2021-01-24,2021-01-29,Seasonal naive,3791,4089,sessions
+2021-01-24,2021-01-30,Seasonal naive,2900,3132,sessions
+2021-01-24,2021-01-31,Seasonal naive,2841,2968,sessions
+2021-01-24,2021-01-25,"Holt-Winters (damped, weekly)",3906,4087.545547,sessions
+2021-01-24,2021-01-26,"Holt-Winters (damped, weekly)",4089,4779.840004,sessions
+2021-01-24,2021-01-27,"Holt-Winters (damped, weekly)",4599,4695.543494,sessions
+2021-01-24,2021-01-28,"Holt-Winters (damped, weekly)",4216,4325.9992,sessions
+2021-01-24,2021-01-29,"Holt-Winters (damped, weekly)",3791,3947.684017,sessions
+2021-01-24,2021-01-30,"Holt-Winters (damped, weekly)",2900,3171.959964,sessions
+2021-01-24,2021-01-31,"Holt-Winters (damped, weekly)",2841,2977.13453,sessions

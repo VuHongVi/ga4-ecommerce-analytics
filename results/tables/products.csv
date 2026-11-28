@@ -1,0 +1,964 @@
+item_id,item_name,item_category,revenue_usd,units,orders,rank,cum_share
+9195292,Google Canteen Bottle Black,Drinkware,5107,258,136,1,0.0151443712
+9195140,Google Utility BackPack,Bags,5040,51,50,2,0.03009005963
+9195130,Google Zip Hoodie F/C,Apparel,4380,87,82,3,0.04307857458
+9194259,Google Campus Bike,Accessories,4096,123,103,4,0.05522491185
+9197759,Google Incognito Techpack V2,Bags,3703,49,38,5,0.06620584127
+9199130,Super G Unisex Joggers,Shop by Brand,3259,106,100,6,0.07587012671
+9195841,Google Perk Thermal Tumbler,Lifestyle,3136,187,108,7,0.08516966618
+9196652,Google Heathered Pom Beanie,New,2964,240,181,8,0.09395915438
+9195032,Google Camp Mug Ivory,Drinkware,2873,270,199,9,0.1024787899
+9196765,Google Men's Tech Fleece Grey,Apparel,2700,36,34,10,0.1104854087
+9199131,Super G Unisex Joggers,Shop by Brand,2583,83,76,11,0.118145074
+9196717,Google Men's Tech Fleece Vest Charcoal,Apparel,2522,39,36,12,0.125623849
+9184916,Google Crewneck Sweatshirt Navy,Uncategorized Items,2508,55,52,13,0.1330611083
+9196606,Google Badge Heavyweight Pullover Black,Apparel,2482,51,46,14,0.1404212668
+9184915,Google Crewneck Sweatshirt Navy,Uncategorized Items,2464,54,54,15,0.1477280478
+9196653,Google Speckled Beanie Navy,New,2328,137,90,16,0.1546315324
+9196759,Google Women's Puff Jacket Black,Apparel,2323,25,25,17,0.16152019
+9190330,Google Crew Socks,Apparel,2288,171,141,18,0.1683050581
+9195830,Google Glass Bottle,Lifestyle,2208,117,105,19,0.174852693
+9196605,Google Badge Heavyweight Pullover Black,Apparel,2158,45,37,20,0.1812520573
+9196727,Google Woodtop Bottle Black,New,2154,88,66,21,0.1876395598
+9188227,Google Flat Front Bag Grey,Bags,2148,87,83,22,0.1940092699
+9195031,Google Thermal Tumbler Navy,Drinkware,2123,139,82,23,0.2003048446
+9184913,Google Crewneck Sweatshirt Navy,Apparel,2112,47,45,24,0.2065677998
+9195127,Google Zip Hoodie F/C,Apparel,2028,40,40,25,0.2125816601
+9199220,Google Land & Sea Cotton Cap,Apparel,1993,136,116,26,0.2184917309
+9196753,Google Men's Puff Jacket Black,Apparel,1863,20,20,27,0.2240162979
+9195709,Google Leather Strap Hat Blue,Apparel,1849,128,116,28,0.2294993491
+9195131,Google Zip Hoodie F/C,Apparel,1836,37,31,29,0.2349438499
+9196849,Android Iconic Crewneck Sweatshirt,Apparel,1804,38,38,30,0.2402934574
+9195949,Google Crew Combed Cotton Sock,Apparel,1796,126,91,31,0.2456193416
+9195359,Noogler Android Figure,Accessories,1771,130,94,32,0.2508710905
+9196615,Google Crewneck Sweatshirt Green,Apparel,1760,39,39,33,0.2560902198
+9195129,Google Zip Hoodie F/C,Apparel,1752,34,34,34,0.2612856257
+9196766,Google Men's Tech Fleece Grey,Apparel,1723,23,22,35,0.2663950347
+9196875,Google KeepCup,New,1708,60,47,36,0.2714599625
+9196758,Google Women's Puff Jacket Black,Apparel,1679,18,17,37,0.2764388932
+9196637,Google Red Speckled Tee,Apparel,1662,66,55,38,0.2813674119
+9196664,Google Sherpa Zip Hoodie Charcoal,Apparel,1610,29,26,39,0.286141729
+9185002,Google Large Standard Journal Grey,Office,1592,118,74,40,0.2908626687
+9196767,Google Men's Tech Fleece Grey,Apparel,1580,22,20,41,0.2955480234
+9196676,Google Speckled Beanie Grey,New,1576,96,66,42,0.3002215165
+9199129,Super G Unisex Joggers,Shop by Brand,1566,50,46,43,0.3048653554
+9197718,Google Incognito Zip Pack,Bags,1540,25,25,44,0.3094320935
+9195971,Google Chrome Dinosaur Collectible,Accessories,1536,61,50,45,0.31398697
+9196616,Google Crewneck Sweatshirt Green,Apparel,1529,34,32,46,0.3185210885
+9180865,Google Metallic Notebook Set,Office,1513,294,123,47,0.3230077605
+9195128,Google Zip Hoodie F/C,Apparel,1488,29,24,48,0.3274202971
+9196604,Google Badge Heavyweight Pullover Black,Apparel,1476,30,30,49,0.3317972487
+9195964,Google Seaport Tote,New,1464,30,26,50,0.3361386153
+9196275,Google Soft Modal Scarf,Apparel,1422,37,34,51,0.3403554346
+9188208,Google Packable Bag Black,Bags,1416,86,50,52,0.3445544613
+9196629,Google Navy Speckled Tee,Apparel,1410,56,54,53,0.3487356956
+9184914,Google Crewneck Sweatshirt Navy,Apparel,1408,31,30,54,0.352910999
+9196764,Google Men's Tech Fleece Grey,Apparel,1386,19,15,55,0.3570210633
+9196850,Android Iconic Crewneck Sweatshirt,Apparel,1364,30,26,56,0.3610658885
+9200320,Google Black Cloud Zip Hoodie,Apparel,1363,24,20,57,0.3651077483
+9200321,Google Black Cloud Zip Hoodie,Apparel,1336,24,18,58,0.3690695419
+9196755,Google Men's Puff Jacket Black,Apparel,1334,14,13,59,0.3730254047
+9196647,Google Sherpa Zip Hoodie Navy,Apparel,1334,24,24,60,0.3769812675
+9199224,Google Land & Sea Nalgene Water Bottle,Drinkware,1325,64,57,61,0.3809104415
+9196663,Google Sherpa Zip Hoodie Charcoal,Apparel,1320,24,22,62,0.3848247885
+9185158,Google Crewneck Sweatshirt Grey,Uncategorized Items,1309,29,27,63,0.3887065159
+9195959,Google Large Tote White,Bags,1298,122,73,64,0.3925556238
+9196614,Google Crewneck Sweatshirt Green,Apparel,1265,28,28,65,0.3963068729
+9196628,Google Navy Speckled Tee,Apparel,1248,50,45,66,0.4000077101
+9196863,Google Hemp Tote,Clearance,1248,96,49,67,0.4037085472
+9196636,Google Red Speckled Tee,Apparel,1242,50,50,68,0.4073915919
+9195948,Google Crew Striped Athletic Sock,Apparel,1224,86,56,69,0.4110212591
+9199127,Google Blue Stojo Cup,Shop by Brand,1220,58,42,70,0.4146390646
+9200314,Google Camp Mug Gray,Shop by Brand,1215,116,99,71,0.4182420431
+9196648,Google Sherpa Zip Hoodie Navy,Apparel,1211,21,20,72,0.4218331599
+9181148,Gift Card- $100.00,Gift Cards,1200,12,1,73,0.4253916571
+9196848,Android Iconic Crewneck Sweatshirt,Apparel,1199,27,27,74,0.4289471889
+9188203,Google Clear Pen 4-Pack,Office,1187,385,137,75,0.4324671358
+9196738,Google Cork Base Tumbler,New,1170,52,39,76,0.4359366706
+9188192,YouTube Twill Sandwich Cap Black,Apparel,1145,100,84,77,0.4393320701
+9196617,Google Crewneck Sweatshirt Green,Apparel,1133,24,24,78,0.4426918846
+9197456,Google Super G Tumbler (Red Lid),Lifestyle,1106,49,42,79,0.4459716328
+9196602,Google Badge Heavyweight Pullover Black,Apparel,1083,23,21,80,0.4491831766
+9196862,Google Black Cork Journal,New,1053,104,83,81,0.4523057579
+9180819,Google Laptop and Cell Phone Stickers,Google,1048,396,137,82,0.4554135122
+9181149,Gift Card - $25.00,Gift Cards,1025,41,8,83,0.4584530619
+9196966,Google NYC Campus Zip Hoodie,Campus Collection,1025,31,21,84,0.4614926117
+9195741,Google Dino Game Tee,Apparel,992,30,30,85,0.4644343027
+9196733,Google Cotopaxi Shell,Apparel,960,25,25,86,0.4672811005
+9195792,YouTube Icon Tee Charcoal,Apparel,955,48,47,87,0.4701130713
+9195712,YouTube Leather Strap Hat Black,Apparel,951,91,69,88,0.4729331803
+9196967,Google NYC Campus Zip Hoodie,Campus Collection,950,28,25,89,0.475750324
+9196754,Google Men's Puff Jacket Black,Apparel,943,10,10,90,0.4785467097
+9196869,Google Utensil Set,New,939,72,36,91,0.4813312338
+9188229,Google 24oz Ring Bottle Blue,Google,932,162,43,92,0.484095
+9197720,Google Incognito Dopp Kit V2,Bags,927,24,16,93,0.4868439391
+9184917,Google Crewneck Sweatshirt Navy,Uncategorized Items,924,20,19,94,0.489583982
+9185150,Google Women's Microfleece Jacket Black,Uncategorized Items,915,15,15,95,0.4922973362
+9195197,Google F/C Longsleeve Charcoal,Apparel,906,37,32,96,0.4949840016
+9195961,Google Campus Bike Mini Backpack,Lifestyle,904,27,18,97,0.4976647362
+9196655,Google Raincoat Navy,Apparel,888,9,9,98,0.5002980241
+9196719,Google Men's Tech Fleece Vest Charcoal,Apparel,883,13,11,99,0.502916485
+9196661,Google Sherpa Zip Hoodie Charcoal,Apparel,880,16,16,100,0.5055260497
+9194988,Google Women's Grid Zip-Up,Apparel,878,17,15,101,0.5081296835
+9200199,Google Bear Baby Blanket Beige,Shop by Brand,875,46,32,102,0.5107244211
+9196950,Google NYC Campus Mug,Campus Collection,872,125,88,103,0.5133102624
+9195742,Google Dino Game Tee,Apparel,872,25,22,104,0.5158961037
+9195835,Google Campus Bike Corkbase Mug Blue,Lifestyle,871,60,47,105,0.5184789797
+9195132,Google Zip Hoodie F/C,Apparel,864,17,17,106,0.5210410977
+9199125,Google Land & Sea Mug,Shop by Brand,851,59,50,107,0.5235646653
+9196613,Google Crewneck Sweatshirt Green,Apparel,847,18,18,108,0.5260763713
+9195198,Google F/C Longsleeve Charcoal,Apparel,846,33,30,109,0.5285851118
+9195552,Google Unisex Eco Tee Black,Uncategorized Items,842,43,41,110,0.5310819907
+9196649,Google Sherpa Zip Hoodie Navy,Apparel,839,15,14,111,0.5335699734
+9188221,Google Utility Bag Grey,Bags,835,129,59,112,0.5360460944
+9197004,Google Austin Campus Mug,Campus Collection,833,116,76,113,0.5385162846
+9197719,Google Incognito Laptop Organizer,Bags,831,17,17,114,0.5409805439
+9199084,Google Land & Sea Journal Set,Google,819,65,55,115,0.5434092183
+9196768,Google Men's Tech Fleece Grey,Apparel,817,11,11,116,0.5458319618
+9195831,Google Campus Bike Bottle,Lifestyle,811,36,34,117,0.5482369129
+9190334,YouTube Crew Socks,Apparel,799,59,42,118,0.550606279
+9195203,Google F/C Longsleeve Ash,Apparel,798,32,31,119,0.5529726796
+9195840,YouTube Play Mug,Lifestyle,796,73,54,120,0.5553331495
+9188315,Google Magnet,Accessories,795,124,100,121,0.5576906539
+9196742,Google Men's Softshell Moss,Apparel,791,9,9,122,0.5600362967
+9196662,Google Sherpa Zip Hoodie Charcoal,Apparel,784,14,14,123,0.5623611815
+9194989,Google Women's Grid Zip-Up,Apparel,776,15,15,124,0.5646623431
+9200322,Google Black Cloud Zip Hoodie,Apparel,771,14,10,125,0.5669486776
+9197586,Google Seattle Campus Mug,Campus Collection,771,110,61,126,0.5692350121
+9199132,Super G Unisex Joggers,Shop by Brand,763,25,24,127,0.5714976232
+9196706,Google Cup Cap Tumbler Grey,New,756,30,25,128,0.5737394765
+9195267,Google Incognito Messenger Bag,Bags,750,12,12,129,0.5759635373
+9195248,Google Toddler FC Zip Hoodie,Apparel,749,26,26,130,0.5781846326
+9195939,Google Campus Bike Grid Task Pad,Office,748,72,21,131,0.5804027626
+9196734,Google Cotopaxi Shell,Apparel,742,19,18,132,0.5826031
+9185159,Google Crewneck Sweatshirt Grey,Uncategorized Items,737,16,15,133,0.5847886104
+9200710,Google Knit Blanket,Lifestyle,719,10,9,134,0.5869207434
+9199082,Google Land & Sea Tote Bag,Bags,716,43,36,135,0.5890439801
+9196665,Google Sherpa Zip Hoodie Charcoal,Apparel,715,13,13,136,0.5911642513
+9195196,Google F/C Longsleeve Charcoal,Apparel,708,27,24,137,0.5932637647
+9195126,Google Zip Hoodie F/C,Apparel,708,14,14,138,0.5953632781
+9195249,Google Toddler FC Zip Hoodie,Apparel,707,25,24,139,0.597459826
+9195204,Google F/C Longsleeve Ash,Apparel,702,28,27,140,0.5995415469
+9195250,Google Toddler FC Zip Hoodie,Apparel,700,25,25,141,0.601617337
+9196866,Google ApPeel Journal Red,New,697,45,22,142,0.6036842308
+9196638,Google Red Speckled Tee,Apparel,690,28,28,143,0.6057303667
+9195202,Google F/C Longsleeve Ash,Apparel,690,28,26,144,0.6077765026
+9198448,Daddy Works at Google Book,Small Goods,688,42,41,145,0.6098167077
+9196384,Google Mural Mug,Drinkware,675,47,42,146,0.6118183624
+9196788,Google Mural Socks,New,669,55,48,147,0.6138022247
+9196716,Google Men's Tech Fleece Vest Charcoal,Apparel,662,10,10,148,0.615765329
+9195551,Google Unisex Eco Tee Black,Uncategorized Items,657,35,34,149,0.6177136062
+9195945,Google Campus Bike Tote Navy,Bags,655,72,54,150,0.6196559526
+9194987,Google Women's Grid Zip-Up,Apparel,652,12,12,151,0.6215894028
+9196380,Google Mural Sticky Note Pad,Office,642,56,45,152,0.6234931988
+9196718,Google Men's Tech Fleece Vest Charcoal,Apparel,631,9,7,153,0.6253643753
+9195206,Google F/C Longsleeve Ash,Apparel,630,25,25,154,0.6272325863
+9185155,Google Crewneck Sweatshirt Grey,Uncategorized Items,627,14,14,155,0.6290919012
+9196646,Google Sherpa Zip Hoodie Navy,Apparel,619,11,11,156,0.6309274927
+9196630,Google Navy Speckled Tee,Apparel,618,25,17,157,0.6327601187
+9196902,#IamRemarkable Journal,Stationery,615,86,37,158,0.6345838486
+9195295,Android Techie 3D Framed Art,Accessories,604,36,35,159,0.6363749589
+9196274,YouTube Transmission Journal Red,Office,604,44,20,160,0.6381660691
+9196631,Google Navy Speckled Tee,Apparel,600,24,22,161,0.6399453178
+9196752,Google Men's Puff Jacket Black,Apparel,598,6,6,162,0.6417186356
+9188189,Google 16 oz Tumbler Blue,Drinkware,595,54,21,163,0.6434830571
+9196618,Google Crewneck Sweatshirt Green,Apparel,594,13,12,164,0.6452445132
+9196621,Google Heather Green Speckled Tee,Apparel,585,25,25,165,0.6469792806
+9196785,Google Keychain,New,585,89,65,166,0.6487140481
+9195739,Google Dino Game Tee,Apparel,584,18,18,167,0.6504458501
+9196656,Google Raincoat Navy,Apparel,576,6,6,168,0.6521539287
+9195710,Google Leather Strap Hat Black,Apparel,575,40,36,169,0.653859042
+9196741,Google Men's Softshell Moss,Apparel,573,7,7,170,0.6555582244
+9196383,Google Mural Bottle,Drinkware,557,29,25,171,0.6572099602
+9200364,White Google Shoreline Bottle,Shop by Brand,554,26,19,172,0.6588527998
+9196608,Google Badge Heavyweight Pullover Black,Apparel,552,12,12,173,0.6604897085
+9196737,Google Felt Refillable Journal,Clearance,546,33,27,174,0.6621088248
+9196731,Google Cotopaxi Shell,Apparel,542,14,14,175,0.6637160794
+9196800,Android Iconic Mug Gray,New,542,37,30,176,0.665323334
+9195962,Essential Canvas Tote,New,541,21,16,177,0.6669276231
+9185157,Google Crewneck Sweatshirt Grey,Clearance,539,12,12,178,0.6685259815
+9197569,Google PNW Campus Mug,Campus Collection,539,76,54,179,0.6701243398
+9196846,Android Iconic Notebook,New,538,39,8,180,0.6717197328
+9195195,Google F/C Longsleeve Charcoal,Apparel,534,21,21,181,0.673303264
+9196901,#IamRemarkable Water Bottle,Drinkware,531,43,29,182,0.6748778991
+9196757,Google Men's Puff Jacket Black,Apparel,529,5,5,183,0.6764466033
+9196657,Google Raincoat Navy,Apparel,528,5,5,184,0.6780123421
+9196777,Google Sherpa Vest Black,Apparel,520,8,8,185,0.6795543575
+9188197,Google See-No Hear-No Set,Electronics Accessories,519,51,46,186,0.6810934076
+9195549,Google Unisex Eco Tee Black,Uncategorized Items,518,28,25,187,0.6826294922
+9195912,Womens Google Striped LS,Apparel,508,31,30,188,0.6841359227
+9195928,Google Premium Sunglasses,Accessories,505,43,29,189,0.685633457
+9195548,Android Buoy Bottle,Drinkware,504,112,52,190,0.6871280258
+9196801,Android Iconic Glass Bottle Green,Clearance,503,37,16,191,0.6886196293
+9198825,Mural Food Container,Lifestyle,503,15,14,192,0.6901112327
+9197457,Google Super G Tumbler (Blue Lid),Lifestyle,502,22,22,193,0.6915998707
+9184988,Google Emoji Sticker Pack,Accessories,499,114,50,194,0.6930796125
+9195199,Google F/C Longsleeve Charcoal,Apparel,498,20,18,195,0.6945563888
+9196623,Google Heather Green Speckled Tee,Apparel,498,22,22,196,0.6960331652
+9197426,Google SF Campus Bottle,Campus Collection,496,43,34,197,0.6975040107
+9196832,Android Pocket Onesie Navy,Apparel,495,26,24,198,0.6989718908
+9185010,Google Bot,Accessories,492,60,37,199,0.7004308747
+9195738,Google Dino Game Tee,Apparel,488,15,13,200,0.7018779969
+9196965,Google NYC Campus Zip Hoodie,Campus Collection,483,15,11,201,0.7033102921
+9196756,Google Men's Puff Jacket Black,Apparel,483,5,5,202,0.7047425872
+9196743,Google Men's Softshell Moss,Apparel,474,6,6,203,0.7061481936
+9188210,Google Mesh Bag Red,Bags,473,97,13,204,0.7075508346
+9195296,Android Super Hero 3D Framed Art,Accessories,468,29,29,205,0.7089386485
+9188201,Google Pen White,Office,468,309,98,206,0.7103264625
+9195825,YouTube Standards Zip Hoodie Black,Apparel,468,9,9,207,0.7117142764
+9196760,Google Women's Puff Jacket Black,Apparel,460,5,5,208,0.713078367
+9196977,Google Chicago Campus Mug,Campus Collection,455,64,55,209,0.7144276305
+9200319,Google Black Cloud Zip Hoodie,Apparel,454,8,7,210,0.7157739287
+9196603,Google Badge Heavyweight Pullover Black,Apparel,450,9,9,211,0.7171083651
+9197810,Supernatural Paper Backpack,Bags,450,9,9,212,0.7184428016
+9197568,Google PNW Campus Bottle,Campus Collection,447,40,8,213,0.7197683418
+9196951,Google NYC Campus Bottle,Campus Collection,442,39,34,214,0.721079055
+9196645,Google Sherpa Zip Hoodie Navy,Apparel,440,8,8,215,0.7223838373
+9197951,Google Sunnyvale Campus Mug,Campus Collection,438,62,51,216,0.7236826888
+9195205,Google F/C Longsleeve Ash,Apparel,438,18,16,217,0.7249815403
+9196671,Google Infant Hero Onesie Grey,Apparel,438,31,24,218,0.7262803918
+9185152,Google Women's Microfleece Jacket Black,Uncategorized Items,435,7,7,219,0.727570347
+9199737,Super G Unisex Joggers,Apparel,434,14,14,220,0.7288573369
+9196917,#IamRemarkable Unisex Hoodie,Apparel,433,16,14,221,0.7301413613
+9199205,Google Land & Sea French Terry Sweatshirt,Shop by Brand,429,9,9,222,0.7314135241
+9184981,Google Small Standard Journal Navy,Lifestyle,428,76,47,223,0.7326827214
+9197707,Google PNW Campus Zip Hoodie,Clearance,426,13,11,224,0.7339459879
+9196895,Google Cork Passport Holder,Accessories,426,26,21,225,0.7352092545
+9196843,Android Iconic Backpack,New,425,21,7,226,0.7364695556
+9198447,Mommy Works at Google Book,Small Goods,420,25,25,227,0.7377150296
+9196732,Google Cotopaxi Shell,Apparel,418,11,9,228,0.7389545728
+9188191,YouTube 25 oz Gear Cap Bottle Black,Drinkware,416,18,18,229,0.7401881852
+9196728,Android Iconic Socks,New,413,29,20,230,0.7414129013
+9197414,Google SF Campus Zip Hoodie,Clearance,411,12,12,231,0.7426316866
+9197400,Google LA Campus Mug,Campus Collection,402,55,51,232,0.7438237832
+9195918,Google Summer19 Crew Grey,Apparel,401,11,11,233,0.7450129144
+9196729,Google LoveHandle Black,New,400,48,30,234,0.7461990801
+9196624,Google Heather Green Speckled Tee,Apparel,398,18,18,235,0.747379315
+9196769,Google Men's Tech Fleece Grey,Apparel,391,5,4,236,0.7485387921
+9196770,Google Women's Tech Fleece Grey,Apparel,391,5,5,237,0.7496982691
+9185146,Google Mens Microfleece Jacket Black,Uncategorized Items,389,9,9,238,0.7508518153
+9196381,Google Mural Notebook,Office,389,26,20,239,0.7520053615
+9196783,YouTube Iconic Play Pin,New,381,55,27,240,0.7531351843
+9196855,Android Iconic Hat White,New,381,28,23,241,0.7542650072
+9197423,Google SF Campus Tote,Campus Collection,376,60,35,242,0.755380003
+9196390,Supernatural Paper Tote,Bags,376,16,16,243,0.7564949988
+9197994,YouTube Jotter Task Pad,Shop by Brand,376,140,53,244,0.7576099946
+9196812,Android Pocket Tee Navy,Apparel,376,14,14,245,0.7587249904
+9195798,YouTube Icon Tee Grey,Apparel,373,19,18,246,0.75983109
+9196666,Google Sherpa Zip Hoodie Charcoal,Apparel,372,6,6,247,0.7609342241
+9196814,Android Pocket Tee Navy,Apparel,369,15,15,248,0.762028462
+9196761,Google Women's Puff Jacket Black,Apparel,368,4,4,249,0.7631197345
+9195966,Google Clear Framed Yellow Shades,Accessories,366,111,44,250,0.7642050762
+9200600,Google Bot (Multicolored),Lifestyle,364,44,35,251,0.765284487
+9196724,Google Women's Tech Fleece Vest Charcoal,Apparel,363,8,8,252,0.7663609324
+9196723,Google Women's Tech Fleece Vest Charcoal,Apparel,363,8,7,253,0.7674373779
+9184981,Google Small Standard Journal Navy,Notebooks & Journals,363,57,6,254,0.7685138233
+9195265,Google Incognito Flap Pack,Bags,360,6,6,255,0.7695813725
+9195911,Womens Google Striped LS,Apparel,360,22,22,256,0.7706489216
+9196894,Google Cork Card Holder,Accessories,359,26,24,257,0.7717135054
+9195550,Google Unisex Eco Tee Black,Uncategorized Items,358,19,19,258,0.7727751237
+9200323,Google Black Cloud Zip Hoodie,Apparel,358,6,4,259,0.7738367421
+9196771,Google Women's Tech Fleece Grey,Apparel,355,5,5,260,0.7748894642
+9196772,Google Women's Tech Fleece Grey,Apparel,355,5,5,261,0.7759421863
+9197412,Google SF Campus Zip Hoodie,Clearance,353,11,10,262,0.7769889776
+9199220,Google Land & Sea Cotton Cap,(not set),353,26,4,263,0.7780357688
+9196693,Google Youth Hero Tee Grey,Apparel,352,18,16,264,0.7790795947
+9199133,Super G Unisex Joggers,Shop by Brand,350,11,10,265,0.7801174897
+9196922,Google Cambridge Campus Mug,Campus Collection,347,48,44,266,0.7811464885
+9195735,Google Campus Bike Eco Tee Navy,Apparel,345,16,15,267,0.7821695565
+9180825,Google Sunglasses,Uncategorized Items,345,111,51,268,0.7831926244
+9188234,Google Twill Cap Charcoal,Apparel,345,31,27,269,0.7842156924
+9196784,Google Emoji Magnet Set,Small Goods,344,40,35,270,0.7852357949
+9196735,Google Cotopaxi Shell,Apparel,342,9,9,271,0.7862499666
+9196813,Android Pocket Tee Navy,Apparel,340,14,14,272,0.7872582075
+9180827,Google Sunglasses,Uncategorized Items,338,109,48,273,0.7882605176
+9196854,Android Iconic Hat Green,New,336,24,24,274,0.7892568968
+9196779,Google Sherpa Vest Black,Apparel,331,5,5,275,0.790238449
+9196720,Google Men's Tech Fleece Vest Charcoal,Apparel,331,5,5,276,0.7912200011
+9196775,Google Sherpa Vest Black,Apparel,331,5,5,277,0.7922015533
+9196721,Google Men's Tech Fleece Vest Charcoal,Apparel,331,5,5,278,0.7931831054
+9185149,Google Women's Microfleece Jacket Black,Uncategorized Items,330,5,5,279,0.7941616922
+9195913,Womens Google Striped LS,Apparel,328,20,20,280,0.7951343481
+9196694,Google Youth Hero Tee Grey,Apparel,325,16,13,281,0.7960981078
+9195827,YouTube Standards Zip Hoodie Black,Apparel,324,6,6,282,0.797058902
+9185160,Google Crewneck Sweatshirt Grey,Uncategorized Items,319,7,7,283,0.7980048692
+9196748,Google Women's Softshell Moss,Apparel,316,4,4,284,0.7989419402
+9196747,Google Women's Softshell Moss,Apparel,316,4,4,285,0.7998790111
+9195553,Google Unisex Eco Tee Black,Uncategorized Items,316,16,16,286,0.800816082
+9185151,Google Women's Microfleece Jacket Black,Uncategorized Items,315,5,5,287,0.8017501876
+9197603,Google Kirkland Campus Mug,Campus Collection,314,46,19,288,0.8026813277
+9184912,Google Crewneck Sweatshirt Navy,Apparel,308,7,7,289,0.8035946753
+9196939,Google Cambridge Campus Zip Hoodie,Campus Collection,306,9,9,290,0.8045020921
+9195211,Google Tudes Recycled Tee,Apparel,306,12,12,291,0.8054095089
+9196711,Google Split Seam Tee Olive,Apparel,304,14,14,292,0.8063109949
+9180818,Keyboard DOT Sticker,Office,304,177,67,293,0.8072124808
+9195882,Unisex Google Pocket Tee Grey,Apparel,300,17,16,294,0.8081021051
+9195244,Google Infant Charcoal Onesie,Apparel,300,15,14,295,0.8089917295
+9194990,Google Women's Grid Zip-Up,Apparel,300,6,6,296,0.8098813538
+9196762,Google Women's Puff Jacket Black,Apparel,299,3,3,297,0.8107680127
+9197413,Google SF Campus Zip Hoodie,Clearance,298,9,8,298,0.8116517062
+9188310,Android SM S/F18 Sticker Sheet,Accessories,293,158,101,299,0.8125205726
+9196907,#IamRemarkable Unisex T-Shirt,Apparel,291,29,19,300,0.8133835081
+9195237,Google Toddler FC Tee Charcoal,Apparel,290,14,13,301,0.8142434783
+9196786,Google Lapel Pin,New,290,43,39,302,0.8151034485
+9196635,Google Red Speckled Tee,Apparel,288,11,11,303,0.8159574878
+9197020,Google Austin Campus Zip Hoodie,Campus Collection,288,9,9,304,0.8168115272
+9196607,Google Badge Heavyweight Pullover Black,Apparel,288,6,6,305,0.8176655665
+9188209,Google Mesh Bag Blue,Bags,287,56,32,306,0.8185166404
+9197026,Google Austin Campus Tote,Campus Collection,286,42,18,307,0.8193647489
+9195919,Google Summer19 Crew Grey,Apparel,280,8,8,308,0.820195065
+9196870,Google Sustainable Pencil Pouch,Clearance,278,33,28,309,0.8210194502
+9188233,Google Phone Stand Bamboo,Accessories,277,66,52,310,0.8218408699
+9196858,Google Recycled Writing Set,Clearance,276,80,46,311,0.8226593243
+9195736,Google Campus Bike Eco Tee Navy,Apparel,275,13,11,312,0.8234748133
+9196722,Google Women's Tech Fleece Vest Charcoal,Apparel,275,6,6,313,0.8242903022
+9184829,Google Light Pen Blue,Writing Instruments,274,150,81,314,0.8251028257
+9197380,Google LA Campus Unisex Tee,Clearance,274,19,18,315,0.8259153493
+9188198,Google Small Cable Organizer Blue,Accessories,273,112,20,316,0.8267249074
+9180826,Google Sunglasses,Uncategorized Items,270,86,39,317,0.8275255693
+9195200,Google F/C Longsleeve Charcoal,Apparel,270,11,10,318,0.8283262312
+9196857,Android Iconic Beanie,New,268,30,26,319,0.8291209622
+9196856,Android Iconic Hat Black,Clearance,266,28,25,320,0.8299097624
+9196938,Google Cambridge Campus Zip Hoodie,Campus Collection,265,8,8,321,0.8306955972
+9195238,Google Toddler FC Tee Charcoal,Apparel,265,13,12,322,0.8314814321
+9196994,Google Chicago Campus Zip Hoodie,Campus Collection,265,8,8,323,0.8322672669
+9196847,Android Iconic Crewneck Sweatshirt,Apparel,264,6,6,324,0.8330501363
+9196978,Google Chicago Campus Bottle,Campus Collection,264,23,15,325,0.8338330057
+9199201,Google Land & Sea French Terry Sweatshirt,Shop by Brand,264,6,6,326,0.834615875
+9195731,Google Campus Bike Eco Tee Navy,Apparel,260,13,10,327,0.8353868828
+9184850,Google Tee Yellow,Clearance,258,28,26,328,0.8361519597
+9196745,Google Men's Softshell Moss,Apparel,257,3,3,329,0.8369140712
+9180823,Google Mini Kick Ball,Fun,257,151,36,330,0.8376761827
+9196744,Google Men's Softshell Moss,Apparel,257,3,3,331,0.8384382942
+9197592,Google Kirkland Campus Unisex Tee,Clearance,256,18,11,332,0.8391974403
+9196412,Google Beekeepers Tee Mint,Apparel,252,18,18,333,0.8399447247
+9196968,Google NYC Campus Zip Hoodie,Campus Collection,251,7,7,334,0.8406890437
+9195801,YouTube Icon Tee Grey,Apparel,250,13,13,335,0.8414303973
+9181151,Gift Card - $50.00,Gift Cards,250,5,3,336,0.8421717509
+9195226,Google Youth FC Tee Charcoal,Apparel,250,12,12,337,0.8429131045
+9195231,Google Youth FC Longsleeve Charcoal,Apparel,246,9,9,338,0.8436425964
+9195236,Google Toddler FC Tee Charcoal,Apparel,245,12,12,339,0.8443691229
+9197368,Google Boulder Campus Mug,Campus Collection,244,34,31,340,0.845092684
+9196658,Google Raincoat Navy,Apparel,240,2,2,341,0.8458043835
+9196916,#IamRemarkable Unisex Hoodie,Apparel,239,9,7,342,0.8465131175
+9195968,Google Clear Framed Gray Shades,Accessories,238,75,40,343,0.8472188861
+9200362,Google Cloud Pen,Shop by Brand,236,94,41,344,0.8479187239
+9195967,Google Clear Framed Blue Shades,Accessories,235,74,50,345,0.8486155963
+9196993,Google Chicago Campus Zip Hoodie,Campus Collection,234,7,6,346,0.8493095033
+9195936,Google Color Block Notebook,Stationery,234,23,16,347,0.8500034102
+9196389,Supernatural Paper Lunch Sack,Bags,233,12,12,348,0.8506943518
+9197705,Google PNW Campus Zip Hoodie,Clearance,233,7,7,349,0.8513852933
+9188228,Google 24 oz Ring Bottle Red,Google,232,39,28,350,0.8520732695
+9195791,YouTube Icon Tee Charcoal,Apparel,232,12,12,351,0.8527612456
+9195247,Google Infant Charcoal Onesie,Apparel,230,10,10,352,0.8534432909
+9195201,Google F/C Longsleeve Ash,Apparel,228,9,9,353,0.8541194054
+9195946,Google Campus Bike Carry Pouch,Bags,228,35,23,354,0.8547955199
+9195881,Unisex Google Pocket Tee Grey,Apparel,228,13,13,355,0.8554716343
+9200364,Google Shoreline Water Bottle,Shop by Brand,225,10,9,356,0.8561388526
+9197386,Google LA Campus Zip Hoodie,Clearance,225,7,6,357,0.8568060708
+9195245,Google Infant Charcoal Onesie,Apparel,225,11,11,358,0.857473289
+9195246,Google Infant Charcoal Onesie,Apparel,225,11,10,359,0.8581405073
+9195228,Google Youth FC Tee Charcoal,Apparel,225,11,10,360,0.8588077255
+9196891,Google Medium Pet Leash (Blue/Green),Accessories,224,8,7,361,0.8594719783
+9197986,Google Sunnyvale Campus Zip Hoodie,Campus Collection,224,7,7,362,0.8601362311
+9197706,Google PNW Campus Zip Hoodie,Clearance,224,7,7,363,0.860800484
+9196699,Google Youth Hero Tee Maroon,Apparel,224,11,11,364,0.8614647368
+9197988,Google Sunnyvale Campus Zip Hoodie,Campus Collection,224,7,7,365,0.8621289896
+9188207,Google Laptop Sleeve Charcoal,Accessories,224,13,12,366,0.8627932424
+9197021,Google Austin Campus Zip Hoodie,Campus Collection,224,7,7,367,0.8634574952
+9184830,Google Light Pen Red,Writing Instruments,223,123,66,368,0.8641187826
+9195229,Google Youth FC Longsleeve Charcoal,Apparel,222,9,8,369,0.8647771046
+9196661,Google Sherpa Zip Hoodie Charcoal,(not set),221,4,1,370,0.8654324612
+9196780,Google Sherpa Vest Black,Apparel,221,3,3,371,0.8660878178
+9195799,YouTube Icon Tee Grey,Apparel,220,12,12,372,0.8667402089
+9196664,Google Sherpa Zip Hoodie Charcoal,(not set),220,4,2,373,0.8673926001
+9195263,Google Toddler FC Tee Charcoal,Apparel,220,11,10,374,0.8680449913
+9196918,#IamRemarkable Unisex Hoodie,Apparel,219,8,6,375,0.868694417
+9184831,Google Light Pen Green,Writing Instruments,219,121,61,376,0.8693438428
+9195937,Google Confetti Task Pad,Office,217,34,23,377,0.8699873377
+9195230,Google Youth FC Longsleeve Charcoal,Apparel,216,9,9,378,0.8706278672
+9195938,Google Confetti Slim Task Pad,Office,216,63,29,379,0.8712683967
+9197005,Google Austin Campus Bottle,Campus Collection,216,19,14,380,0.8719089262
+9195927,Google Blue Kids Sunglasses,Accessories,215,50,36,381,0.8725464903
+9196709,Google Split Seam Tee Olive,Apparel,215,10,9,382,0.8731840544
+9197713,Google PNW Campus Unisex Tee,Clearance,214,15,15,383,0.873818653
+9197387,Google LA Campus Zip Hoodie,Clearance,210,6,6,384,0.8744413901
+9195294,Snowflake Android Cardboard Sculpture,Accessories,208,25,23,385,0.8750581963
+9195802,YouTube Icon Tee Grey,Apparel,208,10,10,386,0.8756750024
+9196864,Google Cork Pencil Pouch,New,207,30,23,387,0.8762888432
+9184749,Android Large Removable Sticker Sheet,Accessories,207,118,48,388,0.876902684
+9196695,Google Youth Hero Tee Grey,Apparel,205,10,10,389,0.8775105939
+9196427,Stan and Friends Tee Green,Apparel,204,14,14,390,0.8781155385
+9196892,Google Large Pet Leash (Blue/Green),Accessories,203,7,7,391,0.8787175176
+9197978,Google Mountain View Campus Zip Hoodie,Campus Collection,201,6,6,392,0.8793135659
+9197981,Google Mountain View Campus Zip Hoodie,Campus Collection,201,6,6,393,0.8799096142
+9197953,Google Sunnyvale Campus Bottle,Campus Collection,197,17,13,394,0.8804938008
+9196805,Android Pocket Tee Green,Apparel,196,8,8,395,0.881075022
+9195794,YouTube Icon Tee Charcoal,Apparel,195,10,8,396,0.8816532778
+9196861,Google Cork Journal,New,194,27,23,397,0.8822285682
+9197356,Google Boulder Campus Zip Hoodie,Clearance,192,6,6,398,0.8827979278
+9197989,Google Sunnyvale Campus Zip Hoodie,Campus Collection,192,6,6,399,0.8833672873
+9196654,Google Raincoat Navy,Apparel,192,2,2,400,0.8839366469
+9197980,Google Mountain View Campus Zip Hoodie,Campus Collection,192,6,6,401,0.8845060064
+9196776,Google Sherpa Vest Black,Apparel,189,3,3,402,0.8850664698
+9185156,Google Crewneck Sweatshirt Grey,Uncategorized Items,187,4,4,403,0.8856210023
+9180842,Maze Pen,Office,187,217,45,404,0.8861755347
+9196270,Google Mural Sticker Sheet,Small Goods,183,79,65,405,0.8867182056
+9197939,Google Decal,Stationery,180,265,62,406,0.8872519802
+9200324,Google Black Cloud Zip Hoodie,Apparel,179,3,3,407,0.8877827893
+9196830,Android Pocket Onesie Navy,Apparel,178,9,9,408,0.8883106331
+9197370,Google Infant Hero Tee Olive,Apparel,176,12,12,409,0.888832546
+9185158,Google Crewneck Sweatshirt Grey,(not set),176,4,2,410,0.8893544589
+9195227,Google Youth FC Tee Charcoal,Apparel,175,8,6,411,0.8898734065
+9200316,Google Aluminum Bottle Red,Shop by Brand,175,26,22,412,0.890392354
+9197814,Google Large Pet Leash (Red/Yellow),Accessories,175,6,6,413,0.8909113015
+9188311,Android Lumberjack Pin,Accessories,174,40,30,414,0.8914272836
+9188194,Google Mouse Pad Navy,Accessories,173,42,24,415,0.8919403003
+9197379,Google LA Campus Unisex Tee,Clearance,172,12,11,416,0.8924503515
+9197963,Google Sunnyvale Campus Unisex Tee,Campus Collection,172,12,12,417,0.8929604028
+9200344,Google Chrome Dino Light Up Water Bottle,Shop by Brand,172,9,6,418,0.8934704541
+9196995,Google Chicago Campus Zip Hoodie,Campus Collection,169,5,5,419,0.8939716091
+9195555,Google Unisex Eco Tee Black,Uncategorized Items,168,9,6,420,0.8944697987
+9196890,Google Large Pet Collar (Blue/Green),Accessories,168,6,6,421,0.8949679884
+9196710,Google Split Seam Tee Olive,Apparel,168,8,7,422,0.895466178
+9196889,Google Medium Pet Collar (Blue/Green),Accessories,168,6,5,423,0.8959643676
+9196872,Google Felt Luggage Tag,Clearance,168,26,20,424,0.8964625572
+9196811,Android Pocket Tee Navy,Apparel,167,7,7,425,0.8969577814
+9195942,Google Confetti Accessory Pouch,Bags,167,16,14,426,0.8974530056
+9196691,Google Youth Badge Tee Olive,Apparel,166,12,9,427,0.8979452644
+9196650,Google Sherpa Zip Hoodie Navy,Apparel,165,3,3,428,0.8984345578
+9196908,#IamRemarkable Unisex T-Shirt,Apparel,163,16,14,429,0.8989179203
+9196782,Google Maps Pin,New,163,25,23,430,0.8994012828
+9196642,Google Toddler Tee White,Apparel,162,8,8,431,0.89988168
+9196966,Google NYC Campus Zip Hoodie,(not set),162,5,2,432,0.9003620771
+9196822,Android Pocket Toddler Tee Navy,Apparel,162,9,9,433,0.9008424742
+9184979,Android Large Trace Journal Black,Notebooks & Journals,162,24,21,434,0.9013228714
+9197354,Google Boulder Campus Zip Hoodie,Clearance,160,5,5,435,0.9017973377
+9197355,Google Boulder Campus Zip Hoodie,Clearance,160,5,5,436,0.902271804
+9184842,Google Tee Red,Clearance,159,17,17,437,0.9027433048
+9196740,Google Men's Softshell Moss,Apparel,158,2,2,438,0.9032118403
+9197405,Google SF Campus Unisex Tee,Clearance,158,11,11,439,0.9036803758
+9196749,Google Women's Softshell Moss,Apparel,158,2,2,440,0.9041489112
+9196698,Google Youth Hero Tee Maroon,Apparel,157,8,8,441,0.9046144813
+9184858,Google Tee Green,Clearance,155,17,17,442,0.9050741205
+9184866,Google Tee Blue,Uncategorized Items,154,17,14,443,0.9055307943
+9196824,Android Pocket Toddler Tee Navy,Apparel,154,8,8,444,0.9059874682
+9196859,Google Recycled Pen Black,New,153,84,44,445,0.9064411766
+9196407,Android Garden Tee Orange,Apparel,152,9,9,446,0.9068919195
+9196736,Google Cotopaxi Shell,Apparel,152,4,4,447,0.9073426625
+9196806,Android Pocket Tee Green,Apparel,150,6,6,448,0.9077874747
+9194986,Google Women's Grid Zip-Up,Apparel,150,3,3,449,0.9082322868
+9196414,Google Beekeepers Tee Mint,Apparel,148,10,10,450,0.9086711682
+9196413,Google Beekeepers Tee Mint,Apparel,148,10,10,451,0.9091100495
+9196382,Google Mural Tote,Bags,148,10,10,452,0.9095489308
+9195879,Unisex Google Pocket Tee Grey,Apparel,148,9,9,453,0.9099878121
+9196874,Google Felt Strap Keyring,New,147,14,13,454,0.9104237281
+9196840,Android Pocket Youth Tee Navy,Apparel,145,7,5,455,0.9108537131
+9197347,Google Boulder Campus Unisex Tee,Clearance,144,10,9,456,0.9112807328
+9197372,Google Infant Hero Tee Olive,Apparel,144,10,9,457,0.9117077525
+9196981,Google Chicago Campus Unisex Tee,Campus Collection,144,10,10,458,0.9121347722
+9195251,Google Youth FC Zip Hoodie,Apparel,144,4,4,459,0.9125617918
+9196829,Android Pocket Onesie Navy,Apparel,143,8,7,460,0.9129858461
+9196893,Google Cork Key Ring,Accessories,142,20,15,461,0.9134069349
+9195797,YouTube Icon Tee Grey,Apparel,141,7,6,462,0.9138250583
+9195024,Google Women's Kirkland Pullover,Apparel,140,4,4,463,0.9142402164
+9197969,Google Mountain View Campus Ladies Tee,Campus Collection,140,10,9,464,0.9146553744
+9197811,Google Medium Pet Collar (Red/Yellow),Accessories,140,5,5,465,0.9150705324
+9196437,Stan and Friends Youth Tee Green,Apparel,140,10,10,466,0.9154856904
+9196906,#IamRemarkable Unisex T-Shirt,Apparel,139,14,10,467,0.915897883
+9196605,Google Badge Heavyweight Pullover Black,(not set),139,3,1,468,0.9163100756
+9196428,Stan and Friends Tee Green,Apparel,138,9,9,469,0.9167193028
+9196643,Google Toddler Tee White,Apparel,138,7,7,470,0.91712853
+9196644,Google Toddler Tee White,Apparel,138,7,7,471,0.9175377571
+9196714,Google Totepak,New,138,7,7,472,0.9179469843
+9197708,Google PNW Campus Zip Hoodie,Clearance,137,4,4,473,0.9183532461
+9197385,Google LA Campus Zip Hoodie,Clearance,137,4,4,474,0.9187595079
+9195926,Google Red Kids Sunglasses,Accessories,137,33,24,475,0.9191657696
+9197985,Google Sunnyvale Campus Zip Hoodie,Campus Collection,137,4,4,476,0.9195720314
+9195846,Google Pen Citron,Clearance,135,130,49,477,0.9199723623
+9197420,Google SF Campus Ladies Tee,Clearance,134,9,9,478,0.9203697279
+9195790,YouTube Icon Tee Charcoal,Apparel,133,7,6,479,0.920764128
+9196637,Google Red Speckled Tee,(not set),132,5,2,480,0.9211555627
+9199203,Google Land & Sea French Terry Sweatshirt,Shop by Brand,132,3,3,481,0.9215469974
+9199204,Google Land & Sea French Terry Sweatshirt,Shop by Brand,132,3,3,482,0.9219384321
+9196823,Android Pocket Toddler Tee Navy,Apparel,131,7,7,483,0.9223269013
+9196712,Google Split Seam Tee Olive,Apparel,131,6,6,484,0.9227153706
+9195795,YouTube Icon Tee Charcoal,Apparel,130,7,7,485,0.9231008745
+9196443,Stan and Friends Toddler Tee Green,Apparel,130,9,9,486,0.9234863784
+9196926,Google Cambridge Campus Unisex Tee,Campus Collection,130,9,9,487,0.9238718822
+9197987,Google Sunnyvale Campus Zip Hoodie,Campus Collection,128,4,4,488,0.9242514553
+9196419,Flamingo and Friends Tee Blue,Apparel,128,8,8,489,0.9246310283
+9196970,Google NYC Campus Zip Hoodie,Campus Collection,128,4,4,490,0.9250106014
+9196692,Google Youth Badge Tee Olive,Apparel,127,9,5,491,0.925387209
+9197371,Google Infant Hero Tee Olive,Apparel,126,9,9,492,0.9257608512
+9196433,Stan and Friends Onesie Green,Apparel,126,9,9,493,0.9261344934
+9196778,Google Sherpa Vest Black,Apparel,126,2,2,494,0.9265081356
+9197974,Google Sunnyvale Campus Ladies Tee,Campus Collection,126,9,9,495,0.9268817778
+9196268,Google Large White Gift Bag 5/PK,New,125,12,10,496,0.9272524546
+9199126,Google Land & Sea Tech Taco,Shop by Brand,125,38,23,497,0.9276231314
+9200314,Google Camp Mug Gray,(not set),125,12,3,498,0.9279938082
+9196912,#IamRemarkable Ladies T-Shirt,Apparel,124,12,12,499,0.9283615196
+9196705,Google Yellow YoYo,New,122,35,17,500,0.9287233002
+9195709,Google Leather Strap Hat Blue,(not set),122,8,4,501,0.9290850807
+9196689,Google Youth Badge Tee Olive,Apparel,121,9,9,502,0.9294438958
+9195225,Google Youth FC Tee Charcoal,Apparel,120,6,5,503,0.9297997456
+9196687,Google Youth Badge Tee Navy,Apparel,120,8,8,504,0.9301555953
+9196960,Google NYC Campus Ladies Tee,Campus Collection,120,8,8,505,0.930511445
+9197391,Google LA Campus Ladies Tee,Clearance,120,8,7,506,0.9308672947
+9196700,Google Youth Hero Tee Maroon,Apparel,119,6,5,507,0.9312201791
+9196237,Android Puzzlebot v2,Accessories,119,8,8,508,0.9315730634
+9196442,Stan and Friends Toddler Tee Green,Apparel,116,8,8,509,0.9319170514
+9197373,Google Infant Hero Tee Olive,Apparel,116,8,8,510,0.9322610395
+9196451,Google Beekeepers Toddler Tee Pink,Apparel,116,8,8,511,0.9326050276
+9196429,Stan and Friends Tee Green,Apparel,116,8,8,512,0.9329490156
+9197415,Google SF Campus Zip Hoodie,Clearance,114,3,3,513,0.9332870729
+9196681,Google Toddler Hero Tee Olive,Apparel,114,6,5,514,0.9336251301
+9194991,Google Women's Grid Zip-Up,Apparel,113,2,2,515,0.9339602219
+9197399,Google LA Campus Bottle,Campus Collection,113,10,10,516,0.9342953138
+9197015,Google Austin Campus Ladies Tee,Campus Collection,112,8,8,517,0.9346274402
+9196959,Google NYC Campus Ladies Tee,Campus Collection,112,8,8,518,0.9349595666
+9196420,Flamingo and Friends Tee Blue,Apparel,112,7,7,519,0.935291693
+9196953,Google NYC Campus Unisex Tee,Campus Collection,112,8,8,520,0.9356238194
+9188256,Google Women's Black Tee,Apparel,111,8,8,521,0.9359529804
+9196841,Android Pocket Youth Tee Navy,Apparel,110,5,4,522,0.936279176
+9185161,Google Crewneck Sweatshirt Grey,Uncategorized Items,110,2,2,523,0.9366053716
+9184916,Google Crewneck Sweatshirt Navy,(not set),110,2,1,524,0.9369315671
+9196845,Android Iconic Sticker Sheet,New,110,43,13,525,0.9372577627
+9195842,Google Pen Bright Blue,Stationery,110,74,47,526,0.9375839583
+9196896,Google Cork Tablet Case,Accessories,110,6,6,527,0.9379101539
+9188264,Google Tee Grey,Uncategorized Items,110,12,10,528,0.9382363495
+9196688,Google Youth Badge Tee Navy,Apparel,110,8,5,529,0.938562545
+9197329,#IamRemarkable Pen,Writing Instruments,110,7,6,530,0.9388887406
+9196821,Android Pocket Toddler Tee Navy,Apparel,109,6,5,531,0.9392119708
+9196831,Android Pocket Onesie Navy,Apparel,108,6,6,532,0.9395322355
+9195252,Google Youth FC Zip Hoodie,Apparel,108,3,3,533,0.9398525003
+9197992,Google Jotter Task Pad,Shop by Brand,106,38,14,534,0.9401668342
+9197396,Google LA Campus Tote,Campus Collection,106,17,15,535,0.9404811681
+9195912,Womens Google Striped LS,(not set),105,6,3,536,0.9407925366
+9196690,Google Youth Badge Tee Olive,Apparel,105,8,7,537,0.9411039052
+9188231,Google Recycled Notebook Set Natural,Office,105,9,9,538,0.9414152737
+9196913,#IamRemarkable Ladies T-Shirt,Apparel,104,10,10,539,0.9417236768
+9195744,Google Dino Game Tee,Apparel,104,3,3,540,0.9420320799
+9184980,Android Small Trace Journal Black,Notebooks & Journals,103,19,12,541,0.9423375175
+9197392,Google LA Campus Ladies Tee,Clearance,102,7,6,542,0.9426399898
+9197381,Google LA Campus Unisex Tee,Clearance,102,7,5,543,0.9429424621
+9181149,Gift Card - $25.00,(not set),100,4,1,544,0.9432390035
+9196704,Google Blue YoYo,New,100,28,21,545,0.9435355449
+9199207,Google Land & Sea French Terry Sweatshirt,Shop by Brand,99,2,2,546,0.943829121
+9196726,Google Women's Tech Fleece Vest Charcoal,Apparel,99,2,2,547,0.944122697
+9195011,Google Men's Discovery Lt. Rain Shell,Uncategorized Items,98,2,2,548,0.9444133076
+9195017,Google Women's Discovery Lt. Rain Shell,Apparel,98,2,2,549,0.9447039182
+9196445,Google Beekeepers Youth Tee Pink,Apparel,98,7,7,550,0.9449945288
+9197419,Google SF Campus Ladies Tee,Clearance,98,7,6,551,0.9452851394
+9195016,Google Women's Discovery Lt. Rain Shell,Apparel,98,2,2,552,0.94557575
+9197591,Google Kirkland Campus Unisex Tee,Clearance,98,7,6,553,0.9458663606
+9196452,Google Beekeepers Onesie Pink,Apparel,98,7,7,554,0.9461569712
+9196798,Android Iconic Pen,New,97,63,22,555,0.9464446164
+9197022,Google Austin Campus Zip Hoodie,Campus Collection,96,3,3,556,0.9467292962
+9195208,Google Tudes Recycled Tee,Apparel,96,4,4,557,0.947013976
+9195389,Google Youth F/C Pullover Hoodie,Apparel,96,3,3,558,0.9472986558
+9196636,Google Red Speckled Tee,(not set),96,4,2,559,0.9475833356
+9197982,Google Mountain View Campus Zip Hoodie,Campus Collection,96,3,3,560,0.9478680153
+9196686,Google Youth Badge Tee Navy,Apparel,96,7,5,561,0.9481526951
+9196652,Google Heathered Pom Beanie,(not set),96,8,4,562,0.9484373749
+9195130,Google Zip Hoodie F/C,(not set),96,2,1,563,0.9487220547
+9196629,Google Navy Speckled Tee,(not set),96,4,2,564,0.9490067345
+9195883,Unisex Google Pocket Tee Grey,Apparel,96,6,6,565,0.9492914142
+9195826,YouTube Standards Zip Hoodie Black,(not set),96,2,1,566,0.949576094
+9195910,Womens Google Striped LS,Apparel,96,6,6,567,0.9498607738
+9195740,Google Dino Game Tee,Apparel,96,3,2,568,0.9501454536
+9196964,Google NYC Campus Zip Hoodie,Campus Collection,96,3,3,569,0.9504301334
+9197041,Google Toddler Hero Tee Black,Apparel,96,7,6,570,0.9507148131
+9196405,Android Garden Tee Orange,Apparel,96,6,6,571,0.9509994929
+9196868,Stainless Straight Straw/Cleaner,New,96,32,16,572,0.9512841727
+9196641,Google Toddler Tee White,Apparel,95,5,5,573,0.9515658871
+9196683,Google Toddler Hero Tee Olive,Apparel,95,5,5,574,0.9518476014
+9195076,Google Tee F/C Black,Uncategorized Items,94,6,5,575,0.9521263504
+9196285,Google Women's Pride Eco-Tee Black,Apparel,94,7,6,576,0.9524050993
+9195843,Google Pen Neon Coral,Stationery,93,58,32,577,0.9526808829
+9195847,Google Pen Red,Stationery,93,66,28,578,0.9529566664
+9195908,Youth Jumbo Print Tee White,Apparel,92,6,6,579,0.9532294845
+9195907,Youth Jumbo Print Tee White,Apparel,92,6,5,580,0.9535023026
+9196269,Google Pride Sticker,Shop by Brand,92,128,49,581,0.9537751208
+9188314,Android Hipster Pin,Accessories,89,18,9,582,0.9540390426
+9199130,Super G Unisex Joggers,(not set),89,3,1,583,0.9543029645
+9196703,Google Red YoYo,New,89,28,21,584,0.9545668864
+9196853,Android Iconic Crewneck Sweatshirt,Apparel,88,2,2,585,0.9548278429
+9196440,Stan and Friends Toddler Tee Green,Apparel,88,6,6,586,0.9550887993
+9196613,Google Crewneck Sweatshirt Green,(not set),88,2,1,587,0.9553497558
+9199122,Google Land & Sea French Terry Sweatshirt,Shop by Brand,88,2,2,588,0.9556107123
+9199206,Google Land & Sea French Terry Sweatshirt,Shop by Brand,88,2,2,589,0.9558716687
+9196851,Android Iconic Crewneck Sweatshirt,Apparel,88,2,2,590,0.9561326252
+9197955,Google Mountain View Campus Unisex Tee,Campus Collection,88,6,5,591,0.9563935817
+9196619,Google Crewneck Sweatshirt Green,Apparel,88,2,2,592,0.9566545381
+9196618,Google Crewneck Sweatshirt Green,(not set),88,2,1,593,0.9569154946
+9196615,Google Crewneck Sweatshirt Green,(not set),88,2,1,594,0.9571764511
+9196432,Stan and Friends Onesie Green,Apparel,88,6,6,595,0.9574374075
+9196851,Android Iconic Crewneck Sweatshirt,(not set),88,2,1,596,0.957698364
+9196423,Flamingo and Friends Tee Blue,Apparel,88,5,5,597,0.9579593204
+9196725,Google Women's Tech Fleece Vest Charcoal,Apparel,88,2,2,598,0.9582202769
+9197007,Google Austin Campus Unisex Tee,Campus Collection,88,6,6,599,0.9584812334
+9196408,Android Garden Tee Orange,Apparel,88,5,5,600,0.9587421898
+9196411,Google Beekeepers Tee Mint,Apparel,88,6,5,601,0.9590031463
+9184856,Google Tee Yellow,Clearance,87,9,8,602,0.9592611374
+9196733,Google Cotopaxi Shell,(not set),86,2,2,603,0.959516163
+9195844,Google Pen Lilac,Stationery,86,59,35,604,0.9597711886
+9196904,#IamRemarkable Lapel Pin,Lifestyle,86,36,14,605,0.9600262143
+9197968,Google Mountain View Campus Ladies Tee,Campus Collection,84,6,6,606,0.9602753091
+9197812,Google Large Pet Collar (Red/Yellow),Accessories,84,3,3,607,0.9605244039
+9196434,Stan and Friends Onesie Green,Apparel,84,6,5,608,0.9607734987
+9190336,YouTube Small Sticker Sheet,Accessories,84,33,10,609,0.9610225935
+9196426,Stan and Friends Tee Green,Apparel,84,6,6,610,0.9612716883
+9196961,Google NYC Campus Ladies Tee,Campus Collection,84,6,5,611,0.9615207831
+9196971,Google NYC Campus Sticker,Campus Collection,83,79,42,612,0.9617669125
+9197042,Google Toddler Hero Tee Black,Apparel,83,6,5,613,0.9620130419
+9196949,Google NYC Campus Lapel Pin,Campus Collection,83,26,24,614,0.9622591713
+9195909,Youth Jumbo Print Tee White,Apparel,81,5,4,615,0.9624993698
+9196909,#IamRemarkable Unisex T-Shirt,Apparel,81,8,7,616,0.9627395684
+9199079,Google Land & Sea Women's Eco Tee,Apparel,80,4,4,617,0.9629768016
+9195796,YouTube Icon Tee Charcoal,Apparel,80,4,4,618,0.9632140347
+9197585,Google Seattle Campus Sticker,Campus Collection,80,73,26,619,0.9634512679
+9195737,Google Campus Bike Eco Tee Navy,Apparel,80,4,4,620,0.963688501
+9199077,Google Land & Sea Women's Eco Tee,Apparel,80,4,4,621,0.9639257342
+9196802,Android Iconic Pin,New,79,23,21,622,0.9641600019
+9188193,Google Cloth & Pouch Black,Accessories,79,24,8,623,0.9643942696
+9196746,Google Women's Softshell Moss,Apparel,79,1,1,624,0.9646285374
+9196919,#IamRemarkable Unisex Hoodie,Apparel,78,3,3,625,0.9648598397
+9196685,Google Youth Badge Tee Navy,Apparel,78,6,6,626,0.965091142
+9195710,Google Leather Strap Hat Black,(not set),78,5,2,627,0.9653224443
+9197040,Google Toddler Hero Tee Black,Apparel,78,6,6,628,0.9655537467
+9197039,Google Toddler Hero Tee Black,Apparel,78,6,6,629,0.965785049
+9195920,Google Summer19 Crew Grey,Apparel,78,2,2,630,0.9660163513
+9197398,Google LA Campus Sticker,Campus Collection,77,73,36,631,0.9662446882
+9196923,Google Cambridge Campus Bottle,Campus Collection,77,7,7,632,0.9664730251
+9195941,Google Striped Penny Pouch,Bags,76,33,14,633,0.9666983966
+9196807,Android Pocket Tee Green,Apparel,75,3,3,634,0.9669208027
+9196286,Google Women's Pride Eco-Tee Black,Apparel,75,6,6,635,0.9671432088
+9196932,Google Cambridge Campus Ladies Tee,Campus Collection,74,5,4,636,0.9673626494
+9197973,Google Sunnyvale Campus Ladies Tee,Campus Collection,74,5,4,637,0.9675820901
+9196453,Google Beekeepers Onesie Pink,Apparel,74,5,4,638,0.9678015307
+9196438,Stan and Friends Youth Tee Green,Apparel,74,5,5,639,0.9680209714
+9197359,Google Boulder Campus Ladies Tee,Clearance,74,5,5,640,0.9682404121
+9197388,Google LA Campus Zip Hoodie,Clearance,73,2,2,641,0.9684568873
+9180865,Google Metallic Notebook Set,(not set),73,15,3,642,0.9686733626
+9195030,Google Tudes Thermal Bottle,Drinkware,72,2,2,643,0.9688868724
+9196639,Google Red Speckled Tee,Apparel,72,3,3,644,0.9691003822
+9195841,Google Perk Thermal Tumbler,(not set),72,4,2,645,0.9693138921
+9196773,Google Women's Tech Fleece Grey,Apparel,71,1,1,646,0.9695244365
+9196999,Google Chicago Campus Tote,Campus Collection,71,11,8,647,0.9697349809
+9196835,Android Pocket Youth Tee Green,Apparel,70,3,3,648,0.9699425599
+9196813,Android Pocket Tee Navy,(not set),70,3,1,649,0.9701501389
+9196987,Google Chicago Campus Ladies Tee,Campus Collection,70,5,5,650,0.9703577179
+9190334,YouTube Crew Socks,(not set),70,5,2,651,0.9705652969
+9197346,Google Boulder Campus Unisex Tee,Clearance,70,5,5,652,0.9707728759
+9196815,Android Pocket Tee Navy,Apparel,69,3,3,653,0.9709774895
+9188333,Google Tonal Tee Coral,Uncategorized Items,67,7,6,654,0.9711761723
+9188313,Android Geek Pin,Accessories,67,14,5,655,0.9713748551
+9196977,Google Chicago Campus Mug,(not set),67,10,3,656,0.9715735378
+9188203,Google Clear Pen 4-Pack,(not set),66,21,7,657,0.9717692552
+9188200,Google Pen Grey,Office,66,45,29,658,0.9719649725
+9196967,Google NYC Campus Zip Hoodie,(not set),65,2,1,659,0.9721577245
+9196839,Android Pocket Youth Tee Navy,Apparel,65,3,3,660,0.9723504764
+9196871,Google Tech Taco,New,65,20,12,661,0.9725432283
+9195831,Google Campus Bike Bottle,(not set),65,3,1,662,0.9727359803
+9196404,Android Garden Tee Orange,(not set),65,4,1,663,0.9729287322
+9196267,Google Small White Gift Bag 5/PK,New,65,10,9,664,0.9731214841
+9195845,Google Pen Grass Green,Stationery,64,42,29,665,0.9733112707
+9197990,Google Sunnyvale Campus Zip Hoodie,Campus Collection,64,2,2,666,0.9735010572
+9196406,Android Garden Tee Orange,Apparel,64,4,4,667,0.9736908437
+9197018,Google Austin Campus Zip Hoodie,Campus Collection,64,2,2,668,0.9738806302
+9180818,Keyboard DOT Sticker,(not set),64,40,1,669,0.9740704167
+9197983,Google Mountain View Campus Zip Hoodie,Campus Collection,64,2,2,670,0.9742602032
+9195765,Google Tee Mint Green,Apparel,64,4,4,671,0.9744499898
+9195840,YouTube Play Mug,(not set),63,6,3,672,0.9746368109
+9194992,Google Women's Grid Zip-Up,Apparel,63,1,1,673,0.974823632
+9196779,Google Sherpa Vest Black,(not set),63,1,1,674,0.9750104531
+9188192,YouTube Twill Sandwich Cap Black,(not set),63,6,3,675,0.9751972742
+9196775,Google Sherpa Vest Black,(not set),63,1,1,676,0.9753840953
+9195010,Google Men's Discovery Lt. Rain Shell,Uncategorized Items,62,1,1,677,0.975567951
+9195800,YouTube Icon Tee Grey,Apparel,62,3,2,678,0.9757518067
+9197949,Google Sunnyvale Campus Tote,Campus Collection,61,10,7,679,0.975932697
+9195237,Google Toddler FC Tee Charcoal,(not set),60,3,1,680,0.9761106218
+9196833,Android Pocket Youth Tee Green,Apparel,60,3,3,681,0.9762885467
+9196415,Google Beekeepers Tee Mint,Apparel,60,4,4,682,0.9764664715
+9199132,Super G Unisex Joggers,(not set),59,2,1,683,0.976641431
+9197565,Google PNW Campus Tote,Campus Collection,59,9,6,684,0.9768163904
+9199168,BLM Unisex Pullover Hoodie,Black Lives Matter,58,1,1,685,0.9769883845
+9195359,Noogler Android Figure,(not set),58,4,2,686,0.9771603785
+9196682,Google Toddler Hero Tee Olive,Apparel,57,3,3,687,0.9773294071
+9196684,Google Toddler Hero Tee Olive,Apparel,57,3,3,688,0.9774984357
+9195250,Google Toddler FC Zip Hoodie,(not set),56,2,1,689,0.9776644989
+9197813,Google Medium Pet Leash (Red/Yellow),Accessories,56,2,2,690,0.9778305622
+9196982,Google Chicago Campus Unisex Tee,Campus Collection,56,4,4,691,0.9779966254
+9196441,Stan and Friends Toddler Tee Green,Apparel,56,4,4,692,0.9781626886
+9197970,Google Mountain View Campus Ladies Tee,Campus Collection,56,4,4,693,0.9783287518
+9195248,Google Toddler FC Zip Hoodie,(not set),56,2,1,694,0.978494815
+9196425,Stan and Friends Tee Green,Apparel,56,4,4,695,0.9786608782
+9196448,Google Beekeepers Toddler Tee Pink,Apparel,56,4,4,696,0.9788269414
+9197975,Google Sunnyvale Campus Ladies Tee,Campus Collection,56,4,4,697,0.9789930046
+9199123,Google Land & Sea French Terry Sweatshirt,Shop by Brand,55,1,1,698,0.9791561024
+9200318,Google Black Cloud Zip Hoodie,Apparel,55,1,1,699,0.9793192002
+9199225,Google Land & Sea Mug,Shop by Brand,55,4,3,700,0.979482298
+9197367,Google Boulder Campus Bottle,Campus Collection,55,5,4,701,0.9796453957
+9195207,Google Tudes Recycled Tee,Apparel,54,2,2,702,0.9798055281
+9196844,Android Iconic 4&quot; Decal,New,53,43,15,703,0.9799626951
+9195551,Google Unisex Eco Tee Black,(not set),53,3,1,704,0.980119862
+9190330,Google Crew Socks,(not set),52,4,2,705,0.9802740636
+9196409,Android Garden Tee Orange,Apparel,52,3,3,706,0.9804282651
+9180867,Google Frisbee,Shop by Brand,50,39,22,707,0.9805765359
+9195012,Google Women's Discovery Lt. Rain Shell,Apparel,49,1,1,708,0.9807218412
+9196628,Google Navy Speckled Tee,(not set),48,2,1,709,0.9808641811
+9196627,Google Navy Speckled Tee,Apparel,48,2,2,710,0.9810065209
+9195204,Google F/C Longsleeve Ash,(not set),48,2,1,711,0.9811488608
+9195211,Google Tudes Recycled Tee,(not set),48,2,1,712,0.9812912007
+9196785,Google Keychain,(not set),48,7,2,713,0.9814335406
+9196634,Google Red Speckled Tee,Apparel,48,2,2,714,0.9815758805
+9199084,Google Land & Sea Journal Set,(not set),48,4,2,715,0.9817182204
+9196638,Google Red Speckled Tee,(not set),48,2,1,716,0.9818605603
+9196383,Google Mural Bottle,(not set),48,2,1,717,0.9820029002
+9195971,Google Chrome Dinosaur Collectible,(not set),48,2,1,718,0.9821452401
+9195936,Google Color Block Notebook,(not set),48,4,1,719,0.98228758
+9197993,Android Jotter Task Pad,Shop by Brand,48,20,12,720,0.9824299198
+9188197,Google See-No Hear-No Set,(not set),48,5,2,721,0.9825722597
+9196421,Flamingo and Friends Tee Blue,Apparel,48,3,3,722,0.9827145996
+9188234,Google Twill Cap Charcoal,(not set),47,4,2,723,0.9828539741
+9184961,YouTube Women's Favorite Tee White,Uncategorized Items,47,5,5,724,0.9829933486
+9196806,Android Pocket Tee Green,(not set),46,2,1,725,0.9831297576
+9196867,Stainless Bent Straw/Cleaner,Clearance,46,22,13,726,0.9832661667
+9199164,BLM Unisex Pullover Hoodie,Black Lives Matter,46,1,1,727,0.9834025758
+9196805,Android Pocket Tee Green,(not set),46,2,1,728,0.9835389848
+9195934,Google Confetti Pen White,Office,45,30,21,729,0.9836724285
+9197456,Google Super G Tumbler (Red Lid),(not set),45,2,1,730,0.9838058721
+9197005,Google Austin Campus Bottle,(not set),45,4,1,731,0.9839393158
+9188270,Google Tee Grey,Uncategorized Items,45,5,5,732,0.9840727594
+9196856,Android Iconic Hat Black,(not set),45,5,2,733,0.9842062031
+9185157,Google Crewneck Sweatshirt Grey,(not set),44,1,1,734,0.9843366813
+9196852,Android Iconic Crewneck Sweatshirt,Apparel,44,1,1,735,0.9844671595
+9196943,Google Cambridge Campus Sticker,Campus Collection,44,42,18,736,0.9845976378
+9197424,Google SF Campus Lapel Pin,Campus Collection,44,13,13,737,0.984728116
+9199118,Google Land & Sea French Terry Sweatshirt,Shop by Brand,44,1,1,738,0.9848585942
+9184915,Google Crewneck Sweatshirt Navy,(not set),44,1,1,739,0.9849890724
+9197003,Google Austin Campus Lapel Pin,Campus Collection,43,13,12,740,0.9851165853
+9196696,Google Youth Hero Tee Grey,Apparel,43,2,2,741,0.9852440981
+9197383,Google LA Campus Unisex Tee,Clearance,42,3,2,742,0.9853686455
+9196416,Google Beekeepers Tee Mint,Apparel,42,3,3,743,0.9854931929
+9200364,White Google Shoreline Bottle,(not set),42,2,1,744,0.9856177403
+9197971,Google Mountain View Campus Ladies Tee,Campus Collection,42,3,3,745,0.9857422877
+9197596,Google Kirkland Campus Ladies Tee,Clearance,42,3,3,746,0.9858668351
+9196986,Google Chicago Campus Ladies Tee,Campus Collection,42,3,2,747,0.9859913825
+9197579,Google Seattle Campus Ladies Tee,Clearance,42,3,3,748,0.9861159299
+9197361,Google Boulder Campus Ladies Tee,Clearance,42,3,3,749,0.9862404773
+9196962,Google NYC Campus Ladies Tee,Campus Collection,42,3,3,750,0.9863650247
+9197573,Google Seattle Campus Unisex Tee,Clearance,42,3,2,751,0.9864895721
+9196860,Google Recycled Pen Green,New,42,25,11,752,0.9866141195
+9196449,Google Beekeepers Toddler Tee Pink,Apparel,42,3,3,753,0.9867386669
+9196454,Google Beekeepers Onesie Pink,Apparel,42,3,3,754,0.9868632143
+9195927,Google Blue Kids Sunglasses,(not set),40,10,3,755,0.9869818309
+9195227,Google Youth FC Tee Charcoal,(not set),40,2,1,756,0.9871004475
+9195803,YouTube Icon Tee Grey,Apparel,40,2,2,757,0.9872190641
+9195735,Google Campus Bike Eco Tee Navy,(not set),40,2,1,758,0.9873376806
+9196905,#IamRemarkable Unisex T-Shirt,Apparel,40,4,4,759,0.9874562972
+9184848,Google Tee Red,Clearance,40,4,4,760,0.9875749138
+9195741,Google Dino Game Tee,(not set),40,1,1,761,0.9876935304
+9195734,Google Campus Bike Eco Tee Navy,(not set),40,2,1,762,0.9878121469
+9196653,Google Speckled Beanie Navy,(not set),40,2,1,763,0.9879307635
+9195928,Google Premium Sunglasses,(not set),39,3,2,764,0.9880464147
+9196684,Google Toddler Hero Tee Olive,(not set),38,2,1,765,0.9881591004
+9196699,Google Youth Hero Tee Maroon,(not set),38,2,1,766,0.9882717862
+9196900,#IamRemarkable Tote,Bags,38,6,6,767,0.9883844719
+9196730,Google Cotopaxi Shell,Apparel,38,1,1,768,0.9884971577
+9196389,Supernatural Paper Lunch Sack,(not set),38,2,1,769,0.9886098434
+9196868,Stainless Straight Straw/Cleaner,(not set),37,13,4,770,0.9887195637
+9184980,Android Small Trace Journal Black,(not set),37,7,2,771,0.9888292841
+9197397,Google LA Campus Lapel Pin,Campus Collection,36,11,11,772,0.988936039
+9195554,Google Unisex Eco Tee Black,Uncategorized Items,36,2,2,773,0.9890427939
+9197364,Google Boulder Campus Tote,Campus Collection,36,6,6,774,0.9891495488
+9184842,Google Tee Red,(not set),35,4,1,775,0.9892533383
+9195919,Google Summer19 Crew Grey,Uncategorized Items,35,1,1,776,0.9893571278
+9195552,Google Unisex Eco Tee Black,(not set),35,2,1,777,0.9894609173
+9195714,Google Women's Eco Tee Black,(not set),35,2,1,778,0.9895647068
+9196831,Android Pocket Onesie Navy,(not set),35,2,1,779,0.9896684963
+9197427,Google SF Campus Mug,Campus Collection,34,5,4,780,0.9897693204
+9197366,Google Boulder Campus Sticker,Campus Collection,34,33,18,781,0.9898701445
+9197400,Google LA Campus Mug,(not set),33,5,2,782,0.9899680032
+9196950,Google NYC Campus Mug,(not set),33,5,2,783,0.9900658619
+9197979,Google Mountain View Campus Zip Hoodie,Campus Collection,32,1,1,784,0.9901607551
+9196969,Google NYC Campus Zip Hoodie,Campus Collection,32,1,1,785,0.9902556484
+9196937,Google Cambridge Campus Zip Hoodie,Campus Collection,32,1,1,786,0.9903505416
+9197962,Google Sunnyvale Campus Unisex Tee,Campus Collection,32,2,2,787,0.9904454349
+9195390,Google Youth F/C Pullover Hoodie,Apparel,32,1,1,788,0.9905403282
+9196915,#IamRemarkable Ladies T-Shirt,Apparel,32,3,3,789,0.9906352214
+9196910,#IamRemarkable Unisex T-Shirt,Apparel,32,3,3,790,0.9907301147
+9196940,Google Cambridge Campus Zip Hoodie,Campus Collection,32,1,1,791,0.9908250079
+9196929,Google Cambridge Campus Unisex Tee,Campus Collection,32,2,2,792,0.9909199012
+9196933,Google Cambridge Campus Ladies Tee,Campus Collection,32,2,2,793,0.9910147945
+9197384,Google LA Campus Zip Hoodie,Clearance,32,1,1,794,0.9911096877
+9197404,Google SF Campus Unisex Tee,Clearance,32,2,2,795,0.991204581
+9197019,Google Austin Campus Zip Hoodie,Campus Collection,32,1,1,796,0.9912994742
+9197382,Google LA Campus Unisex Tee,Clearance,32,2,2,797,0.9913943675
+9197357,Google Boulder Campus Zip Hoodie,Clearance,32,1,1,798,0.9914892608
+9197352,Google Boulder Campus Zip Hoodie,Clearance,32,1,1,799,0.991584154
+9188256,Google Women's Black Tee,(not set),31,2,1,800,0.9916760819
+9196944,Google Cambridge Campus Tote,Campus Collection,30,5,4,801,0.9917650443
+9197569,Google PNW Campus Mug,(not set),30,4,2,802,0.9918540067
+9195712,YouTube Leather Strap Hat Black,(not set),29,3,1,803,0.9919400037
+9196808,Android Pocket Tee Green,Apparel,29,1,1,804,0.9920260008
+9197420,Google SF Campus Ladies Tee,(not set),28,2,1,805,0.9921090324
+9196446,Google Beekeepers Youth Tee Pink,Apparel,28,2,2,806,0.992192064
+9196988,Google Chicago Campus Ladies Tee,Campus Collection,28,2,2,807,0.9922750956
+9197595,Google Kirkland Campus Unisex Tee,Clearance,28,2,2,808,0.9923581272
+9197597,Google Kirkland Campus Ladies Tee,(not set),28,2,1,809,0.9924411588
+9196960,Google NYC Campus Ladies Tee,(not set),28,2,1,810,0.9925241904
+9197962,Google Sunnyvale Campus Unisex Tee,(not set),28,2,1,811,0.992607222
+9196456,Google Beekeepers Onesie Pink,Apparel,28,2,2,812,0.9926902536
+9197560,Google PNW Campus Ladies Tee,Clearance,28,2,2,813,0.9927732852
+9197581,Google Seattle Campus Ladies Tee,Clearance,28,2,2,814,0.9928563168
+9197598,Google Kirkland Campus Ladies Tee,Clearance,28,2,2,815,0.9929393484
+9197976,Google Sunnyvale Campus Ladies Tee,Campus Collection,28,2,2,816,0.99302238
+9196455,Google Beekeepers Onesie Pink,Apparel,28,2,2,817,0.9931054116
+9197974,Google Sunnyvale Campus Ladies Tee,(not set),28,2,1,818,0.9931884432
+9196435,Stan and Friends Onesie Green,Apparel,28,2,2,819,0.9932714748
+9196427,Stan and Friends Tee Green,(not set),28,2,1,820,0.9933545064
+9197406,Google SF Campus Unisex Tee,Clearance,28,2,2,821,0.993437538
+9196437,Stan and Friends Youth Tee Green,(not set),28,2,1,822,0.9935205696
+9195759,Google Tee Mint Green,Apparel,28,2,2,823,0.9936036012
+9197347,Google Boulder Campus Unisex Tee,(not set),28,2,1,824,0.9936866328
+9197373,Google Infant Hero Tee Olive,(not set),28,2,1,825,0.9937696644
+9197597,Google Kirkland Campus Ladies Tee,Clearance,28,2,2,826,0.993852696
+9197590,Google Kirkland Campus Unisex Tee,Clearance,28,2,2,827,0.9939357276
+9197016,Google Austin Campus Ladies Tee,Campus Collection,28,2,2,828,0.9940187592
+9195949,Google Crew Combed Cotton Sock,(not set),27,2,1,829,0.9940988254
+9197040,Google Toddler Hero Tee Black,(not set),27,2,1,830,0.9941788916
+9184866,Google Tee Blue,Clearance,27,3,3,831,0.9942589578
+9196685,Google Youth Badge Tee Navy,(not set),27,2,1,832,0.994339024
+9196894,Google Cork Card Holder,(not set),27,2,1,833,0.9944190902
+9195948,Google Crew Striped Athletic Sock,(not set),27,2,1,834,0.9944991563
+9196854,Android Iconic Hat Green,(not set),26,2,1,835,0.9945762571
+9197947,Google Sunnyvale Campus Sticker,Campus Collection,26,23,11,836,0.9946533579
+9197946,Google Mountain View Campus Sticker,Campus Collection,26,23,9,837,0.9947304587
+9196920,#IamRemarkable Unisex Hoodie,Apparel,26,1,1,838,0.9948075594
+9197951,Google Sunnyvale Campus Mug,(not set),26,4,2,839,0.9948846602
+9196836,Android Pocket Youth Tee Green,Apparel,25,1,1,840,0.9949587956
+9196834,Android Pocket Youth Tee Green,Apparel,25,1,1,841,0.9950329309
+9197567,Google PNW Campus Sticker,Campus Collection,24,23,9,842,0.9951041009
+9195213,Google Tudes Recycled Tee,Apparel,24,1,1,843,0.9951752708
+9196865,Google Bottle Cleaner,New,24,3,3,844,0.9952464408
+9196620,Google Heather Green Speckled Tee,Apparel,24,1,1,845,0.9953176107
+9195888,Unisex Google Jumbo Print Tee White,Apparel,24,2,2,846,0.9953887807
+9196788,Google Mural Socks,(not set),24,2,1,847,0.9954599506
+9197602,Google Kirkland Campus Sticker,Campus Collection,24,22,9,848,0.9955311205
+9196799,Android Iconic Bottle Black,New,24,1,1,849,0.9956022905
+9196804,Android Pocket Tee Green,Apparel,23,1,1,850,0.995670495
+9184988,Google Emoji Sticker Pack,(not set),23,5,2,851,0.9957386995
+9196803,Android Pocket Tee Green,Apparel,23,1,1,852,0.9958069041
+9196810,Android Pocket Tee Navy,Apparel,23,1,1,853,0.9958751086
+9196978,Google Chicago Campus Bottle,(not set),22,2,1,854,0.9959403477
+9197568,Google PNW Campus Bottle,(not set),22,2,1,855,0.9960055868
+9196625,Google Heather Green Speckled Tee,Apparel,21,1,1,856,0.9960678605
+9197566,Google PNW Campus Lapel Pin,Campus Collection,21,7,7,857,0.9961301342
+9195032,Google Camp Mug Ivory,(not set),21,2,1,858,0.9961924079
+9196713,Google Split Seam Tee Olive,Apparel,21,1,1,859,0.9962546816
+9195225,Google Youth FC Tee Charcoal,(not set),20,1,1,860,0.9963139899
+9199081,Google Land & Sea Women's Eco Tee,Apparel,20,1,1,861,0.9963732982
+9199080,Google Land & Sea Women's Eco Tee,Apparel,20,1,1,862,0.9964326065
+9196410,Android Garden Tee Orange,Apparel,20,1,1,863,0.9964919148
+9196837,Android Pocket Youth Tee Green,Apparel,20,1,1,864,0.9965512231
+9195245,Google Infant Charcoal Onesie,(not set),20,1,1,865,0.9966105314
+9196914,#IamRemarkable Ladies T-Shirt,Apparel,20,2,2,866,0.9966698397
+9197604,Google Bellevue Campus Sticker,Campus Collection,20,19,7,867,0.9967291479
+9184979,Android Large Trace Journal Black,(not set),19,3,1,868,0.9967854908
+9196862,Google Black Cork Journal,(not set),19,2,1,869,0.9968418337
+9196913,#IamRemarkable Ladies T-Shirt,(not set),19,2,1,870,0.9968981766
+9197584,Google Seattle Campus Lapel Pin,Campus Collection,19,6,6,871,0.9969545194
+9195793,YouTube Icon Tee Charcoal,Apparel,18,1,1,872,0.9970078969
+9197972,Google Mountain View Campus Ladies Tee,Campus Collection,18,1,1,873,0.9970612744
+9197035,Android Pocket Toddler Tee White,Apparel,18,1,1,874,0.9971146518
+9197033,Android Pocket Onesie White,Apparel,18,1,1,875,0.9971680293
+9196925,Google Cambridge Campus Unisex Tee,Campus Collection,18,1,1,876,0.9972214067
+9196430,Stan and Friends Tee Green,Apparel,18,1,1,877,0.9972747842
+9197562,Google PNW Campus Ladies Tee,Clearance,18,1,1,878,0.9973281617
+9197963,Google Sunnyvale Campus Unisex Tee,(not set),18,1,1,879,0.9973815391
+9197564,Google PNW Campus Ladies Tee,Clearance,18,1,1,880,0.9974349166
+9188333,Google Tonal Tee Coral,(not set),18,2,1,881,0.997488294
+9188325,Google Tonal Tee Spearmint,Uncategorized Items,18,2,2,882,0.9975416715
+9196976,Google Chicago Campus Lapel Pin,Campus Collection,18,6,6,883,0.9975950489
+9196621,Google Heather Green Speckled Tee,(not set),17,1,1,884,0.997645461
+9197365,Google Boulder Campus Lapel Pin,Campus Collection,17,5,4,885,0.997695873
+9195878,Unisex Google Pocket Tee Grey,Apparel,16,1,1,886,0.9977433197
+9196422,Flamingo and Friends Tee Blue,Apparel,16,1,1,887,0.9977907663
+9196418,Flamingo and Friends Tee Blue,Apparel,16,1,1,888,0.9978382129
+9196871,Google Tech Taco,(not set),16,5,1,889,0.9978856596
+9195880,Unisex Google Pocket Tee Grey,Apparel,16,1,1,890,0.9979331062
+9188233,Google Phone Stand Bamboo,(not set),16,4,2,891,0.9979805528
+9195914,Womens Google Striped LS,Apparel,16,1,1,892,0.9980279994
+9196865,Google Bottle Cleaner,(not set),16,2,1,893,0.9980754461
+9200362,Google Cloud Pen,(not set),15,6,3,894,0.9981199273
+9184830,Google Light Pen Red,(not set),15,9,2,895,0.9981644085
+9196921,Google Cambridge Campus Lapel Pin,Campus Collection,15,5,5,896,0.9982088897
+9197360,Google Boulder Campus Ladies Tee,Clearance,14,1,1,897,0.9982504055
+9197351,Google Boulder Campus Unisex Tee,Campus Collection,14,1,1,898,0.9982919213
+9197348,Google Boulder Campus Unisex Tee,Clearance,14,1,1,899,0.9983334371
+9195745,Google Mountain View Tee Red,Apparel,14,1,1,900,0.9983749529
+9196439,Stan and Friends Youth Tee Green,Apparel,14,1,1,901,0.9984164687
+9196985,Google Chicago Campus Unisex Tee,Campus Collection,14,1,1,902,0.9984579845
+9197422,Google SF Campus Ladies Tee,Clearance,14,1,1,903,0.9984995003
+9197395,Google LA Campus Ladies Tee,Clearance,14,1,1,904,0.9985410161
+9196980,Google Chicago Campus Unisex Tee,Campus Collection,14,1,1,905,0.9985825319
+9197393,Google LA Campus Ladies Tee,Clearance,14,1,1,906,0.9986240477
+9196450,Google Beekeepers Toddler Tee Pink,Apparel,14,1,1,907,0.9986655635
+9195780,Google Women's Ringer Tee,Apparel,14,1,1,908,0.9987070793
+9197711,Google PNW Campus Unisex Tee,Clearance,14,1,1,909,0.9987485951
+9197712,Google PNW Campus Unisex Tee,Clearance,14,1,1,910,0.9987901109
+9197006,Google Austin Campus Unisex Tee,Campus Collection,14,1,1,911,0.9988316267
+9197348,Google Boulder Campus Unisex Tee,(not set),14,1,1,912,0.9988731425
+9197345,Google Boulder Campus Unisex Tee,Clearance,14,1,1,913,0.9989146583
+9197363,Google Boulder Campus Ladies Tee,Clearance,14,1,1,914,0.9989561741
+9196930,Google Cambridge Campus Unisex Tee,Campus Collection,14,1,1,915,0.9989976899
+9196963,Google NYC Campus Ladies Tee,Campus Collection,14,1,1,916,0.9990392057
+9197563,Google PNW Campus Ladies Tee,Clearance,14,1,1,917,0.9990807215
+9197561,Google PNW Campus Ladies Tee,Clearance,14,1,1,918,0.9991222373
+9188310,Android SM S/F18 Sticker Sheet,(not set),14,9,4,919,0.9991637531
+9196444,Google Beekeepers Youth Tee Pink,Apparel,14,1,1,920,0.9992052689
+9197600,Google Kirkland Campus Ladies Tee,Clearance,14,1,1,921,0.9992467847
+9196864,Google Cork Pencil Pouch,(not set),13,2,1,922,0.9992853351
+9196999,Google Chicago Campus Tote,(not set),12,2,1,923,0.9993209201
+9195070,Google Tee F/C Black,Uncategorized Items,12,1,1,924,0.9993565051
+9195075,Google Tee F/C Black,Apparel,12,1,1,925,0.9993920901
+9180819,Google Laptop and Cell Phone Stickers,(not set),11,4,2,926,0.9994247096
+9197366,Google Boulder Campus Sticker,(not set),11,10,2,927,0.9994573292
+9188221,Google Utility Bag Grey,(not set),11,2,1,928,0.9994899487
+9188228,Google 24 oz Ring Bottle Red,(not set),11,2,1,929,0.9995225683
+9184981,Google Small Standard Journal Navy,(not set),10,2,1,930,0.9995522224
+9188209,Google Mesh Bag Blue,(not set),10,2,1,931,0.9995818766
+9195548,Android Buoy Bottle,(not set),9,2,1,932,0.9996085653
+9188264,Google Tee Grey,Clearance,9,1,1,933,0.999635254
+9195293,Candy Cane Android Cardboard Sculpture,Accessories,8,1,1,934,0.9996589773
+9188201,Google Pen White,(not set),7,4,2,935,0.9996797352
+9196976,Google Chicago Campus Lapel Pin,(not set),7,2,1,936,0.9997004931
+9188200,Google Pen Grey,(not set),7,4,2,937,0.999721251
+9184749,Android Large Removable Sticker Sheet,(not set),6,4,2,938,0.9997390435
+9180827,Google Sunglasses,(not set),6,2,1,939,0.999756836
+9188206,Google Separating Keyring,Accessories,6,1,1,940,0.9997746285
+9195966,Google Clear Framed Yellow Shades,(not set),6,2,1,941,0.999792421
+9197601,Google Kirkland Campus Lapel Pin,Campus Collection,6,2,2,942,0.9998102135
+9197994,YouTube Jotter Task Pad,(not set),5,2,1,943,0.9998250406
+9195941,Google Striped Penny Pouch,(not set),5,2,1,944,0.9998398676
+9196270,Google Mural Sticker Sheet,(not set),5,2,1,945,0.9998546947
+9196904,#IamRemarkable Lapel Pin,(not set),4,2,1,946,0.9998665564
+9182173,Google Stylus Pen w/ LED Light,Office,4,1,1,947,0.999878418
+9195846,Google Pen Citron,(not set),4,4,1,948,0.9998902797
+9197947,Google Sunnyvale Campus Sticker,(not set),4,4,1,949,0.9999021413
+9195934,Google Confetti Pen White,(not set),4,2,1,950,0.999914003
+9184829,Google Light Pen Blue,(not set),3,2,1,951,0.9999228992
+9197946,Google Mountain View Campus Sticker,(not set),3,2,1,952,0.9999317955
+9180842,Maze Pen,(not set),3,3,1,953,0.9999406917
+9196703,Google Red YoYo,(not set),3,1,1,954,0.999949588
+9195842,Google Pen Bright Blue,(not set),3,2,1,955,0.9999584842
+9196859,Google Recycled Pen Black,(not set),3,2,1,956,0.9999673804
+9184832,Google Light Pen Yellow,Writing Instruments,2,1,1,957,0.9999733113
+9197585,Google Seattle Campus Sticker,(not set),2,2,1,958,0.9999792421
+9197398,Google LA Campus Sticker,(not set),2,2,1,959,0.9999851729
+9196844,Android Iconic 4&quot; Decal,(not set),2,2,1,960,0.9999911038
+9188230,Android Flex Journal White,Lifestyle,2,1,1,961,0.9999970346
+9197939,Google Decal,(not set),1,2,1,962,1
+(not set),(not set),(not set),0,0,216,963,1

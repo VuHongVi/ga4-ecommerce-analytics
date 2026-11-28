@@ -1,7 +1,7 @@
 """python -m ga4shop.pipeline [--skip-build] : build the BigQuery layers, test them, download the marts.
 
 Layers (sql/): 01-02 staging -> 03-04 intermediate -> 05-06 marts. Tests: sql/tests/data_tests.sql.
-Marts land in data/marts/*.parquet (git-ignored: row-level). Test results land in
+Marts land in data/marts/*.parquet (committed as a snapshot, so the analysis runs without BigQuery). Test results land in
 results/data_quality.csv (committed).
 """
 from __future__ import annotations

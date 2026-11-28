@@ -138,7 +138,8 @@ python -m ga4shop.powerbi_export       # Power BI tables, insight text, reconcil
 python -m ga4shop.report               # this README
 pytest -q
 ```
-Row-level marts (`data/`) are not committed; everything else needed to read the results is.
+The five BigQuery marts are committed as a snapshot ([`data/marts/`](data/marts/), 34 MB), so `python -m ga4shop` re-runs every
+analysis level without a Google Cloud account; CI does exactly that and checks the numbers still match `results/metrics.json`.
 
 ## Limitations
 

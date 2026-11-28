@@ -4,8 +4,9 @@ __pycache__/
 *.egg-info/
 .venv/
 .env
-# row-level data from BigQuery (pseudonymous ids) is never committed
-/data/
+# data/marts/*.parquet (the BigQuery marts) IS committed as a snapshot; anything else in data/ is not
+/data/*
+!/data/marts/
 # Power BI Desktop local state
 **/.pbi/localSettings.json
 **/.pbi/cache.abf

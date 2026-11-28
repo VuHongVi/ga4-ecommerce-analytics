@@ -13,7 +13,7 @@ bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*      (raw GA4 expo
         v
   sql/tests/data_tests.sql   15 tests (error = stop the pipeline, warn = report)
         v
-  data/marts/*.parquet  (git-ignored)  ->  python -m ga4shop  ->  results/  ->  Power BI
+  data/marts/*.parquet  (committed snapshot, 34 MB)  ->  python -m ga4shop  ->  results/  ->  Power BI
 ```
 
 Run: `python -m ga4shop.pipeline` (build + test + download), then `python -m ga4shop`.

@@ -1,0 +1,348 @@
+{
+  "descriptive": {
+    "users": 270154,
+    "sessions": 360129,
+    "engaged_session_rate": 0.888837,
+    "orders": 5357,
+    "buyers": 4408,
+    "revenue_usd": 337264.0,
+    "orders_revenue_window": 5075,
+    "conversion_rate": 0.013462,
+    "aov_usd": 66.455961,
+    "revenue_per_session": 0.99873,
+    "revenue_window_end": "2021-01-25",
+    "peak_week_start": "2020-12-07",
+    "peak_week_revenue": 59100.0,
+    "peak_vs_prepeak_revenue_per_day_change": 1.032576,
+    "kpi_tree_share": {
+      "Traffic (sessions/day)": 0.442648,
+      "Conversion rate": 0.534176,
+      "Average order value": 0.023175
+    },
+    "products_sold": 963,
+    "top20pct_products_revenue_share": 0.6916,
+    "products_for_80pct_revenue": 286,
+    "top_category": "Apparel",
+    "top_category_share": 0.469283
+  },
+  "diagnostic": {
+    "funnel_weakest_step": "Add to cart",
+    "funnel_weakest_step_conversion": 0.167268,
+    "funnel_step_conversion": {
+      "View item": 0.213868,
+      "Add to cart": 0.167268,
+      "Begin checkout": 0.343088,
+      "Purchase": 0.523303
+    },
+    "purchase_sessions": 4848,
+    "purchase_sessions_without_checkout_share": 0.522896,
+    "purchase_sessions_without_add_to_cart_share": 0.505363,
+    "checkout_sessions_with_payment_info_share": 0.143891,
+    "cart_users": 12545,
+    "cart_users_bought_within_7d": 0.211957,
+    "mobile_vs_desktop": {
+      "p1": 0.013933,
+      "p2": 0.013157,
+      "diff": 0.000776,
+      "ci_low": -3e-06,
+      "ci_high": 0.001556,
+      "rel": 0.059001,
+      "p_value": 0.049687
+    },
+    "returning_vs_new": {
+      "p1": 0.031024,
+      "p2": 0.006814,
+      "diff": 0.02421,
+      "ci_low": 0.023085,
+      "ci_high": 0.025336,
+      "rel": 3.553181,
+      "p_value": 0.0
+    },
+    "internal_referral_revenue_share": 0.3215,
+    "internal_referral_session_share": 0.156784,
+    "unassigned_session_share": 0.262553,
+    "unassigned_purchase_sessions": 1,
+    "peak_vs_prepeak_conversion": {
+      "p1": 0.018518,
+      "p2": 0.012849,
+      "diff": 0.005669,
+      "ci_low": 0.004586,
+      "ci_high": 0.006753,
+      "rel": 0.441216,
+      "p_value": 0.0
+    },
+    "week1_retention_mean": 0.042619,
+    "repeat_buyer_rate": 0.124093,
+    "repeat_buyer_order_share": 0.279261,
+    "repeat_buyer_rate_distinct_days": 0.074637,
+    "same_day_multi_order_buyers": 218,
+    "coupon_order_share": 0.513498,
+    "aov_with_coupon": 66.876055,
+    "aov_without_coupon": 66.012556,
+    "zero_revenue_orders_after_window": 0.822695
+  },
+  "propensity": {
+    "models": {
+      "Rule (no model)": {
+        "roc_auc": 0.838086,
+        "pr_auc": 0.016306,
+        "base_rate": 0.001399,
+        "top10_precision": 0.010451,
+        "top10_lift": 7.472269,
+        "top10_recall": 0.747253,
+        "top20_recall": 0.769231
+      },
+      "Logistic regression": {
+        "roc_auc": 0.907903,
+        "pr_auc": 0.023249,
+        "base_rate": 0.001399,
+        "top10_precision": 0.010451,
+        "top10_lift": 7.472269,
+        "top10_recall": 0.747253,
+        "top20_recall": 0.862637,
+        "brier": 0.001391
+      },
+      "Gradient boosting": {
+        "roc_auc": 0.913414,
+        "pr_auc": 0.02442,
+        "base_rate": 0.001399,
+        "top10_precision": 0.010374,
+        "top10_lift": 7.417326,
+        "top10_recall": 0.741758,
+        "top20_recall": 0.892857,
+        "brier": 0.001392
+      }
+    },
+    "best_model": "Gradient boosting",
+    "train_rows": 438845,
+    "test_rows": 260261,
+    "train_positive_rate": 0.003518,
+    "test_positive_rate": 0.001399,
+    "latest_scored_users": 88126,
+    "latest_top_decile_mean_score": 0.014743
+  },
+  "forecast": {
+    "orders": {
+      "best_model": "Holt-Winters (damped, weekly)",
+      "wape": 0.424866,
+      "naive_wape": 0.441807,
+      "next_14d_total": 566.75816,
+      "next_14d_low_80": 338.933876,
+      "next_14d_high_80": 878.978745,
+      "last_14d_actual": 733.0
+    },
+    "sessions": {
+      "best_model": "Holt-Winters (damped, weekly)",
+      "wape": 0.108984,
+      "naive_wape": 0.128954,
+      "next_14d_total": 53744.176365,
+      "next_14d_low_80": 44951.612259,
+      "next_14d_high_80": 57987.002966,
+      "last_14d_actual": 53820.0
+    },
+    "recent_aov_usd": 60.477778,
+    "next_14d_revenue_usd": 34276.274029
+  },
+  "attribution": {
+    "as tracked": {
+      "journeys": 270154,
+      "converting_journeys": 4419,
+      "multi_touch_share_of_conversions": 0.527042,
+      "mean_touches_to_convert": 2.330844
+    },
+    "internal removed": {
+      "journeys": 270154,
+      "converting_journeys": 4419,
+      "multi_touch_share_of_conversions": 0.527042,
+      "mean_touches_to_convert": 2.330844
+    },
+    "markov_vs_last_click_internal_removed": {
+      "Affiliates": {
+        "last_click": 0.000453,
+        "markov": 0.001705
+      },
+      "Direct": {
+        "last_click": 0.178095,
+        "markov": 0.188546
+      },
+      "Email": {
+        "last_click": 0.005657,
+        "markov": 0.005009
+      },
+      "Organic Search": {
+        "last_click": 0.42453,
+        "markov": 0.409805
+      },
+      "Paid Search": {
+        "last_click": 0.01403,
+        "markov": 0.016756
+      },
+      "Referral": {
+        "last_click": 0.261371,
+        "markov": 0.240719
+      },
+      "Unassigned": {
+        "last_click": 0.032587,
+        "markov": 0.044264
+      },
+      "Unknown (obfuscated)": {
+        "last_click": 0.083277,
+        "markov": 0.093195
+      }
+    },
+    "last_click_internal_referral_share_as_tracked": 0.287395
+  },
+  "segments": {
+    "rfm": {
+      "buyers": 4408,
+      "segments": {
+        "At risk (spent well)": {
+          "buyers": 580,
+          "revenue_share": 0.226152
+        },
+        "Big spenders": {
+          "buyers": 312,
+          "revenue_share": 0.184182
+        },
+        "Loyal": {
+          "buyers": 377,
+          "revenue_share": 0.166333
+        },
+        "Recent first-timers": {
+          "buyers": 1342,
+          "revenue_share": 0.149005
+        },
+        "Champions": {
+          "buyers": 170,
+          "revenue_share": 0.100799
+        },
+        "Hibernating": {
+          "buyers": 1023,
+          "revenue_share": 0.095788
+        },
+        "Need attention": {
+          "buyers": 604,
+          "revenue_share": 0.07774
+        }
+      }
+    },
+    "clusters": {
+      "k": 4,
+      "silhouette": {
+        "3": 0.592142,
+        "4": 0.612134,
+        "5": 0.554419,
+        "6": 0.563437,
+        "7": 0.571177
+      },
+      "clusters": {
+        "Shoppers (cart & buy)": {
+          "users": 7133,
+          "buyer_rate": 0.377401,
+          "revenue_share": 0.698681
+        },
+        "Returning browsers": {
+          "users": 35830,
+          "buyer_rate": 0.040078,
+          "revenue_share": 0.251946
+        },
+        "Searchers": {
+          "users": 12541,
+          "buyer_rate": 0.023124,
+          "revenue_share": 0.049338
+        },
+        "One-page visitors": {
+          "users": 212904,
+          "buyer_rate": 5e-06,
+          "revenue_share": 3.5e-05
+        }
+      }
+    },
+    "basket": {
+      "orders": 5355,
+      "multi_item_order_share": 0.582073,
+      "rules": 78,
+      "min_orders_together": 15,
+      "variant_rule_share": 0.717949,
+      "cross_sell_rules": 22,
+      "top_rule": {
+        "antecedent": "YouTube Icon Tee Charcoal",
+        "consequent": "YouTube Twill Sandwich Cap Black",
+        "lift": 10.744382,
+        "confidence": 0.178571,
+        "orders_together": 15
+      }
+    }
+  },
+  "prescriptive": {
+    "cart": {
+      "cart_users": 12545,
+      "bought_within_7d": 0.211957,
+      "usd_per_pp": 8336.900256,
+      "cart_users_per_week": 954.51087,
+      "n_per_arm_for_2pp": 6777,
+      "weeks_needed_for_2pp": 14.199943,
+      "mde_pp_in_4_weeks": 3.821132
+    },
+    "targeting": {
+      "top10_recall": 0.741758,
+      "top20_recall": 0.892857,
+      "rule_top20_recall": 0.769231,
+      "top10_users_now": 8813,
+      "top10_expected_buyers": 129.931713
+    },
+    "repeat": {
+      "buyers": 4408,
+      "repeat_rate_distinct_days": 0.074637,
+      "usd_per_pp": 2929.378743
+    },
+    "recommendations": [
+      {
+        "rank": 1,
+        "action": "Fix referral exclusions and missing session sources",
+        "owner": "Analytics engineering + marketing",
+        "evidence": "Internal referral takes 32% of revenue as tracked; 26% of sessions have no source",
+        "value": "Re-labelled, Organic Search gets 42% of first orders (vs 35% as tracked): budget decisions use the right channel credit",
+        "how_to_validate": "Add the store domains to the GA4 unwanted-referral list; re-run the data tests a week later"
+      },
+      {
+        "rank": 2,
+        "action": "Cart-recovery journey (reminder within 24 h of an abandoned cart)",
+        "owner": "CRM",
+        "evidence": "12,545 users added to cart; only 21% bought within 7 days",
+        "value": "Each +1 pp of cart-to-purchase = 125 more buyers, about $8,337 per quarter at AOV $66",
+        "how_to_validate": "A/B with holdout: 6,777 cart users per arm to detect +2 pp (~14 weeks at 955 cart users/week); 4 weeks detects +3.8 pp"
+      },
+      {
+        "rank": 3,
+        "action": "Score active users weekly; remarket to the top 20% only",
+        "owner": "CRM + data science",
+        "evidence": "Top 10% of scores held 74% of next-14-day buyers (lift 7.4x); top 20% held 89% vs 77% for the rule",
+        "value": "Contact 17,625 users instead of 88,126 and still reach about 89% of buyers: fewer messages, less discount leakage",
+        "how_to_validate": "Random 10% holdout inside the targeted group to measure incremental orders, not just orders"
+      },
+      {
+        "rank": 4,
+        "action": "Post-purchase programme for first-time buyers (cross-sell from basket rules)",
+        "owner": "CRM + merchandising",
+        "evidence": "Returning sessions convert 3.1% vs 0.7% for new; only 7.5% of buyers ordered on two different days",
+        "value": "Each +1 pp of repeat rate = 44 more orders, about $2,929 at AOV $66",
+        "how_to_validate": "Cohort test: half of next month's first-time buyers get the programme; compare 60-day repeat rate"
+      },
+      {
+        "rank": 5,
+        "action": "Plan the next peak around conversion, not only traffic",
+        "owner": "Head of e-commerce",
+        "evidence": "Peak revenue/day was +103% vs pre-peak; 53% of the lift came from conversion rate, 44% from traffic",
+        "value": "Peak week starts 2020-12-07 ($59,100); revenue falls fast after the shipping cut-off",
+        "how_to_validate": "Track conversion rate weekly against this season's curve from November"
+      }
+    ]
+  },
+  "data_quality": {
+    "tests": 15,
+    "pass": 12,
+    "warn": 3,
+    "fail": 0
+  }
+}

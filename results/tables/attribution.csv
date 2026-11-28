@@ -1,0 +1,88 @@
+model,channel,conversions,revenue_usd,removal_effect,view,conversion_share
+Last click,Organic Search,1532,98717,,as tracked,0.3466847703
+Last click,Referral,976,66439,,as tracked,0.220864449
+Last click,Internal referral,1270,95742,,as tracked,0.2873953383
+Last click,Direct,290,21814,,as tracked,0.06562570717
+Last click,Unknown (obfuscated),284,19063,,as tracked,0.06426793392
+Last click,Paid Search,44,2958,,as tracked,0.009957003847
+Last click,Unassigned,1,12,,as tracked,0.000226295542
+Last click,Email,20,1408,,as tracked,0.00452591084
+Last click,Affiliates,2,167,,as tracked,0.000452591084
+First click,Organic Search,1913,128429,,as tracked,0.4329033718
+First click,Referral,1054,73191,,as tracked,0.2385155012
+First click,Internal referral,633,44903,,as tracked,0.1432450781
+First click,Direct,341,25784,,as tracked,0.07716677981
+First click,Unknown (obfuscated),268,18464,,as tracked,0.06064720525
+First click,Paid Search,80,5984,,as tracked,0.01810364336
+First click,Unassigned,118,8698,,as tracked,0.02670287395
+First click,Email,11,844,,as tracked,0.002489250962
+First click,Affiliates,1,23,,as tracked,0.000226295542
+Linear,Organic Search,1652.688997,108977.0813,,as tracked,0.3739961523
+Linear,Referral,972.7306999,67598.38117,,as tracked,0.2201246209
+Linear,Internal referral,1037.70119,75783.57439,,as tracked,0.2348271533
+Linear,Direct,303.0716089,21823.83867,,as tracked,0.068583754
+Linear,Unknown (obfuscated),278.5851371,19661.89881,,as tracked,0.06304257458
+Linear,Paid Search,57.25400433,4114.09127,,as tracked,0.01295632594
+Linear,Unassigned,100.1489177,7114.773268,,as tracked,0.02266325362
+Linear,Email,15.56944444,1187.361111,,as tracked,0.003523295869
+Linear,Affiliates,1.25,59,,as tracked,0.0002828694275
+Position-based (40/20/40),Organic Search,1693.18,111639.6508,,as tracked,0.3831590858
+Position-based (40/20/40),Referral,996.3076984,68742.01817,,as tracked,0.2254599906
+Position-based (40/20/40),Internal referral,987.3777778,72709.09389,,as tracked,0.2234391894
+Position-based (40/20/40),Direct,310.8684127,22993.53484,,as tracked,0.07034813594
+Position-based (40/20/40),Unknown (obfuscated),277.6906349,19173.155,,as tracked,0.06284015273
+Position-based (40/20/40),Paid Search,59.98650794,4327.512857,,as tracked,0.01357467932
+Position-based (40/20/40),Unassigned,76.55563492,5499.734444,,as tracked,0.0173241989
+Position-based (40/20/40),Email,15.63333333,1154.7,,as tracked,0.00353775364
+Position-based (40/20/40),Affiliates,1.4,80.6,,as tracked,0.0003168137588
+Markov chain (data-driven),Affiliates,8.77074023,607.97763,0.002493847521,as tracked,0.001984779414
+Markov chain (data-driven),Direct,364.0974352,25238.81565,0.103526437,as tracked,0.08239362643
+Markov chain (data-driven),Email,16.58192625,1149.440065,0.004714858105,as tracked,0.003752415987
+Markov chain (data-driven),Internal referral,1115.952588,77356.55055,0.3173068091,as tracked,0.2525350958
+Markov chain (data-driven),Organic Search,1517.698862,105205.1404,0.4315382105,as tracked,0.3434484865
+Markov chain (data-driven),Other,0.02578306272,1.787252268,7.331083279e-06,as tracked,5.834592152e-06
+Markov chain (data-driven),Paid Search,61.70842308,4277.556949,0.01754599884,as tracked,0.01396434105
+Markov chain (data-driven),Referral,875.5657279,60693.20972,0.2489558877,as tracked,0.1981366209
+Markov chain (data-driven),Unassigned,112.6908571,7811.600665,0.03204220022,as tracked,0.02550143858
+Markov chain (data-driven),Unknown (obfuscated),345.9076568,23977.92112,0.09835440678,as tracked,0.07827736067
+Last click,Organic Search,1876,126427,,internal removed,0.4245304368
+Last click,Referral,1155,81818,,internal removed,0.261371351
+Last click,Direct,787,56951,,internal removed,0.1780945915
+Last click,Unknown (obfuscated),368,24123,,internal removed,0.08327675945
+Last click,Paid Search,62,4529,,internal removed,0.0140303236
+Last click,Unassigned,144,10462,,internal removed,0.03258655804
+Last click,Email,25,1843,,internal removed,0.005657388549
+Last click,Affiliates,2,167,,internal removed,0.000452591084
+First click,Organic Search,1913,128429,,internal removed,0.4329033718
+First click,Referral,1054,73191,,internal removed,0.2385155012
+First click,Direct,974,70687,,internal removed,0.2204118579
+First click,Unknown (obfuscated),268,18464,,internal removed,0.06064720525
+First click,Paid Search,80,5984,,internal removed,0.01810364336
+First click,Unassigned,118,8698,,internal removed,0.02670287395
+First click,Email,11,844,,internal removed,0.002489250962
+First click,Affiliates,1,23,,internal removed,0.000226295542
+Linear,Organic Search,1879.838961,125769.4513,,internal removed,0.4253991765
+Linear,Referral,1086.208442,77644.6917,,internal removed,0.245804128
+Linear,Direct,866.5607504,61563.00945,,internal removed,0.1960988347
+Linear,Unknown (obfuscated),333.7590188,22937.07262,,internal removed,0.07552817804
+Linear,Paid Search,69.10479798,5029.757937,,internal removed,0.01563810771
+Linear,Unassigned,164.6085859,11961.25588,,internal removed,0.03725018915
+Linear,Email,17.66944444,1355.761111,,internal removed,0.003998516507
+Linear,Affiliates,1.25,59,,internal removed,0.0002828694275
+Position-based (40/20/40),Organic Search,1887.380159,126693.4038,,internal removed,0.4271057159
+Position-based (40/20/40),Referral,1095.98246,77452.64865,,internal removed,0.2480159449
+Position-based (40/20/40),Direct,876.0787302,63065.71563,,internal removed,0.1982527111
+Position-based (40/20/40),Unknown (obfuscated),324.781746,22019.98651,,internal removed,0.07349666124
+Position-based (40/20/40),Paid Search,70.06603175,5150.722381,,internal removed,0.01585563063
+Position-based (40/20/40),Unassigned,145.310873,10501.62302,,internal removed,0.03288320276
+Position-based (40/20/40),Email,18,1355.3,,internal removed,0.004073319756
+Position-based (40/20/40),Affiliates,1.4,80.6,,internal removed,0.0003168137588
+Markov chain (data-driven),Affiliates,7.535382809,522.3440738,0.001948973024,internal removed,0.001705223537
+Markov chain (data-driven),Direct,833.1848453,57755.41566,0.2154973183,internal removed,0.1885460161
+Markov chain (data-driven),Email,22.13558849,1534.413548,0.005725212102,internal removed,0.005009184995
+Markov chain (data-driven),Organic Search,1810.928801,125531.5027,0.4683838196,internal removed,0.4098051145
+Markov chain (data-driven),Other,0,0,0,internal removed,0
+Markov chain (data-driven),Paid Search,74.0453898,5132.7413,0.01915131201,internal removed,0.01675614162
+Markov chain (data-driven),Referral,1063.738514,73737.13095,0.2751283805,internal removed,0.2407192836
+Markov chain (data-driven),Unassigned,195.6044065,13559.0726,0.05059168478,internal removed,0.04426440519
+Markov chain (data-driven),Unknown (obfuscated),411.8270719,28547.3792,0.1065161352,internal removed,0.09319463045

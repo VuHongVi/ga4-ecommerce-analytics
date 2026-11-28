@@ -57,13 +57,12 @@ def score(bt: pd.DataFrame) -> pd.DataFrame:
 def interval(y: pd.Series, model_fn, h: int, bt: pd.DataFrame, name: str) -> pd.DataFrame:
     """Point forecast + an empirical 80% band from backtest errors by horizon step (honest, model-free)."""
     point = model_fn(y, h)
-    b = bt[bt.model == name].copy()
-    b["step"] = (b.date - b.origin).dt.days
-    ratio = (b.actual / b.forecast.replace(0, np.nan)).groupby(b.step)
-    lo_r, hi_r = ratio.quantile(0.1), ratio.quantile(0.9)
-    steps = np.arange(1, h + 1)
-    lo = point * lo_r.reindex(((steps - 1) % H) + 1).to_numpy()
-    hi = point * hi_r.reindex(((steps - 1) % H) + 1).to_numpy()
+    b = bt[bt.model == name]
+    # pool actual/forecast ratios over all backtest days (5 origins x 7 steps): per-step quantiles from
+    # five points each are too noisy, and could even put the point forecast outside its own band
+    ratio = (b.actual / b.forecast.replace(0, np.nan)).dropna()
+    lo_r, hi_r = min(ratio.quantile(0.1), 1.0), max(ratio.quantile(0.9), 1.0)
+    lo, hi = point * lo_r, point * hi_r
     dates = pd.date_range(y.index[-1] + pd.Timedelta(days=1), periods=h)
     return pd.DataFrame({"date": dates, "forecast": point, "low_80": lo, "high_80": hi})
 

@@ -1,0 +1,13 @@
+metric,value
+revenue_usd,337264.0
+orders,5357.0
+buyers,4408.0
+sessions,360129.0
+users,270154.0
+conversion_rate,0.013462
+aov_usd,66.455961
+purchase_sessions_without_checkout_share,0.522896
+cart_users_bought_within_7d,0.211957
+cart_users,12545.0
+repeat_buyer_rate_distinct_days,0.074637
+cart_usd_per_pp,8336.900256

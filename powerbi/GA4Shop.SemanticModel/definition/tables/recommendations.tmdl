@@ -1,0 +1,57 @@
+table recommendations
+	lineageTag: 23d061db-f560-5f4f-8071-c5fbcdff6c22
+
+	column rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b3ce870-bd9b-561d-9ca4-8b4fc93ef0bc
+		summarizeBy: none
+		sourceColumn: rank
+
+	column action
+		dataType: string
+		lineageTag: 9d40b942-d50e-5fbd-b66a-9a0329ad1396
+		summarizeBy: none
+		sourceColumn: action
+
+	column owner
+		dataType: string
+		lineageTag: f5e776b4-3adc-57c8-abd3-d61f70ad7eb7
+		summarizeBy: none
+		sourceColumn: owner
+
+	column evidence
+		dataType: string
+		lineageTag: c7674c56-a002-5080-9ed3-6ec0fd95c602
+		summarizeBy: none
+		sourceColumn: evidence
+
+	column value
+		dataType: string
+		lineageTag: 181bddd1-cd52-52a5-ae01-5d56bff63280
+		summarizeBy: none
+		sourceColumn: value
+
+	column value_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 3888df4c-f77e-5683-9a73-b5f45e9266a0
+		summarizeBy: none
+		sourceColumn: value_usd
+
+	column how_to_validate
+		dataType: string
+		lineageTag: 9bf5eddd-0c23-5702-8ca3-c50a4f9bd1c6
+		summarizeBy: none
+		sourceColumn: how_to_validate
+
+	partition recommendations = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "recommendations.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"rank", Int64.Type}, {"action", type text}, {"owner", type text}, {"evidence", type text}, {"value", type text}, {"value_usd", type number}, {"how_to_validate", type text}}, "en-US")
+				in
+				    Typed
+

@@ -13,6 +13,16 @@
     "revenue_window_end": "2021-01-25",
     "peak_week_start": "2020-12-07",
     "peak_week_revenue": 59100.0,
+    "period_conversion": {
+      "Pre-peak (Nov 1-22)": 0.012849,
+      "Peak (Nov 23-Dec 20)": 0.018518,
+      "Post-peak (Dec 21-Jan 25)": 0.009131
+    },
+    "period_aov": {
+      "Pre-peak (Nov 1-22)": 67.931839,
+      "Peak (Nov 23-Dec 20)": 69.017602,
+      "Post-peak (Dec 21-Jan 25)": 59.747847
+    },
     "peak_vs_prepeak_revenue_per_day_change": 1.032576,
     "kpi_tree_share": {
       "Traffic (sessions/day)": 0.442648,
@@ -127,8 +137,8 @@
       "wape": 0.424866,
       "naive_wape": 0.441807,
       "next_14d_total": 566.75816,
-      "next_14d_low_80": 338.933876,
-      "next_14d_high_80": 878.978745,
+      "next_14d_low_80": 294.589387,
+      "next_14d_high_80": 1053.383769,
       "last_14d_actual": 733.0
     },
     "sessions": {
@@ -136,8 +146,8 @@
       "wape": 0.108984,
       "naive_wape": 0.128954,
       "next_14d_total": 53744.176365,
-      "next_14d_low_80": 44951.612259,
-      "next_14d_high_80": 57987.002966,
+      "next_14d_low_80": 42607.49103,
+      "next_14d_high_80": 58632.804911,
       "last_14d_actual": 53820.0
     },
     "recent_aov_usd": 60.477778,

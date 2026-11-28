@@ -1,0 +1,32 @@
+table propensity_importance
+	lineageTag: 3df166ac-6639-59b5-9c6c-f5ee787ea8d6
+
+	column feature
+		dataType: string
+		lineageTag: 4cebe1cb-3250-547b-a0b1-dd5ffa223561
+		summarizeBy: none
+		sourceColumn: feature
+
+	column importance
+		dataType: double
+		formatString: 0.000
+		lineageTag: 117ac228-ec6d-587f-b21a-e52f939b8d0e
+		summarizeBy: none
+		sourceColumn: importance
+
+	column std
+		dataType: double
+		lineageTag: 4f0b1273-0b1a-5d8c-8de5-14e7c87008c4
+		summarizeBy: none
+		sourceColumn: std
+
+	partition propensity_importance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "propensity_importance.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"feature", type text}, {"importance", type number}, {"std", type number}}, "en-US")
+				in
+				    Typed
+

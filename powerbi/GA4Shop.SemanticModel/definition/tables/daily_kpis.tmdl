@@ -1,0 +1,95 @@
+table daily_kpis
+	lineageTag: 1e715bb3-2fb3-5830-bf81-580327c21fb2
+
+	column date
+		dataType: dateTime
+		lineageTag: af7fb91b-9c96-5acf-9aca-f0c95fe4b3c7
+		summarizeBy: none
+		sourceColumn: date
+
+	column users
+		dataType: int64
+		formatString: #,0
+		lineageTag: 882ce70c-72ea-5ea3-b7f4-d030156f7897
+		summarizeBy: none
+		sourceColumn: users
+
+	column new_users
+		dataType: int64
+		formatString: 0
+		lineageTag: 75ec1dcc-bac9-5638-9990-dbc1ec13c4f5
+		summarizeBy: none
+		sourceColumn: new_users
+
+	column sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: 731b56c5-6bd7-57f7-bff4-9faa4ec13b60
+		summarizeBy: none
+		sourceColumn: sessions
+
+	column engaged_sessions
+		dataType: int64
+		formatString: 0
+		lineageTag: 54098f80-c200-5103-b060-c855bd3ad166
+		summarizeBy: none
+		sourceColumn: engaged_sessions
+
+	column s_view_item
+		dataType: int64
+		formatString: 0
+		lineageTag: 6b68bf97-e375-5f6a-a891-19cc9fc978f3
+		summarizeBy: none
+		sourceColumn: s_view_item
+
+	column s_add_to_cart
+		dataType: int64
+		formatString: 0
+		lineageTag: 9259e698-cca4-5df3-938e-584aa6acee76
+		summarizeBy: none
+		sourceColumn: s_add_to_cart
+
+	column s_begin_checkout
+		dataType: int64
+		formatString: 0
+		lineageTag: 38bd33c0-f3ae-5171-8b88-c674b7ae6066
+		summarizeBy: none
+		sourceColumn: s_begin_checkout
+
+	column s_purchase
+		dataType: int64
+		formatString: 0
+		lineageTag: 50c1203b-797e-5bc8-ad67-6775323486af
+		summarizeBy: none
+		sourceColumn: s_purchase
+
+	column orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: 296824d4-3e7d-5374-9e6e-a82b5f48d1b7
+		summarizeBy: none
+		sourceColumn: orders
+
+	column revenue_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 28092668-01c4-55bc-9edb-dd719ad6d066
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column week_start
+		dataType: dateTime
+		lineageTag: 8864ad95-1c7c-5962-bdaf-ea51867dc5db
+		summarizeBy: none
+		sourceColumn: week_start
+
+	partition daily_kpis = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "daily_kpis.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"users", Int64.Type}, {"new_users", Int64.Type}, {"sessions", Int64.Type}, {"engaged_sessions", Int64.Type}, {"s_view_item", Int64.Type}, {"s_add_to_cart", Int64.Type}, {"s_begin_checkout", Int64.Type}, {"s_purchase", Int64.Type}, {"orders", Int64.Type}, {"revenue_usd", type number}, {"week_start", type date}}, "en-US")
+				in
+				    Typed
+

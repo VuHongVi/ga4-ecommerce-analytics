@@ -1,0 +1,66 @@
+table rfm_segments
+	lineageTag: ccff005d-d32c-5279-b5b1-ead0a8a13881
+
+	column segment
+		dataType: string
+		lineageTag: 7f479305-0b44-5c86-8ef8-b6f2799cdcce
+		summarizeBy: none
+		sourceColumn: segment
+
+	column buyers
+		dataType: int64
+		formatString: 0
+		lineageTag: 7ef52ca2-07e4-53a0-a80e-e21c40a7656e
+		summarizeBy: none
+		sourceColumn: buyers
+
+	column avg_recency_days
+		dataType: double
+		lineageTag: b42c56e5-69f6-5f93-adeb-facb3af5eff6
+		summarizeBy: none
+		sourceColumn: avg_recency_days
+
+	column avg_orders
+		dataType: double
+		lineageTag: 6e52d4a1-3388-555c-aa3b-83b0d13b9790
+		summarizeBy: none
+		sourceColumn: avg_orders
+
+	column revenue_usd
+		dataType: int64
+		formatString: $#,0
+		lineageTag: 819b28ed-5a84-5df4-b11c-bbfcf4a6b8d6
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column avg_revenue
+		dataType: double
+		formatString: $#,0
+		lineageTag: efc5d802-9373-54a9-88cd-d6959d4ed886
+		summarizeBy: none
+		sourceColumn: avg_revenue
+
+	column buyer_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: c3d9baec-515e-5a72-b516-aeed5360fe2c
+		summarizeBy: none
+		sourceColumn: buyer_share
+
+	column revenue_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 39d0d82b-91ba-5de9-bd97-7006f09a122e
+		summarizeBy: none
+		sourceColumn: revenue_share
+
+	partition rfm_segments = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "rfm_segments.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"segment", type text}, {"buyers", Int64.Type}, {"avg_recency_days", type number}, {"avg_orders", type number}, {"revenue_usd", Int64.Type}, {"avg_revenue", type number}, {"buyer_share", type number}, {"revenue_share", type number}}, "en-US")
+				in
+				    Typed
+

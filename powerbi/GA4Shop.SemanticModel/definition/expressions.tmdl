@@ -1,0 +1,6 @@
+/// Local folder with the CSV tables written by the Python pipeline. Change this one value if the repo moves.
+expression CsvFolder = "D:\Vi\DA_Game\ga4-ecommerce-analytics\powerbi\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: bb801106-e1ef-5e04-a1a0-b1df2b164b18
+
+	annotation PBI_ResultType = Text
+

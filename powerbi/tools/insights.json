@@ -1,0 +1,52 @@
+{
+  "overview": "Peak week (from 2020-12-07) brought $59,100. Revenue per day rose +103% in the peak vs pre-peak: 53% of that lift came from conversion rate, 44% from traffic and 2% from order value.",
+  "season": "Peak conversion was 1.85% vs 1.28% pre-peak (+44%, 95% CI +0.46 to +0.68 pp): the holiday brought better-intent visitors, not just more. After the Dec 20 shipping cut-off conversion fell to 0.91% and AOV to $60.",
+  "channels": "The store's own domains, counted as referral, take 32% of revenue on 16% of sessions. 26% of sessions carry no source at all and produced 1 purchase session. Channel decisions need both fixed first.",
+  "attribution": "With self-referral re-labelled, last click gives Organic Search 42% of first orders and the Markov model 41%; Direct moves from 18% to 19%. 53% of buyers used more than one session.",
+  "funnel": "Only 17% of item viewers add to cart - the weakest step. Returning sessions convert 3.1% vs 0.7% for new (4.6x). Mobile and desktop differ by +0.08 pp: no device problem. 52% of purchase sessions have no tracked checkout - funnel rates are lower bounds.",
+  "products": "Apparel is 47% of revenue; 286 of 963 products make 80%. 58% of orders have 2+ items, but 72% of frequent pairs are colour or city variants of one product; 11 genuine cross-sell pairs remain.",
+  "customers": "Shoppers are 2.7% of engaged visitors and bring 70% of revenue. Only 7.5% of buyers ordered on two different days, and 4.3% of new visitors return the next week. 'At risk' buyers (580) hold 23% of revenue.",
+  "propensity": "On January weeks the model never saw, the top 10% of scores held 74% of next-14-day buyers (7.4x random) - the same as a hand-written rule (75%). The model earns its keep lower down: top 20% = 89% of buyers vs 77%. Use scores to rank; they run high in January.",
+  "forecast": "Next 14 days: about 567 orders (80% band 295-1,053), about $34,276 at the recent $60 AOV. Holt-Winters beat the seasonal naive only slightly (WAPE 42% vs 44%) on post-holiday weeks: plan with the band, not the line.",
+  "recommendations": [
+    {
+      "rank": 1,
+      "action": "Fix referral exclusions and missing session sources",
+      "value": "Re-labelled, Organic Search gets 42% of first orders (vs 35% as tracked): budget decisions use the right channel credit",
+      "test": "Add the store domains to the GA4 unwanted-referral list; re-run the data tests a week later"
+    },
+    {
+      "rank": 2,
+      "action": "Cart-recovery journey (reminder within 24 h of an abandoned cart)",
+      "value": "Each +1 pp of cart-to-purchase = 125 more buyers, about $8,337 per quarter at AOV $66",
+      "test": "A/B with holdout: 6,777 cart users per arm to detect +2 pp (~14 weeks at 955 cart users/week); 4 weeks detects +3.8 pp"
+    },
+    {
+      "rank": 3,
+      "action": "Score active users weekly; remarket to the top 20% only",
+      "value": "Contact 17,625 users instead of 88,126 and still reach about 89% of buyers: fewer messages, less discount leakage",
+      "test": "Random 10% holdout inside the targeted group to measure incremental orders, not just orders"
+    },
+    {
+      "rank": 4,
+      "action": "Post-purchase programme for first-time buyers (cross-sell from basket rules)",
+      "value": "Each +1 pp of repeat rate = 44 more orders, about $2,929 at AOV $66",
+      "test": "Cohort test: half of next month's first-time buyers get the programme; compare 60-day repeat rate"
+    },
+    {
+      "rank": 5,
+      "action": "Plan the next peak around conversion, not only traffic",
+      "value": "Peak week starts 2020-12-07 ($59,100); revenue falls fast after the shipping cut-off",
+      "test": "Track conversion rate weekly against this season's curve from November"
+    }
+  ],
+  "limits": [
+    "Revenue is not recorded from 2021-01-26 (82% of later orders show $0): revenue metrics stop on 2021-01-25.",
+    "Self-referral: the store's own domains appear as referral (32% of revenue).",
+    "26% of sessions carry no source/medium.",
+    "52% of purchase sessions have no tracked checkout event: funnel rates are lower bounds.",
+    "Google obfuscates this sample (values replaced by <Other> / (data deleted), revenue altered): results describe the sample, not Google's business.",
+    "No marketing cost in the export: attribution gives revenue credit, not ROAS.",
+    "Three months and one holiday season: no lifetime value, short forecast horizon."
+  ]
+}

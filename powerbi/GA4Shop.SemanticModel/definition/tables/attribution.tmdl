@@ -1,0 +1,57 @@
+table attribution
+	lineageTag: 4be77864-1818-5788-9cc0-ebc52cb6d44c
+
+	column model
+		dataType: string
+		lineageTag: 7e763c32-dc12-5e8b-869e-5c19161ca058
+		summarizeBy: none
+		sourceColumn: model
+
+	column channel
+		dataType: string
+		lineageTag: b459e016-bda1-5b9c-bf63-726a06c7ecc8
+		summarizeBy: none
+		sourceColumn: channel
+
+	column conversions
+		dataType: double
+		lineageTag: b41b8ba4-dffb-5f56-b4f8-9a0b38aaac40
+		summarizeBy: none
+		sourceColumn: conversions
+
+	column revenue_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 26473ff3-aac6-5934-a8a3-a4c877bf9a81
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column removal_effect
+		dataType: double
+		lineageTag: 345cbd2b-2636-5d57-bced-c1fc138d0308
+		summarizeBy: none
+		sourceColumn: removal_effect
+
+	column view
+		dataType: string
+		lineageTag: e8e8eab4-e6ad-5dbf-886d-5e49fe6c7ea2
+		summarizeBy: none
+		sourceColumn: view
+
+	column conversion_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4e34b7a1-8ca1-518b-903e-7519c60b991d
+		summarizeBy: none
+		sourceColumn: conversion_share
+
+	partition attribution = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "attribution.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"channel", type text}, {"conversions", type number}, {"revenue_usd", type number}, {"removal_effect", type number}, {"view", type text}, {"conversion_share", type number}}, "en-US")
+				in
+				    Typed
+

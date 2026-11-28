@@ -1,0 +1,119 @@
+/// Home table for every report measure.
+table _Measures
+	lineageTag: 5cdff382-1735-5bbf-bce0-cefabb8f64aa
+
+	/// Distinct orders, Nov 1 - Jan 25 (revenue not recorded after).
+	measure Revenue = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "revenue_usd" )
+		formatString: $#,0
+		displayFolder: KPIs
+		lineageTag: 49cb8965-fc03-5790-afd9-33d44379b351
+
+	/// Distinct transactions, Nov 1 - Jan 31.
+	measure Orders = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "orders" )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: b435efd9-4867-5d2b-b063-31ed1ccde098
+
+	measure Buyers = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "buyers" )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: 9a2581e9-c83f-56aa-96eb-851c74a5bed3
+
+	measure Sessions = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "sessions" )
+		formatString: #,0
+		displayFolder: KPIs
+		lineageTag: 91c0d26a-f33f-501e-92a8-5706ea965c84
+
+	/// Sessions with a purchase / sessions.
+	measure 'Conversion Rate' = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "conversion_rate" )
+		formatString: 0.00%
+		displayFolder: KPIs
+		lineageTag: 08fdf623-29e3-5aa9-af53-287764ab3781
+
+	/// Revenue / orders in the revenue window.
+	measure AOV = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "aov_usd" )
+		formatString: $#,0.00
+		displayFolder: KPIs
+		lineageTag: 4053b903-711f-5d76-990a-993ddee2700b
+
+	/// Tracking gap.
+	measure 'Purchases Without Checkout' = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "purchase_sessions_without_checkout_share" )
+		formatString: 0%
+		displayFolder: KPIs
+		lineageTag: 5c9c2bd7-b9eb-5a58-9e9f-eb45679914eb
+
+	/// Users who added to cart and ordered within 7 days.
+	measure 'Cart Users Bought 7d' = CALCULATE ( MAX ( kpi_metrics[value] ), kpi_metrics[metric] = "cart_users_bought_within_7d" )
+		formatString: 0%
+		displayFolder: KPIs
+		lineageTag: 3d12c92e-30bd-5478-a07c-562e025c613e
+
+	measure 'Revenue Weekly' = SUM ( weekly_kpis[revenue_usd] )
+		formatString: $#,0
+		displayFolder: Trend
+		lineageTag: 4ea0e586-bd13-56e2-a9e5-14b35f230d2e
+
+	measure 'Weekly Conversion' = DIVIDE ( SUM ( weekly_kpis[s_purchase] ), SUM ( weekly_kpis[sessions] ) )
+		formatString: 0.00%
+		displayFolder: Trend
+		lineageTag: 31c58965-b9da-5fb7-a41b-deb7353c41d8
+
+	measure 'Orders Daily' = SUM ( daily_kpis[orders] )
+		formatString: #,0
+		displayFolder: Trend
+		lineageTag: 4a8f1377-8c1f-5ff1-a191-ab93ead72ece
+
+	measure 'Conversion Share' = SUM ( attribution[conversion_share] )
+		formatString: 0.0%
+		displayFolder: Attribution
+		lineageTag: 92929b36-ada9-551b-8f48-617406fd3d62
+
+	measure 'Cumulative Share of Buyers' = SUM ( propensity_deciles_test[cum_share_of_buyers] )
+		formatString: 0%
+		displayFolder: Propensity
+		lineageTag: 4ec2f382-9a32-5959-9874-01c29d2c34ee
+
+	measure Retention = SUM ( cohort_retention[retention] )
+		formatString: 0.0%
+		displayFolder: Customers
+		lineageTag: 1f0307d1-82c8-53de-a3c0-b3790bebc076
+
+	measure Actual = SUM ( forecast_all[actual] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: b117433a-6c8d-595a-9ada-8e8331916a3b
+
+	/// Holt-Winters point forecast.
+	measure Forecast = SUM ( forecast_all[forecast] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: e4c99ab8-1743-5784-a865-382d299ef39f
+
+	/// 80% band, lower (backtest errors).
+	measure 'Forecast Low' = SUM ( forecast_all[forecast_low] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: c598f300-2f4c-51b2-819c-910a542a1208
+
+	/// 80% band, upper (backtest errors).
+	measure 'Forecast High' = SUM ( forecast_all[forecast_high] )
+		formatString: #,0
+		displayFolder: Forecast
+		lineageTag: 5e5d63d4-69ce-5ba8-99a2-5da1e10f0ae3
+
+	column Value
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9efc36c8-5250-5466-8c93-414eb4a178bc
+		summarizeBy: none
+		sourceColumn: Value
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Value = Int64.Type], {})
+				in
+				    Source
+

@@ -1,0 +1,103 @@
+table channels
+	lineageTag: 0e34cf1f-9def-5387-8760-057505f53160
+
+	column channel
+		dataType: string
+		lineageTag: 4f78a994-70c8-5e1f-b676-12c8c3c323ff
+		summarizeBy: none
+		sourceColumn: channel
+
+	column sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: a339e4d6-b04f-5eba-a107-0bc88f11d210
+		summarizeBy: none
+		sourceColumn: sessions
+
+	column engaged_rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 9b6ff872-727d-52f1-973b-1c74fc3f6068
+		summarizeBy: none
+		sourceColumn: engaged_rate
+
+	column purchase_sessions
+		dataType: int64
+		formatString: 0
+		lineageTag: b0f42f7b-793b-532f-966d-8f1d959183d1
+		summarizeBy: none
+		sourceColumn: purchase_sessions
+
+	column revenue_usd
+		dataType: int64
+		formatString: $#,0
+		lineageTag: fe18974d-fc56-5d07-94df-44375cde81ad
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column new_user_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d95f4032-1339-56c0-92dd-806ed4aaf1a5
+		summarizeBy: none
+		sourceColumn: new_user_share
+
+	column conversion_rate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 901bfdef-9708-5c2e-a508-e2451feca19d
+		summarizeBy: none
+		sourceColumn: conversion_rate
+
+	column cr_low
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 52af5a80-124d-553a-93c7-b202b85d6444
+		summarizeBy: none
+		sourceColumn: cr_low
+
+	column cr_high
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 894f3134-1b51-568b-8950-0816dbc301de
+		summarizeBy: none
+		sourceColumn: cr_high
+
+	column revenue_per_session
+		dataType: double
+		formatString: $0.00
+		lineageTag: ac085776-a4e7-53ff-bb15-cf67d1094a54
+		summarizeBy: none
+		sourceColumn: revenue_per_session
+
+	column revenue_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 25554b2c-7994-5cdc-b426-ede4fddc7bc0
+		summarizeBy: none
+		sourceColumn: revenue_share
+
+	column session_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7439142f-60d5-5fae-b64d-8f828508c9f1
+		summarizeBy: none
+		sourceColumn: session_share
+
+	column is_tracking_artefact
+		dataType: int64
+		formatString: 0
+		lineageTag: 50382d7f-1332-5963-a3f3-062bd829d1d0
+		summarizeBy: none
+		sourceColumn: is_tracking_artefact
+
+	partition channels = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "channels.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"channel", type text}, {"sessions", Int64.Type}, {"engaged_rate", type number}, {"purchase_sessions", Int64.Type}, {"revenue_usd", Int64.Type}, {"new_user_share", type number}, {"conversion_rate", type number}, {"cr_low", type number}, {"cr_high", type number}, {"revenue_per_session", type number}, {"revenue_share", type number}, {"session_share", type number}, {"is_tracking_artefact", Int64.Type}}, "en-US")
+				in
+				    Typed
+

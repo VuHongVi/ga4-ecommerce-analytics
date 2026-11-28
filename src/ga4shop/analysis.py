@@ -75,6 +75,8 @@ def descriptive() -> tuple[dict, dict]:
                     "revenue_per_day": oo.revenue_usd.sum() / days, "new_user_share": ss.is_new_user.mean(),
                     "orders": len(oo), "sessions": len(ss), "purchase_sessions": int(ss.f_purchase.sum())})
     per = pd.DataFrame(per)
+    m["period_conversion"] = {r.period: float(r.conversion_rate) for r in per.itertuples()}
+    m["period_aov"] = {r.period: float(r.aov_usd) for r in per.itertuples()}
     a, b = per.iloc[0], per.iloc[1]
     logs = {"Traffic (sessions/day)": np.log(b.sessions_per_day / a.sessions_per_day),
             "Conversion rate": np.log(b.conversion_rate / a.conversion_rate),

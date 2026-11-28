@@ -1,0 +1,45 @@
+table forecast_scores
+	lineageTag: fac60a5d-5c81-54d1-9efd-55d87c307c5e
+
+	column model
+		dataType: string
+		lineageTag: aa8705bf-bca6-5969-b9ea-a074581683ca
+		summarizeBy: none
+		sourceColumn: model
+
+	column mae
+		dataType: double
+		lineageTag: 720e25c1-9d1c-51b7-8c7c-e69b1f88742a
+		summarizeBy: none
+		sourceColumn: mae
+
+	column wape
+		dataType: double
+		formatString: 0.0%
+		lineageTag: e8352f81-96ec-5077-9e8b-d4b43d1f152f
+		summarizeBy: none
+		sourceColumn: wape
+
+	column bias
+		dataType: double
+		formatString: +0.0%;-0.0%
+		lineageTag: 4a73f104-b6f6-5832-8a2b-f5586a51b117
+		summarizeBy: none
+		sourceColumn: bias
+
+	column metric
+		dataType: string
+		lineageTag: ad95094d-49bd-5f1a-a8ae-edf18bf8eca1
+		summarizeBy: none
+		sourceColumn: metric
+
+	partition forecast_scores = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "forecast_scores.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"mae", type number}, {"wape", type number}, {"bias", type number}, {"metric", type text}}, "en-US")
+				in
+				    Typed
+

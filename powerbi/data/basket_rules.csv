@@ -1,0 +1,12 @@
+antecedent,consequent,orders_together,support,confidence,lift,antecedent_category,consequent_category,variant_pair,cross_category
+YouTube Icon Tee Charcoal,YouTube Twill Sandwich Cap Black,15,0.002801120448,0.1785714286,10.74438202,Apparel,Apparel,False,False
+Google Heathered Pom Beanie,Google Speckled Beanie Grey,20,0.003734827264,0.1081081081,8.771498771,New,New,False,False
+Google Light Pen Blue,Google Metallic Notebook Set,16,0.002987861811,0.1927710843,8.128261076,Writing Instruments,Office,False,True
+Google Clear Pen 4-Pack,Google Metallic Notebook Set,27,0.005042016807,0.1875,7.906003937,Office,Office,False,False
+Google Heathered Pom Beanie,Google Speckled Beanie Navy,25,0.00466853408,0.1351351351,7.865746181,New,New,False,False
+Google Laptop and Cell Phone Stickers,Google Pen White,18,0.003361344538,0.1276595745,6.70212766,Google,Office,False,True
+Google Camp Mug Ivory,Google Flat Front Bag Grey,18,0.003361344538,0.08955223881,5.777737817,Drinkware,Bags,False,True
+Android SM S/F18 Sticker Sheet,Google Laptop and Cell Phone Stickers,16,0.002987861811,0.1495327103,5.679061444,Accessories,Google,False,True
+Google Laptop and Cell Phone Stickers,Google Metallic Notebook Set,16,0.002987861811,0.1134751773,4.784721059,Google,Office,False,True
+Google Clear Pen 4-Pack,Google Laptop and Cell Phone Stickers,16,0.002987861811,0.1111111111,4.219858156,Office,Google,False,True
+Google Badge Heavyweight Pullover Black,Google Crewneck Sweatshirt Navy,16,0.002987861811,0.1045751634,2.857142857,Apparel,Apparel,False,False

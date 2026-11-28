@@ -1,0 +1,54 @@
+table propensity_latest_deciles
+	lineageTag: 27944b28-47ee-58b4-abd9-59792c25f57d
+
+	column decile
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fbfd940-8793-5899-8d23-673394ecacb4
+		summarizeBy: none
+		sourceColumn: decile
+
+	column users
+		dataType: int64
+		formatString: #,0
+		lineageTag: 62942b6e-e039-5121-954d-4f3312e2b24a
+		summarizeBy: none
+		sourceColumn: users
+
+	column mean_score
+		dataType: double
+		formatString: 0.00%
+		lineageTag: f4acb529-0d19-5ef6-8d81-14d68e902aa5
+		summarizeBy: none
+		sourceColumn: mean_score
+
+	column carted_28
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8bd5559d-0cbe-59fb-9d56-b4cc96f255b8
+		summarizeBy: none
+		sourceColumn: carted_28
+
+	column past_buyers
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 57e003b0-91ea-5f60-b496-0601b95a17e5
+		summarizeBy: none
+		sourceColumn: past_buyers
+
+	column expected_buyers
+		dataType: double
+		lineageTag: 940fdf21-de84-5ef4-996b-7dbaf62ccbf7
+		summarizeBy: none
+		sourceColumn: expected_buyers
+
+	partition propensity_latest_deciles = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "propensity_latest_deciles.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"decile", Int64.Type}, {"users", Int64.Type}, {"mean_score", type number}, {"carted_28", type number}, {"past_buyers", type number}, {"expected_buyers", type number}}, "en-US")
+				in
+				    Typed
+

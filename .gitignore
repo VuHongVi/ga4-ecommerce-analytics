@@ -5,7 +5,7 @@ __pycache__/
 .venv/
 .env
 # row-level data from BigQuery (pseudonymous ids) is never committed
-data/
+/data/
 # Power BI Desktop local state
 **/.pbi/localSettings.json
 **/.pbi/cache.abf

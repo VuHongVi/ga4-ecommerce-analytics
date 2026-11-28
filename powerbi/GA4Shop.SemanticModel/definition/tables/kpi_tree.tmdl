@@ -1,0 +1,32 @@
+table kpi_tree
+	lineageTag: 0f123b5e-acee-5217-bf7f-0b7165dbac51
+
+	column driver
+		dataType: string
+		lineageTag: 4ef82be7-a78c-57f1-b64a-268df9fc0fb5
+		summarizeBy: none
+		sourceColumn: driver
+
+	column log_change
+		dataType: double
+		lineageTag: a5cdb91b-659a-5e8a-b6dd-384ccccde9fc
+		summarizeBy: none
+		sourceColumn: log_change
+
+	column share_of_change
+		dataType: double
+		formatString: 0.0%
+		lineageTag: ad829d9e-1f90-5bf2-bf88-91589611f5ae
+		summarizeBy: none
+		sourceColumn: share_of_change
+
+	partition kpi_tree = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "kpi_tree.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"driver", type text}, {"log_change", type number}, {"share_of_change", type number}}, "en-US")
+				in
+				    Typed
+

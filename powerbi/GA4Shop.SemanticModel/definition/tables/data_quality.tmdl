@@ -1,0 +1,52 @@
+table data_quality
+	lineageTag: 8d1e72c5-fa75-5738-8f99-f190fdfe5935
+
+	column test
+		dataType: string
+		lineageTag: f68d7044-4ef9-5735-87c9-f7dec0e6533a
+		summarizeBy: none
+		sourceColumn: test
+
+	column severity
+		dataType: string
+		lineageTag: 69e75159-076e-5840-87fe-91b521a01450
+		summarizeBy: none
+		sourceColumn: severity
+
+	column failures
+		dataType: int64
+		formatString: 0
+		lineageTag: 6abd19a1-8370-5986-abca-92a480696765
+		summarizeBy: none
+		sourceColumn: failures
+
+	column detail
+		dataType: string
+		lineageTag: d8329f10-9070-52e3-8dfc-d5f946280e1d
+		summarizeBy: none
+		sourceColumn: detail
+
+	column status
+		dataType: string
+		lineageTag: e9d7485c-0f48-5d5f-8612-1621989c9f26
+		summarizeBy: none
+		sourceColumn: status
+
+	column severity_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 3aef9e85-34ed-5108-b2bb-e650076ee122
+		summarizeBy: none
+		sourceColumn: severity_order
+
+	partition data_quality = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "data_quality.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"test", type text}, {"severity", type text}, {"failures", Int64.Type}, {"detail", type text}, {"status", type text}, {"severity_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+

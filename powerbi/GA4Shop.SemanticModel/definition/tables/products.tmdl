@@ -1,0 +1,66 @@
+table products
+	lineageTag: 626d23ba-28bd-581c-8c4d-a6123088a478
+
+	column item_id
+		dataType: string
+		lineageTag: d47b835c-89c3-55f9-951e-a7a9e68c4a1a
+		summarizeBy: none
+		sourceColumn: item_id
+
+	column item_name
+		dataType: string
+		lineageTag: 52dcdc99-07f2-57ed-87ea-d9bd94a229e4
+		summarizeBy: none
+		sourceColumn: item_name
+
+	column item_category
+		dataType: string
+		lineageTag: 08ee4963-5fd8-5a56-b210-00466348b9d5
+		summarizeBy: none
+		sourceColumn: item_category
+
+	column revenue_usd
+		dataType: int64
+		formatString: $#,0
+		lineageTag: 4ec520c4-d0d4-571c-9682-bd692ca3f0b1
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column units
+		dataType: int64
+		formatString: 0
+		lineageTag: bfc97591-7c93-59e7-b628-ffb49a96bd96
+		summarizeBy: none
+		sourceColumn: units
+
+	column orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: 07278ea2-ecf0-517b-bee2-be857be6c2f9
+		summarizeBy: none
+		sourceColumn: orders
+
+	column rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f0cd972-e516-5b95-acd9-c839cfed3f9a
+		summarizeBy: none
+		sourceColumn: rank
+
+	column cum_share
+		dataType: double
+		formatString: 0%
+		lineageTag: ac34bb51-fd10-5527-8eb9-dd8348a7ed82
+		summarizeBy: none
+		sourceColumn: cum_share
+
+	partition products = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "products.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"item_id", type text}, {"item_name", type text}, {"item_category", type text}, {"revenue_usd", Int64.Type}, {"units", Int64.Type}, {"orders", Int64.Type}, {"rank", Int64.Type}, {"cum_share", type number}}, "en-US")
+				in
+				    Typed
+

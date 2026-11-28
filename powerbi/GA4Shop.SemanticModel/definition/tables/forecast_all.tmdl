@@ -1,0 +1,55 @@
+table forecast_all
+	lineageTag: f96b63a7-08ce-53bd-9430-0f6d4e3ed711
+
+	column date
+		dataType: dateTime
+		lineageTag: 0dbb6468-d36d-51a0-80ae-be0431f83938
+		summarizeBy: none
+		sourceColumn: date
+
+	column metric
+		dataType: string
+		lineageTag: 0529fee2-ff44-539d-8c6f-b25e5e7f7ed3
+		summarizeBy: none
+		sourceColumn: metric
+
+	column kind
+		dataType: string
+		lineageTag: 56a595db-6364-5750-9a00-7f10e96f75bb
+		summarizeBy: none
+		sourceColumn: kind
+
+	column actual
+		dataType: double
+		lineageTag: 66345820-1e2a-57d5-ad9f-445319f0a69b
+		summarizeBy: none
+		sourceColumn: actual
+
+	column forecast
+		dataType: double
+		lineageTag: 5fb55296-d030-50e2-b354-314a3e27177f
+		summarizeBy: none
+		sourceColumn: forecast
+
+	column forecast_low
+		dataType: double
+		lineageTag: f0be6c8d-e538-5528-a794-736e44471d6e
+		summarizeBy: none
+		sourceColumn: forecast_low
+
+	column forecast_high
+		dataType: double
+		lineageTag: 8ee8449f-4d9a-5c5e-8abf-15d150511a2c
+		summarizeBy: none
+		sourceColumn: forecast_high
+
+	partition forecast_all = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "forecast_all.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"metric", type text}, {"kind", type text}, {"actual", type number}, {"forecast", type number}, {"forecast_low", type number}, {"forecast_high", type number}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,72 @@
+table propensity_model_comparison
+	lineageTag: 372b4fce-ba45-53c7-9651-d6d6747f03a6
+
+	column model
+		dataType: string
+		lineageTag: cbae58ba-3e09-5516-af49-1589bc0c3f38
+		summarizeBy: none
+		sourceColumn: model
+
+	column roc_auc
+		dataType: double
+		formatString: 0.000
+		lineageTag: e06fb577-3489-5eca-82af-8cefb321aa6c
+		summarizeBy: none
+		sourceColumn: roc_auc
+
+	column pr_auc
+		dataType: double
+		formatString: 0.000
+		lineageTag: b4a3df87-daa6-5dd1-b417-a61b07ceb3bd
+		summarizeBy: none
+		sourceColumn: pr_auc
+
+	column base_rate
+		dataType: double
+		lineageTag: 648edfbb-6d43-52ae-8b8f-74bad9495e2e
+		summarizeBy: none
+		sourceColumn: base_rate
+
+	column top10_precision
+		dataType: double
+		lineageTag: 0a1f0119-f4d8-5145-81c8-9f376bf260e7
+		summarizeBy: none
+		sourceColumn: top10_precision
+
+	column top10_lift
+		dataType: double
+		formatString: 0.0
+		lineageTag: 6b924ead-188b-5966-b08e-18b1dc38867c
+		summarizeBy: none
+		sourceColumn: top10_lift
+
+	column top10_recall
+		dataType: double
+		formatString: 0%
+		lineageTag: 5306e05f-06e8-5c0c-bd18-c09c9126f770
+		summarizeBy: none
+		sourceColumn: top10_recall
+
+	column top20_recall
+		dataType: double
+		formatString: 0%
+		lineageTag: 568aa939-00cb-50bf-b7be-44c0658737dd
+		summarizeBy: none
+		sourceColumn: top20_recall
+
+	column brier
+		dataType: double
+		lineageTag: dcc92bec-fa61-5409-8cac-88ee75611203
+		summarizeBy: none
+		sourceColumn: brier
+
+	partition propensity_model_comparison = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "propensity_model_comparison.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"model", type text}, {"roc_auc", type number}, {"pr_auc", type number}, {"base_rate", type number}, {"top10_precision", type number}, {"top10_lift", type number}, {"top10_recall", type number}, {"top20_recall", type number}, {"brier", type number}}, "en-US")
+				in
+				    Typed
+

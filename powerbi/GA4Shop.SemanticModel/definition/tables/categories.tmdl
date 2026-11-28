@@ -1,0 +1,47 @@
+table categories
+	lineageTag: 4d65b503-a42f-506d-91f0-c57e720d8e62
+
+	column item_category
+		dataType: string
+		lineageTag: 25a0743e-0c98-50f0-b6ab-3d5a7848dcf1
+		summarizeBy: none
+		sourceColumn: item_category
+
+	column revenue_usd
+		dataType: int64
+		formatString: $#,0
+		lineageTag: b0efc322-9f6c-551d-a02e-af5ab99e9940
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column units
+		dataType: int64
+		formatString: 0
+		lineageTag: 94962d3c-fb84-55df-9843-63ea9a59fe33
+		summarizeBy: none
+		sourceColumn: units
+
+	column orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: 800a56d8-e8f6-520b-a7b1-6379e1932105
+		summarizeBy: none
+		sourceColumn: orders
+
+	column revenue_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 4c7b96f3-9141-51bc-a17b-9c3617c44dbd
+		summarizeBy: none
+		sourceColumn: revenue_share
+
+	partition categories = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "categories.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"item_category", type text}, {"revenue_usd", Int64.Type}, {"units", Int64.Type}, {"orders", Int64.Type}, {"revenue_share", type number}}, "en-US")
+				in
+				    Typed
+

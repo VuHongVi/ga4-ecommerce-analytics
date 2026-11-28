@@ -1,0 +1,97 @@
+table behaviour_clusters
+	lineageTag: 9b447c5f-a31d-5fdd-aed7-3d0d7f09a0ac
+
+	column cluster
+		dataType: int64
+		formatString: 0
+		lineageTag: 336f4117-ed54-5369-ae44-0abf5be2be74
+		summarizeBy: none
+		sourceColumn: cluster
+
+	column users
+		dataType: int64
+		formatString: #,0
+		lineageTag: cd14f4ab-6194-5a1d-80de-1516cd40bcf2
+		summarizeBy: none
+		sourceColumn: users
+
+	column avg_sessions
+		dataType: double
+		lineageTag: d4e50235-2450-54d0-8ea1-28ef48943aed
+		summarizeBy: none
+		sourceColumn: avg_sessions
+
+	column avg_page_views
+		dataType: double
+		lineageTag: 25550067-79e2-5eb4-901b-0463c6d98bb6
+		summarizeBy: none
+		sourceColumn: avg_page_views
+
+	column avg_engagement_min
+		dataType: double
+		lineageTag: 5c271c94-092a-527b-9dc9-fefe82ab2b09
+		summarizeBy: none
+		sourceColumn: avg_engagement_min
+
+	column avg_item_views
+		dataType: double
+		lineageTag: 84a950d4-c983-5fd4-bd03-8117a08cdd05
+		summarizeBy: none
+		sourceColumn: avg_item_views
+
+	column avg_carts
+		dataType: double
+		lineageTag: 3be9f851-c054-5d9a-8fd5-4ad5bfdcc8b0
+		summarizeBy: none
+		sourceColumn: avg_carts
+
+	column avg_searches
+		dataType: double
+		lineageTag: a9fb3c39-736d-5f2f-97ae-af28f438e92b
+		summarizeBy: none
+		sourceColumn: avg_searches
+
+	column buyer_rate
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 759f0cd8-9225-5f7b-888c-6fd2e53bb364
+		summarizeBy: none
+		sourceColumn: buyer_rate
+
+	column revenue_usd
+		dataType: int64
+		formatString: $#,0
+		lineageTag: 7f308837-5f1f-5930-86cd-637a478922b1
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column user_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: bae9eca7-f8cc-5316-b443-8f1ddc33cea0
+		summarizeBy: none
+		sourceColumn: user_share
+
+	column revenue_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: ff3bdc04-486c-54e2-840a-05ec42b0b9c2
+		summarizeBy: none
+		sourceColumn: revenue_share
+
+	column name
+		dataType: string
+		lineageTag: b44ef111-cb2b-5408-bfb0-2faad364a0cf
+		summarizeBy: none
+		sourceColumn: name
+
+	partition behaviour_clusters = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "behaviour_clusters.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"cluster", Int64.Type}, {"users", Int64.Type}, {"avg_sessions", type number}, {"avg_page_views", type number}, {"avg_engagement_min", type number}, {"avg_item_views", type number}, {"avg_carts", type number}, {"avg_searches", type number}, {"buyer_rate", type number}, {"revenue_usd", Int64.Type}, {"user_share", type number}, {"revenue_share", type number}, {"name", type text}}, "en-US")
+				in
+				    Typed
+

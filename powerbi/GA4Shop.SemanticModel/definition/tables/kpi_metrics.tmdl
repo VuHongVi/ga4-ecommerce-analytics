@@ -1,0 +1,25 @@
+table kpi_metrics
+	lineageTag: 5d1c0a28-a201-5400-8344-3fdd628dff53
+
+	column metric
+		dataType: string
+		lineageTag: 16e06443-f459-5287-a80c-b3c8178acd36
+		summarizeBy: none
+		sourceColumn: metric
+
+	column value
+		dataType: double
+		lineageTag: 768b4bf5-c7af-568b-9940-0974ff29a367
+		summarizeBy: none
+		sourceColumn: value
+
+	partition kpi_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "kpi_metrics.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"metric", type text}, {"value", type number}}, "en-US")
+				in
+				    Typed
+

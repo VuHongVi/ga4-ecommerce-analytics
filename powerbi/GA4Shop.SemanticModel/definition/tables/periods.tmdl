@@ -1,0 +1,91 @@
+table periods
+	lineageTag: 9a5ed45f-1956-5029-9d68-160adc27d7dc
+
+	column period
+		dataType: string
+		sortByColumn: period_order
+		lineageTag: 2aa63764-5bb3-5594-8732-15b4ce6ddf54
+		summarizeBy: none
+		sourceColumn: period
+
+	column days
+		dataType: int64
+		formatString: 0
+		lineageTag: 0da00437-e675-5c39-9794-be17676850ce
+		summarizeBy: none
+		sourceColumn: days
+
+	column sessions_per_day
+		dataType: double
+		formatString: #,0
+		lineageTag: a17247ba-7118-5832-9d0c-777931111db4
+		summarizeBy: none
+		sourceColumn: sessions_per_day
+
+	column conversion_rate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: c39458c3-baa2-5fec-9e84-5bb14b7f3a47
+		summarizeBy: none
+		sourceColumn: conversion_rate
+
+	column aov_usd
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: 863bc0f4-724f-57e8-8efd-182d018c87c3
+		summarizeBy: none
+		sourceColumn: aov_usd
+
+	column revenue_per_day
+		dataType: double
+		formatString: $#,0
+		lineageTag: a5c3a4ff-7496-5e6f-812c-cd083a44ee8d
+		summarizeBy: none
+		sourceColumn: revenue_per_day
+
+	column new_user_share
+		dataType: double
+		formatString: 0.0%
+		lineageTag: f506567e-77c3-5b82-88dc-6935eba60b6a
+		summarizeBy: none
+		sourceColumn: new_user_share
+
+	column orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: 97609e38-4d59-5c49-8dcb-819ec08cb379
+		summarizeBy: none
+		sourceColumn: orders
+
+	column sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: 746c70cc-f76a-51b3-825a-396c0dcb371c
+		summarizeBy: none
+		sourceColumn: sessions
+
+	column purchase_sessions
+		dataType: int64
+		formatString: 0
+		lineageTag: 8fee7c01-96e0-5796-b865-02b16921b610
+		summarizeBy: none
+		sourceColumn: purchase_sessions
+
+	column period_order
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 94061030-b19f-59a9-9477-3e03c2a19c51
+		summarizeBy: none
+		sourceColumn: period_order
+
+	partition periods = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "periods.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"period", type text}, {"days", Int64.Type}, {"sessions_per_day", type number}, {"conversion_rate", type number}, {"aov_usd", type number}, {"revenue_per_day", type number}, {"new_user_share", type number}, {"orders", Int64.Type}, {"sessions", Int64.Type}, {"purchase_sessions", Int64.Type}, {"period_order", Int64.Type}}, "en-US")
+				in
+				    Typed
+

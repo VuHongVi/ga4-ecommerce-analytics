@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "GA4Shop"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f0b345e2-ac5e-5e27-a794-26ad457f9b83"
+  }
+}

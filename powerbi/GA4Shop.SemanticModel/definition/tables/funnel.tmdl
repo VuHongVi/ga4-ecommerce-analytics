@@ -1,0 +1,81 @@
+table funnel
+	lineageTag: cf2d2219-4726-537d-993c-2173287dc4f6
+
+	column segment
+		dataType: string
+		lineageTag: b7c5e5ac-1838-5e3d-b7b4-007861e1fe0f
+		summarizeBy: none
+		sourceColumn: segment
+
+	column step_order
+		dataType: int64
+		formatString: 0
+		lineageTag: eb32a32d-ef53-53e4-9376-40f672bbd202
+		summarizeBy: none
+		sourceColumn: step_order
+
+	column step
+		dataType: string
+		sortByColumn: step_order
+		lineageTag: 102c553b-2c9e-511d-ae5f-4a3bc6e7b22e
+		summarizeBy: none
+		sourceColumn: step
+
+	column sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: b1c6a9c9-49ad-5eaa-83da-7415c286efbc
+		summarizeBy: none
+		sourceColumn: sessions
+
+	column rate_of_sessions
+		dataType: double
+		formatString: 0.00%
+		lineageTag: f4413655-5da9-5da0-8643-8eb86bbd2ca6
+		summarizeBy: none
+		sourceColumn: rate_of_sessions
+
+	column rate_low
+		dataType: double
+		formatString: 0.00%
+		lineageTag: b236821e-bea6-532a-991e-95921b2ca851
+		summarizeBy: none
+		sourceColumn: rate_low
+
+	column rate_high
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 71c70cf2-276d-514b-82fb-6b9dae3d785c
+		summarizeBy: none
+		sourceColumn: rate_high
+
+	column step_conversion
+		dataType: double
+		formatString: 0.0%
+		lineageTag: ee1e0083-a031-5206-a8d0-cc3af68142a7
+		summarizeBy: none
+		sourceColumn: step_conversion
+
+	column base_sessions
+		dataType: int64
+		formatString: 0
+		lineageTag: d1ae5533-30dc-5db2-bb0a-032966208dc7
+		summarizeBy: none
+		sourceColumn: base_sessions
+
+	column dimension
+		dataType: string
+		lineageTag: ab2781fb-abfc-5988-9b63-d35ac62563ad
+		summarizeBy: none
+		sourceColumn: dimension
+
+	partition funnel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "funnel.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"segment", type text}, {"step_order", Int64.Type}, {"step", type text}, {"sessions", Int64.Type}, {"rate_of_sessions", type number}, {"rate_low", type number}, {"rate_high", type number}, {"step_conversion", type number}, {"base_sessions", Int64.Type}, {"dimension", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,5 @@
+model,mae,wape,bias,metric
+"Holt-Winters (damped, weekly)",15.8535847,0.4248663589,0.04774936145,orders
+Seasonal naive,16.48571429,0.4418070444,-0.06508422665,orders
+"Holt-Winters (damped, weekly)",407.9114238,0.1089839682,0.0452698654,sessions
+Seasonal naive,482.6571429,0.1289541985,-0.03251145038,sessions

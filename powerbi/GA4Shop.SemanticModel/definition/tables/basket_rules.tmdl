@@ -1,0 +1,77 @@
+table basket_rules
+	lineageTag: 1cb08859-bc58-5b76-8178-a6b51bb9a528
+
+	column antecedent
+		dataType: string
+		lineageTag: 3960e794-cb31-551d-8ac7-691eb7f10c02
+		summarizeBy: none
+		sourceColumn: antecedent
+
+	column consequent
+		dataType: string
+		lineageTag: c40cb5bf-fce1-54d6-a74b-1e2d4939f680
+		summarizeBy: none
+		sourceColumn: consequent
+
+	column orders_together
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a4ebd11-3937-5de6-9b48-d0f878d63ff3
+		summarizeBy: none
+		sourceColumn: orders_together
+
+	column support
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 9742e570-a119-5d5f-8349-9ad981b213df
+		summarizeBy: none
+		sourceColumn: support
+
+	column confidence
+		dataType: double
+		formatString: 0.0%
+		lineageTag: bfc48ee4-a04a-531e-b6e7-5637d7029874
+		summarizeBy: none
+		sourceColumn: confidence
+
+	column lift
+		dataType: double
+		formatString: 0.0
+		lineageTag: 3e526792-5e72-5d27-aabf-e4ab2220c855
+		summarizeBy: none
+		sourceColumn: lift
+
+	column antecedent_category
+		dataType: string
+		lineageTag: f4cc558f-004d-5c50-9940-7b2226bcc27e
+		summarizeBy: none
+		sourceColumn: antecedent_category
+
+	column consequent_category
+		dataType: string
+		lineageTag: 61be581f-7763-50ee-9df8-45a1c8a0aef2
+		summarizeBy: none
+		sourceColumn: consequent_category
+
+	column variant_pair
+		dataType: string
+		lineageTag: 1ef583b8-0032-52a7-81f7-7e5f1ea3281c
+		summarizeBy: none
+		sourceColumn: variant_pair
+
+	column cross_category
+		dataType: string
+		lineageTag: d0786d56-a101-567a-9156-8bebd7644de7
+		summarizeBy: none
+		sourceColumn: cross_category
+
+	partition basket_rules = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "basket_rules.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"antecedent", type text}, {"consequent", type text}, {"orders_together", Int64.Type}, {"support", type number}, {"confidence", type number}, {"lift", type number}, {"antecedent_category", type text}, {"consequent_category", type text}, {"variant_pair", type text}, {"cross_category", type text}}, "en-US")
+				in
+				    Typed
+

@@ -1,0 +1,75 @@
+table weekly_kpis
+	lineageTag: e4c81b15-16d0-514b-b5d4-6874990cc7b6
+
+	column week_start
+		dataType: dateTime
+		lineageTag: 136bb3b6-9753-5d9b-bf83-ed3119a533f1
+		summarizeBy: none
+		sourceColumn: week_start
+
+	column days
+		dataType: int64
+		formatString: 0
+		lineageTag: 930ba1ff-7588-50de-a2c7-fe37719ca666
+		summarizeBy: none
+		sourceColumn: days
+
+	column users
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8110344c-f83e-5161-8119-948c0e94d3d7
+		summarizeBy: none
+		sourceColumn: users
+
+	column sessions
+		dataType: int64
+		formatString: #,0
+		lineageTag: d776e0d7-e7c6-5d85-a2a6-a3f6f991f0ab
+		summarizeBy: none
+		sourceColumn: sessions
+
+	column orders
+		dataType: int64
+		formatString: #,0
+		lineageTag: ceee2584-7d7b-5eba-841e-df4b768089d7
+		summarizeBy: none
+		sourceColumn: orders
+
+	column revenue_usd
+		dataType: double
+		formatString: $#,0
+		lineageTag: 2b670198-e5ec-559a-9718-0bdb6f0d1b7d
+		summarizeBy: none
+		sourceColumn: revenue_usd
+
+	column s_purchase
+		dataType: int64
+		formatString: 0
+		lineageTag: b7f0cd94-60bc-5aa4-892d-44119110f9b4
+		summarizeBy: none
+		sourceColumn: s_purchase
+
+	column conversion_rate
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 5d2da280-56be-5bf0-94f5-30f40df8781b
+		summarizeBy: none
+		sourceColumn: conversion_rate
+
+	column aov_usd
+		dataType: double
+		formatString: $#,0.00
+		lineageTag: b6dcb2cb-b5ad-5271-a104-924dd5823cbf
+		summarizeBy: none
+		sourceColumn: aov_usd
+
+	partition weekly_kpis = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(CsvFolder & "weekly_kpis.csv"), [Delimiter=",", Columns=9, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"week_start", type date}, {"days", Int64.Type}, {"users", Int64.Type}, {"sessions", Int64.Type}, {"orders", Int64.Type}, {"revenue_usd", type number}, {"s_purchase", Int64.Type}, {"conversion_rate", type number}, {"aov_usd", type number}}, "en-US")
+				in
+				    Typed
+

@@ -5,6 +5,8 @@ Design
 - Features use activity on or before t only; label = an order on t+1 .. t+14.
 - Time-based split: train on snapshots whose label window ends before the first test snapshot,
   test on the January snapshots (post-holiday) - the hardest, most honest setting.
+- Model choice: on the last training snapshot, fitted on snapshots whose labels end before it. The January
+  weeks are only used once, to report the result.
 - Candidates: a hand-written rule (what a marketer would do without a model), logistic regression,
   gradient boosting (HistGradientBoosting). Metrics suited to a ~1-3% positive rate: PR-AUC, lift and
   recall in the top decile, Brier score and a calibration table.
@@ -134,6 +136,40 @@ def deciles(y: np.ndarray, p: np.ndarray, calibrated: bool) -> pd.DataFrame:
     return g
 
 
+def choose_model(train: pd.DataFrame) -> tuple[str, dict]:
+    """Pick the model by PR-AUC on the last training snapshot, so the test weeks play no part in the choice."""
+    last = train.snapshot.max()
+    fit, valid = train[train.snapshot + pd.Timedelta(days=HORIZON) <= last], train[train.snapshot == last]
+    scores = {name: evaluate(valid.label.to_numpy(), model.fit(fit[FEATURES], fit.label).predict_proba(valid[FEATURES])[:, 1])
+              for name, model in candidates().items()}
+    best = max(scores, key=lambda name: scores[name]["pr_auc"])
+    return best, {"snapshot": str(last.date()), "rows": int(len(valid)), "buyers": int(valid.label.sum()),
+                  "pr_auc": {name: s["pr_auc"] for name, s in scores.items()}}
+
+
+def recall_gain(users: pd.Series, y: np.ndarray, model: np.ndarray, rule: np.ndarray, draws: int = 1000) -> dict:
+    """How many more buyers the model finds than the rule, with a 95% interval. Resamples whole users,
+    because one user can appear on several snapshots."""
+    user = pd.factorize(users)[0]
+    n, rng, orders = user.max() + 1, np.random.default_rng(7), [np.argsort(-model), np.argsort(-rule)]
+    gains = {0.1: [], 0.2: []}
+    for _ in range(draws):
+        weight = np.bincount(rng.integers(0, n, n), minlength=n)[user]
+        found = {}
+        for i, order in enumerate(orders):
+            contacted, buyers = np.cumsum(weight[order]), np.cumsum((weight * y)[order])
+            for share in gains:
+                cut = min(np.searchsorted(contacted, contacted[-1] * share), len(contacted) - 1)
+                found[i, share] = buyers[cut] / buyers[-1]
+        for share in gains:
+            gains[share].append(found[0, share] - found[1, share])
+    out = {}
+    for share, values in gains.items():
+        low, high = np.percentile(values, [2.5, 97.5])
+        out[f"top{share * 100:.0f}"] = {"low": float(low), "high": float(high)}
+    return out
+
+
 def run() -> tuple[dict, dict]:
     ds = build_dataset()
     train = ds[ds.snapshot + pd.Timedelta(days=HORIZON) <= TEST_START]
@@ -148,7 +184,7 @@ def run() -> tuple[dict, dict]:
         p = model.predict_proba(Xte)[:, 1]
         res[name] = evaluate(yte, p) | {"brier": float(brier_score_loss(yte, p))}
         preds[name], fitted[name] = p, model
-    best = max(fitted, key=lambda k: res[k]["pr_auc"])
+    best, validation = choose_model(train)
 
     # permutation importance (PR-AUC drop) on a stratified test sample, original feature names
     rng = np.random.RandomState(7)
@@ -174,7 +210,10 @@ def run() -> tuple[dict, dict]:
             "test_metrics": res[best], "base_rate_test": res[best]["base_rate"]}
     (MODEL_DIR / "propensity_model.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
-    m = {"models": res, "best_model": best, "train_rows": int(len(train)), "test_rows": int(len(test)),
+    m = {"models": res, "best_model": best, "validation": validation,
+         "recall_gain_vs_rule": recall_gain(test.user_pseudo_id, yte, preds[best], preds["Rule (no model)"]),
+         "test_buyers": int(test[test.label == 1].user_pseudo_id.nunique()),
+         "train_rows": int(len(train)), "test_rows": int(len(test)),
          "train_positive_rate": float(ytr.mean()), "test_positive_rate": float(yte.mean()),
          "latest_scored_users": int(len(latest)),
          "latest_top_decile_mean_score": float(latest[latest.decile == 1].score.mean())}

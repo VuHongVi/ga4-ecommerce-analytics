@@ -3,7 +3,7 @@
 ## Report identity
 - Report name: GA4Shop (powerbi/GA4Shop.pbip)
 - Semantic model: GA4Shop.SemanticModel (local, new; Import from the CSV outputs in results/ written by `python -m ga4shop`)
-- Audience: hiring managers / analytics leads reviewing a DA portfolio; in the story, the store's head of e-commerce, performance-marketing lead, CRM lead and finance
+- Audience: the store's head of e-commerce, performance-marketing lead, CRM lead and finance
 - Primary purpose: one report where the analyst (DA) brings together the outputs of every role - DE (data quality), DS (models), BA (recommendations) - and turns them into decisions
 - Delivery target: local PBIP committed to the repo, page screenshots + PDF in the README (no Fabric publish)
 
@@ -11,7 +11,7 @@
 - Entry mode: Local Model (created in this build)
 - Model name: GA4Shop
 - connectionString: byPath ../GA4Shop.SemanticModel
-- Data source: M parameter `CsvFolder` = `D:\Vi\DA_Game\ga4-ecommerce-analytics\powerbi\data\` (copied from results/tables + results/data_quality.csv + a KPI table generated from results/metrics.json)
+- Data source: M parameter `CsvFolder` = `powerbi\data\` (copied from results/tables + results/data_quality.csv + a KPI table generated from results/metrics.json)
 
 ## User decisions and constraints
 - Scope: the five analysis levels already computed; no new analysis in Power BI

@@ -9,7 +9,7 @@ generated source of truth.
 | **Unit / population** | User, at a weekly snapshot; users with any session in the 28 days up to the snapshot |
 | **Label** | 1 if the user places an order on days t+1 .. t+14 |
 | **Features (20)** | 28-day and 7-day activity counts (sessions, page views, engagement minutes, item views, carts, checkouts, searches, promo clicks), order history before t, recency (days since last visit / first visit / last order), last device and channel |
-| **Algorithm** | `HistGradientBoostingClassifier` (scikit-learn), log-transformed counts, one-hot categories; chosen over logistic regression and a hand-written rule on test PR-AUC |
+| **Algorithm** | `HistGradientBoostingClassifier` (scikit-learn), log-transformed counts, one-hot categories; chosen over logistic regression by PR-AUC on the snapshot of 2020-12-20, fitted on earlier snapshots. The January weeks played no part in the choice |
 | **Training data** | 7 snapshots 2020-11-15 .. 2020-12-20 (438,845 user-snapshots, 0.35% positive) |
 | **Test data** | 3 snapshots 2021-01-03 .. 2021-01-17 (260,261 user-snapshots, 0.14% positive). Time-based split: no training label window overlaps the test period |
 | **Final model** | Refit on all 10 labelled snapshots, artifact `models/propensity_model.joblib`, served by `api/` |
@@ -24,7 +24,7 @@ generated source of truth.
 
 **Reading it honestly.** In the top decile the model is no better than the rule: both find the obvious
 buyers (recent carts and checkouts). The model earns its place in deciles 2-3, where it finds buyers the rule
-misses - 89% of buyers in the top 20% against 77%. PR-AUC looks small because only 0.14% of users buy in a
+misses - 89% of buyers in the top 20% against 77% (95% interval of the difference: 8 to 17 points, resampling users). PR-AUC looks small because only 0.14% of users buy in a
 January fortnight; it is 17x the base rate.
 
 ## Most important features (permutation importance, drop in PR-AUC)

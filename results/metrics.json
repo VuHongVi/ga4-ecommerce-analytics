@@ -124,6 +124,26 @@
       }
     },
     "best_model": "Gradient boosting",
+    "validation": {
+      "snapshot": "2020-12-20",
+      "rows": 99687,
+      "buyers": 147,
+      "pr_auc": {
+        "Logistic regression": 0.022844,
+        "Gradient boosting": 0.024739
+      }
+    },
+    "recall_gain_vs_rule": {
+      "top10": {
+        "low": -0.055427,
+        "high": 0.04329
+      },
+      "top20": {
+        "low": 0.076913,
+        "high": 0.173474
+      }
+    },
+    "test_buyers": 267,
     "train_rows": 438845,
     "test_rows": 260261,
     "train_positive_rate": 0.003518,

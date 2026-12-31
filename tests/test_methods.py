@@ -80,3 +80,11 @@ def test_propensity_evaluate_perfect_ranking():
     p = np.linspace(0, 1, 100)
     r = PR.evaluate(y, p)
     assert r["top10_recall"] == 1 and r["roc_auc"] == 1 and r["top10_lift"] == pytest.approx(10)
+
+
+def test_recall_gain_ignores_float_noise_in_tied_scores():
+    rng = np.random.default_rng(0)
+    users, y = pd.Series(rng.integers(0, 300, 1000)), (rng.random(1000) < 0.2).astype(int)
+    model, rule = rng.random(1000), rng.integers(0, 4, 1000) / 3
+    noisy = rule + rng.normal(0, 1e-15, 1000)
+    assert PR.recall_gain(users, y, model, rule, draws=50) == PR.recall_gain(users, y, model, noisy, draws=50)

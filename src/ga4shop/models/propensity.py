@@ -151,7 +151,9 @@ def recall_gain(users: pd.Series, y: np.ndarray, model: np.ndarray, rule: np.nda
     """How many more buyers the model finds than the rule, with a 95% interval. Resamples whole users,
     because one user can appear on several snapshots."""
     user = pd.factorize(users)[0]
-    n, rng, orders = user.max() + 1, np.random.default_rng(7), [np.argsort(-model), np.argsort(-rule)]
+    # The rule gives many users the same score. Rounding and a stable sort keep their order the same on every machine.
+    orders = [np.argsort(-np.round(score, 9), kind="stable") for score in (model, rule)]
+    n, rng = user.max() + 1, np.random.default_rng(7)
     gains = {0.1: [], 0.2: []}
     for _ in range(draws):
         weight = np.bincount(rng.integers(0, n, n), minlength=n)[user]

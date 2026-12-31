@@ -127,4 +127,4 @@ I used AI to write code, tests and text in this project. The questions, the metr
 
 ## Licence
 
-Data: Google's public BigQuery sample `ga4_obfuscated_sample_ecommerce`; for its terms, see the source.
+Code: [MIT](LICENSE). Data: Google's public BigQuery sample `ga4_obfuscated_sample_ecommerce`; for its terms, see the source.
